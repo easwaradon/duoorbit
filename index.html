@@ -688,11 +688,11 @@
             link.target = '_blank';
             link.rel = 'noopener';
 
-            const thumbUrl = `https://i.ytimg.com/vi/${video.id}/oar2.jpg`;
+            const thumbUrl = `https://i.ytimg.com/vi/${video.id}/frame0.jpg`;
 
             link.innerHTML = `
                 <div class="thumb-wrapper">
-                    <img src="${thumbUrl}" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${video.id}/hqdefault.jpg';" alt="${video.title}" loading="lazy">
+                    <img src="${thumbUrl}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${video.id}/oar2.jpg';" alt="${video.title}" loading="lazy">
                 </div>
             `;
 
