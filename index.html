@@ -145,50 +145,12 @@
             align-items: start;
         }
 
-        /* Center Main Open Canvas (Ready for Chic Orbit / Featured Content) */
+        /* Center Main Open Canvas (Completely Empty & Ready for Custom Content) */
         .center-showcase-area {
             min-height: 600px;
             display: flex;
             flex-direction: column;
             gap: 24px;
-        }
-        .chic-orbit-spotlight {
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(244, 63, 94, 0.08));
-            border: 1px solid rgba(245, 158, 11, 0.25);
-            border-radius: 24px;
-            padding: 36px;
-            backdrop-filter: blur(18px);
-        }
-        .chic-orbit-spotlight h2 {
-            font-size: 1.85rem;
-            font-weight: 800;
-            margin-bottom: 10px;
-            background: linear-gradient(135deg, #ffffff 0%, #fde68a 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .chic-orbit-spotlight p {
-            color: var(--text-sub);
-            font-size: 0.98rem;
-            line-height: 1.6;
-            margin-bottom: 22px;
-            max-width: 620px;
-        }
-        .btn-chic-cta {
-            display: inline-block;
-            padding: 13px 26px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: #06040d;
-            font-weight: 800;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.3);
-        }
-        .btn-chic-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.5);
         }
 
         /* Right Edge Vertical Stack (All Quizzes & Cards) */
@@ -403,15 +365,9 @@
         <section id="tab-dashboard" class="tab-panel active">
             <div class="dashboard-split-layout">
 
-                <!-- CENTER OPEN CANVAS (Clean Space for Chic Orbit & Future Featured Content) -->
-                <div class="center-showcase-area">
-                    <div class="chic-orbit-spotlight">
-                        <span class="badge-platform">✨ CHIC ORBIT • STYLE & GIFTS</span>
-                        <h2>Curated Fashion, Nail Art & Thoughtful Gifts</h2>
-                        <p>Discover aesthetic beauty finds, body-flattering outfits, zodiac keepsakes, and seasonal gift edits selected for effortless everyday elegance.</p>
-                        <a href="chic-orbit.html" class="btn-chic-cta">Explore Chic Orbit Collection →</a>
-                    </div>
-                    <!-- Space below remains open and clean for your upcoming Style, Nail Art & Gift showcase cards -->
+                <!-- CENTER OPEN CANVAS (Completely Empty & Ready for Your Upcoming Content) -->
+                <div class="center-showcase-area" id="center-main-content">
+                    <!-- Add your custom center page sections/cards here -->
                 </div>
 
                 <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards Stacked Top-to-Bottom) -->
