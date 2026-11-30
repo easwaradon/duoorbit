@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MW7ZTJ74"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="12a8b0e276930067108c6ac2ab1b25b8"/>
@@ -36,7 +36,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
         body { background-color: var(--bg-dark); color: var(--text-main); min-height: 100vh; display: flex; overflow-x: hidden; }
 
-        /* Sidebar Navigation */
+        /* Left Sidebar Navigation */
         .sidebar {
             width: 245px;
             background: var(--sidebar-bg);
@@ -102,151 +102,201 @@
         /* Main Content Area */
         .main-wrapper { margin-left: 245px; flex: 1; display: flex; flex-direction: column; min-height: 100vh; }
 
-        /* Hero Banner */
+        /* Clean Full-Width Hero Banner */
         .hero-section {
             position: relative;
-            min-height: 540px;
-            background: linear-gradient(to right, rgba(6, 4, 13, 0.45), rgba(6, 4, 13, 0.75)), url('banner.jpg') center/cover no-repeat, url('hero-bg.jpg') center/cover no-repeat;
+            min-height: 520px;
+            background: linear-gradient(to bottom, rgba(6, 4, 13, 0.25), rgba(6, 4, 13, 0.85)), url('banner.jpg') center/cover no-repeat, url('hero-bg.jpg') center/cover no-repeat;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: space-between;
-            padding: 40px 6%;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 6%;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
-        .hero-brand-display {
-            flex: 1;
-            text-align: center;
-            padding-right: 30px;
-        }
         .hero-brand-display h1 {
-            font-size: 3.4rem;
+            font-size: 3.8rem;
             font-weight: 800;
             background: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #fb7185 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 10px 35px rgba(0, 0, 0, 0.7);
+            text-shadow: 0 10px 35px rgba(0, 0, 0, 0.75);
             letter-spacing: 0.5px;
+            margin-bottom: 12px;
         }
-        .hero-quiz-card {
-            width: 390px;
-            max-width: 100%;
-            background: rgba(16, 11, 29, 0.88);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 24px;
-            padding: 32px;
-            backdrop-filter: blur(22px);
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
+        .hero-brand-display p {
+            font-size: 1.1rem;
+            color: #e2e8f0;
+            max-width: 600px;
+            margin: 0 auto;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.85);
         }
-        .hero-tag {
-            display: inline-block;
-            background: rgba(245, 158, 11, 0.15);
-            color: var(--gold-accent);
-            font-size: 0.72rem;
-            font-weight: 700;
-            padding: 5px 12px;
-            border-radius: 8px;
-            letter-spacing: 0.8px;
-            margin-bottom: 14px;
-            border: 1px solid rgba(245, 158, 11, 0.25);
-        }
-        .hero-quiz-card h2 { font-size: 1.85rem; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
-        .hero-quiz-card p { font-size: 0.93rem; color: var(--text-sub); line-height: 1.55; margin-bottom: 22px; }
-        .btn-launch {
-            width: 100%;
-            padding: 15px;
-            border-radius: 14px;
-            background: var(--pink-gradient);
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 1rem;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 6px 24px rgba(244, 63, 94, 0.45);
-            transition: transform 0.2s, box-shadow 0.2s;
-            margin-bottom: 16px;
-        }
-        .btn-launch:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(244, 63, 94, 0.65); }
-        .hero-mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-        .mini-stat {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 12px;
-            padding: 10px;
-            text-align: center;
-            font-size: 0.78rem;
-        }
-        .mini-stat strong { display: block; color: #ffffff; margin-bottom: 2px; }
-        .mini-stat span { color: #94a3b8; font-size: 0.72rem; }
 
         /* Tab Sections */
-        .tab-panel { display: none; padding: 42px 6%; max-width: 1200px; width: 100%; margin: 0 auto; }
+        .tab-panel { display: none; padding: 38px 3.5%; width: 100%; }
         .tab-panel.active { display: block; }
-        .section-heading { margin-bottom: 28px; }
-        .section-heading h3 { font-size: 1.75rem; font-weight: 800; margin-bottom: 6px; }
-        .section-heading p { color: var(--text-sub); font-size: 0.96rem; }
 
-        /* Tools Grid */
-        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
+        /* Scroll-Down 2-Column Layout (Empty Center Showcase + Right Interactive Suite) */
+        .dashboard-split-layout {
+            display: grid;
+            grid-template-columns: 1fr 370px;
+            gap: 32px;
+            align-items: start;
+        }
+
+        /* Center Main Open Canvas (Ready for Chic Orbit / Featured Content) */
+        .center-showcase-area {
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .chic-orbit-spotlight {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(244, 63, 94, 0.08));
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-radius: 24px;
+            padding: 36px;
+            backdrop-filter: blur(18px);
+        }
+        .chic-orbit-spotlight h2 {
+            font-size: 1.85rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #ffffff 0%, #fde68a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .chic-orbit-spotlight p {
+            color: var(--text-sub);
+            font-size: 0.98rem;
+            line-height: 1.6;
+            margin-bottom: 22px;
+            max-width: 620px;
+        }
+        .btn-chic-cta {
+            display: inline-block;
+            padding: 13px 26px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #06040d;
+            font-weight: 800;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.3);
+        }
+        .btn-chic-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.5);
+        }
+
+        /* Right Edge Vertical Stack (All Quizzes & Cards) */
+        .right-tools-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .right-column-header {
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .right-column-header h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #fde68a;
+            letter-spacing: 0.3px;
+        }
+        .right-column-header span {
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        /* Compact Tool Cards for Right Column */
         .tool-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 22px;
-            padding: 26px;
+            border-radius: 20px;
+            padding: 22px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             backdrop-filter: blur(18px);
             transition: transform 0.2s, border-color 0.2s;
         }
-        .tool-card:hover { transform: translateY(-3px); border-color: rgba(245, 158, 11, 0.38); }
+        .tool-card:hover { transform: translateY(-2px); border-color: rgba(245, 158, 11, 0.4); }
+        .tool-card.featured-quiz-card {
+            background: linear-gradient(160deg, rgba(24, 15, 44, 0.95), rgba(16, 11, 29, 0.92));
+            border-color: rgba(244, 63, 94, 0.35);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+        }
         .badge-platform {
             display: inline-block;
-            font-size: 0.74rem;
+            font-size: 0.7rem;
             font-weight: 700;
-            padding: 5px 12px;
-            border-radius: 8px;
-            margin-bottom: 12px;
+            padding: 4px 10px;
+            border-radius: 7px;
+            margin-bottom: 10px;
             background: rgba(245, 158, 11, 0.14);
             color: var(--gold-accent);
             border: 1px solid rgba(245, 158, 11, 0.25);
         }
-        .tool-card h4 { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; color: #ffffff; }
-        .tool-card p { font-size: 0.9rem; color: var(--text-sub); line-height: 1.55; margin-bottom: 16px; }
+        .tool-card h4 { font-size: 1.12rem; font-weight: 700; margin-bottom: 7px; color: #ffffff; line-height: 1.3; }
+        .tool-card p { font-size: 0.85rem; color: var(--text-sub); line-height: 1.5; margin-bottom: 14px; }
         .card-input, .card-select {
             width: 100%;
-            padding: 12px 14px;
-            border-radius: 11px;
+            padding: 10px 12px;
+            border-radius: 10px;
             background: rgba(255, 255, 255, 0.06);
             border: 1px solid rgba(255, 255, 255, 0.14);
             color: #ffffff;
-            font-size: 0.9rem;
-            margin-bottom: 10px;
+            font-size: 0.86rem;
+            margin-bottom: 9px;
             outline: none;
         }
         .card-select option { background: #120c22; color: #ffffff; }
         .card-btn {
             width: 100%;
-            padding: 12px;
-            border-radius: 11px;
+            padding: 11px;
+            border-radius: 10px;
             background: var(--pink-gradient);
             color: #ffffff;
             font-weight: 700;
-            font-size: 0.92rem;
+            font-size: 0.88rem;
             border: none;
             cursor: pointer;
-            margin-top: 4px;
+            margin-top: 2px;
+            transition: opacity 0.2s;
         }
+        .card-btn:hover { opacity: 0.92; }
+        .hero-mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+        .mini-stat {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 8px;
+            text-align: center;
+            font-size: 0.74rem;
+        }
+        .mini-stat strong { display: block; color: #ffffff; margin-bottom: 1px; }
+        .mini-stat span { color: #94a3b8; font-size: 0.68rem; }
         .card-output {
-            margin-top: 12px;
-            padding: 12px;
-            border-radius: 11px;
+            margin-top: 10px;
+            padding: 10px 12px;
+            border-radius: 10px;
             background: rgba(245, 158, 11, 0.1);
             border: 1px solid rgba(245, 158, 11, 0.25);
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             color: #fde68a;
             display: none;
-            line-height: 1.5;
+            line-height: 1.45;
         }
+
+        /* Other Tabs Grid */
+        .section-heading { margin-bottom: 26px; }
+        .section-heading h3 { font-size: 1.75rem; font-weight: 800; margin-bottom: 6px; }
+        .section-heading p { color: var(--text-sub); font-size: 0.96rem; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
 
         /* Interactive Quiz Modal */
         .quiz-modal {
@@ -297,15 +347,23 @@
         }
         .quiz-option:hover { border-color: var(--gold-accent); background: rgba(245, 158, 11, 0.12); }
 
+        @media (max-width: 1100px) {
+            .dashboard-split-layout {
+                grid-template-columns: 1fr;
+            }
+            .center-showcase-area {
+                min-height: auto;
+            }
+        }
+
         @media (max-width: 900px) {
             .sidebar { width: 100%; position: relative; flex-direction: row; align-items: center; padding: 14px 5%; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
             .brand-logo { margin-bottom: 0; }
             .nav-menu { flex-direction: row; flex-wrap: wrap; gap: 6px; }
             .sidebar-footer { display: none; }
             .main-wrapper { margin-left: 0; }
-            .hero-section { flex-direction: column; text-align: center; gap: 28px; }
-            .hero-brand-display { padding-right: 0; }
-            .hero-brand-display h1 { font-size: 2.3rem; }
+            .hero-section { min-height: 380px; }
+            .hero-brand-display h1 { font-size: 2.5rem; }
         }
     </style>
 </head>
@@ -333,145 +391,168 @@
 
     <!-- Main Content -->
     <div class="main-wrapper">
-        <!-- Hero Banner -->
+        <!-- Clean Full-Width Hero Banner -->
         <section class="hero-section">
             <div class="hero-brand-display">
                 <h1>DuoOrbit Lovers</h1>
-            </div>
-            <div class="hero-quiz-card">
-                <span class="hero-tag">✨ STARGAZING WITH DUOORBIT</span>
-                <h2>Are Your Orbits Truly in Sync?</h2>
-                <p>Discover emotional intimacy, communication styles, and core synchronization with our quick couple test!</p>
-                <button type="button" class="btn-launch" id="open-quiz-btn">✨ Launch Quiz (2 Mins)</button>
-                <div class="hero-mini-stats">
-                    <div class="mini-stat">
-                        <strong>💖 LoveStyle</strong>
-                        <span>Psychology based</span>
-                    </div>
-                    <div class="mini-stat">
-                        <strong>✨ 2 Mins</strong>
-                        <span>Instant Insights</span>
-                    </div>
-                </div>
+                <p>Curated fashion, thoughtful gifts, and cosmic compatibility tools crafted for modern couples.</p>
             </div>
         </section>
 
-        <!-- TAB 1: DASHBOARD -->
+        <!-- TAB 1: DASHBOARD (Scroll Down to View Split Layout) -->
         <section id="tab-dashboard" class="tab-panel active">
-            <div class="section-heading">
-                <h3>Interactive Relationship & Harmony Suite</h3>
-                <p>Explore cosmic compatibility calculators, visual body shape harmony tools, and couple bond boosters.</p>
-            </div>
+            <div class="dashboard-split-layout">
 
-            <div class="tools-grid">
-                <!-- Tool 1: Couple Name & Orbit Sync -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💫 Cosmic Name Sync</span>
-                        <h4>1. Couple Orbit Resonance</h4>
-                        <p>Enter both names to reveal your cosmic vibration and romantic synergy score.</p>
-                        <input type="text" id="name1" class="card-input" placeholder="Your Name">
-                        <input type="text" id="name2" class="card-input" placeholder="Partner's Name">
+                <!-- CENTER OPEN CANVAS (Clean Space for Chic Orbit & Future Featured Content) -->
+                <div class="center-showcase-area">
+                    <div class="chic-orbit-spotlight">
+                        <span class="badge-platform">✨ CHIC ORBIT • STYLE & GIFTS</span>
+                        <h2>Curated Fashion, Nail Art & Thoughtful Gifts</h2>
+                        <p>Discover aesthetic beauty finds, body-flattering outfits, zodiac keepsakes, and seasonal gift edits selected for effortless everyday elegance.</p>
+                        <a href="chic-orbit.html" class="btn-chic-cta">Explore Chic Orbit Collection →</a>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-name-sync">Calculate Orbit Sync</button>
-                        <div class="card-output" id="out-name-sync"></div>
-                    </div>
+                    <!-- Space below remains open and clean for your upcoming Style, Nail Art & Gift showcase cards -->
                 </div>
 
-                <!-- Tool 2: Zodiac Sign Matcher -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🔮 Astrology Harmony</span>
-                        <h4>2. Zodiac Compatibility Matcher</h4>
-                        <p>Compare elemental energy between two star signs for love, trust, and passion.</p>
-                        <a href="zodiac-compatibility.html" style="display:inline-block; margin-bottom:12px; color:#f59e0b; font-size:0.88rem; font-weight:700; text-decoration:none;">↗ Open Full Zodiac Compatibility Page</a>
-                        <select id="z1" class="card-select">
-                            <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
-                            <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
-                            <option value="Air">Gemini / Libra / Aquarius (Air)</option>
-                            <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
-                        </select>
-                        <select id="z2" class="card-select">
-                            <option value="Air">Gemini / Libra / Aquarius (Air)</option>
-                            <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
-                            <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
-                            <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
-                        </select>
+                <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards Stacked Top-to-Bottom) -->
+                <aside class="right-tools-column">
+                    <div class="right-column-header">
+                        <h3>Interactive Orbit Suite</h3>
+                        <span>Scroll down to explore all quizzes & tools</span>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-zodiac-quick">Check Star Alignment</button>
-                        <div class="card-output" id="out-zodiac-quick"></div>
-                    </div>
-                </div>
 
-                <!-- Tool 3: Love Language Decoder -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💌 Emotional Intimacy</span>
-                        <h4>3. Primary Love Language</h4>
-                        <p>Identify what makes your partner feel most cherished every single day.</p>
-                        <select id="love-lang" class="card-select">
-                            <option value="words">Words of Affirmation</option>
-                            <option value="time">Quality Uninterrupted Time</option>
-                            <option value="touch">Physical Touch & Affection</option>
-                            <option value="acts">Acts of Service</option>
-                            <option value="gifts">Thoughtful Gifting</option>
-                        </select>
+                    <!-- Featured Quiz Card: Are Your Orbits Truly in Sync? -->
+                    <div class="tool-card featured-quiz-card">
+                        <div>
+                            <span class="badge-platform">✨ STARGAZING WITH DUOORBIT</span>
+                            <h4>Are Your Orbits Truly in Sync?</h4>
+                            <p>Discover emotional intimacy, communication styles, and core synchronization with our quick couple test!</p>
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="open-quiz-btn">✨ Launch Quiz (2 Mins)</button>
+                            <div class="hero-mini-stats">
+                                <div class="mini-stat">
+                                    <strong>💖 LoveStyle</strong>
+                                    <span>Psychology based</span>
+                                </div>
+                                <div class="mini-stat">
+                                    <strong>✨ 2 Mins</strong>
+                                    <span>Instant Insights</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-love-lang">Get Daily Action Tip</button>
-                        <div class="card-output" id="out-love-lang"></div>
-                    </div>
-                </div>
 
-                <!-- Tool 4: Date Night Generator -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🌙 Romantic Sparks</span>
-                        <h4>4. Spontaneous Date Night Idea</h4>
-                        <p>Break routine with a curated date idea matched to your current mood.</p>
-                        <select id="date-mood" class="card-select">
-                            <option value="cozy">Cozy Indoor Night</option>
-                            <option value="adventure">Outdoor Adventure</option>
-                            <option value="stargaze">Romantic Stargazing</option>
-                        </select>
+                    <!-- Tool 1: Couple Orbit Resonance -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">💫 Cosmic Name Sync</span>
+                            <h4>1. Couple Orbit Resonance</h4>
+                            <p>Enter both names to reveal your cosmic vibration and romantic synergy score.</p>
+                            <input type="text" id="name1" class="card-input" placeholder="Your Name">
+                            <input type="text" id="name2" class="card-input" placeholder="Partner's Name">
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-name-sync">Calculate Orbit Sync</button>
+                            <div class="card-output" id="out-name-sync"></div>
+                        </div>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-date-idea">Spin Date Orbit</button>
-                        <div class="card-output" id="out-date-idea"></div>
-                    </div>
-                </div>
 
-                <!-- Tool 5: Visual Body Shape & Harmony Checker -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform badge-pinterest">⚖️ Visual Body Harmony</span>
-                        <h4>5. Body Shape & Harmony Checker</h4>
-                        <p>Enter height and weight to view your visual body silhouette diagram and wellness balance.</p>
-                        <a href="body-shape-calculator.html" style="display:inline-block; margin-bottom:14px; color:#f59e0b; font-size:0.88rem; font-weight:700; text-decoration:none;">↗ Open Full Body Shape Calculator</a>
-                        <input type="number" id="quick-h" class="card-input" placeholder="Height (cm) e.g. 168">
-                        <input type="number" id="quick-w" class="card-input" placeholder="Weight (kg) e.g. 62">
+                    <!-- Tool 2: Zodiac Compatibility Matcher -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">🔮 Astrology Harmony</span>
+                            <h4>2. Zodiac Compatibility Matcher</h4>
+                            <p>Compare elemental energy between two star signs for love, trust, and passion.</p>
+                            <a href="zodiac-compatibility.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Open Full Zodiac Page</a>
+                            <select id="z1" class="card-select">
+                                <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
+                                <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
+                                <option value="Air">Gemini / Libra / Aquarius (Air)</option>
+                                <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
+                            </select>
+                            <select id="z2" class="card-select">
+                                <option value="Air">Gemini / Libra / Aquarius (Air)</option>
+                                <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
+                                <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
+                                <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-zodiac-quick">Check Star Alignment</button>
+                            <div class="card-output" id="out-zodiac-quick"></div>
+                        </div>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-quick-bmi">Quick Harmony Check</button>
-                        <div class="card-output" id="out-quick-bmi"></div>
-                    </div>
-                </div>
 
-                <!-- Tool 6: Deep Conversation Spark -->
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🗣️ Deep Connection</span>
-                        <h4>6. Midnight Conversation Card</h4>
-                        <p>Draw a meaningful question designed to deepen trust and emotional closeness.</p>
-                        <a href="questions-for-couples.html" style="display:inline-block; margin-bottom:14px; color:#f59e0b; font-size:0.88rem; font-weight:700; text-decoration:none;">↗ Explore 100+ Couple Questions</a>
+                    <!-- Tool 3: Primary Love Language -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">💌 Emotional Intimacy</span>
+                            <h4>3. Primary Love Language</h4>
+                            <p>Identify what makes your partner feel most cherished every single day.</p>
+                            <select id="love-lang" class="card-select">
+                                <option value="words">Words of Affirmation</option>
+                                <option value="time">Quality Uninterrupted Time</option>
+                                <option value="touch">Physical Touch & Affection</option>
+                                <option value="acts">Acts of Service</option>
+                                <option value="gifts">Thoughtful Gifting</option>
+                            </select>
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-love-lang">Get Daily Action Tip</button>
+                            <div class="card-output" id="out-love-lang"></div>
+                        </div>
                     </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-draw-q">Draw Deep Question</button>
-                        <div class="card-output" id="out-draw-q"></div>
+
+                    <!-- Tool 4: Spontaneous Date Night Idea -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">🌙 Romantic Sparks</span>
+                            <h4>4. Spontaneous Date Night Idea</h4>
+                            <p>Break routine with a curated date idea matched to your current mood.</p>
+                            <select id="date-mood" class="card-select">
+                                <option value="cozy">Cozy Indoor Night</option>
+                                <option value="adventure">Outdoor Adventure</option>
+                                <option value="stargaze">Romantic Stargazing</option>
+                            </select>
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-date-idea">Spin Date Orbit</button>
+                            <div class="card-output" id="out-date-idea"></div>
+                        </div>
                     </div>
-                </div>
+
+                    <!-- Tool 5: Body Shape & Harmony Checker -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">⚖️ Visual Body Harmony</span>
+                            <h4>5. Body Shape & Harmony Checker</h4>
+                            <p>Enter height and weight to view your visual body silhouette diagram and wellness balance.</p>
+                            <a href="body-shape-calculator.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Open Full Body Calculator</a>
+                            <input type="number" id="quick-h" class="card-input" placeholder="Height (cm) e.g. 168">
+                            <input type="number" id="quick-w" class="card-input" placeholder="Weight (kg) e.g. 62">
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-quick-bmi">Quick Harmony Check</button>
+                            <div class="card-output" id="out-quick-bmi"></div>
+                        </div>
+                    </div>
+
+                    <!-- Tool 6: Midnight Conversation Card -->
+                    <div class="tool-card">
+                        <div>
+                            <span class="badge-platform">🗣️ Deep Connection</span>
+                            <h4>6. Midnight Conversation Card</h4>
+                            <p>Draw a meaningful question designed to deepen trust and emotional closeness.</p>
+                            <a href="questions-for-couples.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Explore 100+ Couple Questions</a>
+                        </div>
+                        <div>
+                            <button type="button" class="card-btn" id="btn-draw-q">Draw Deep Question</button>
+                            <div class="card-output" id="out-draw-q"></div>
+                        </div>
+                    </div>
+                </aside>
+
             </div>
         </section>
 
@@ -573,13 +654,13 @@
     <div class="quiz-modal" id="quiz-modal">
         <div class="quiz-box">
             <button type="button" class="close-quiz" id="close-quiz-btn">&times;</button>
-            <span class="hero-tag" id="quiz-step-label">QUESTION 1 OF 3</span>
+            <span class="badge-platform" id="quiz-step-label">QUESTION 1 OF 3</span>
             <h3 id="quiz-question" style="font-size:1.35rem; margin-bottom:18px;">How do you and your partner best recharge after a long week?</h3>
             <div id="quiz-options"></div>
             <div id="quiz-final" style="display:none; text-align:center;">
                 <h3 style="color:var(--gold-accent); font-size:1.6rem; margin-bottom:10px;" id="quiz-score-title">94% Cosmic Orbit Sync! ✨</h3>
                 <p style="color:var(--text-sub); line-height:1.6; margin-bottom:18px;" id="quiz-score-desc">Your emotional rhythms complement each other naturally. Keep nurturing open communication and shared adventures!</p>
-                <button type="button" class="btn-launch" id="restart-quiz-btn">Retake Quiz</button>
+                <button type="button" class="card-btn" id="restart-quiz-btn">Retake Quiz</button>
             </div>
         </div>
     </div>
