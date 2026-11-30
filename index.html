@@ -105,7 +105,7 @@
         /* Clean Full-Width Hero Banner */
         .hero-section {
             position: relative;
-            min-height: 500px;
+            min-height: 480px;
             background: linear-gradient(to bottom, rgba(6, 4, 13, 0.25), rgba(6, 4, 13, 0.85)), url('banner.jpg') center/cover no-repeat, url('hero-bg.jpg') center/cover no-repeat;
             display: flex;
             flex-direction: column;
@@ -137,7 +137,7 @@
         .tab-panel { display: none; padding: 38px 3%; width: 100%; }
         .tab-panel.active { display: block; }
 
-        /* Scroll-Down 2-Column Layout (Center YouTube Gallery + Right Interactive Suite) */
+        /* Scroll-Down 2-Column Layout (Center YouTube Shorts Gallery + Right Interactive Suite) */
         .dashboard-split-layout {
             display: grid;
             grid-template-columns: 1fr 355px;
@@ -145,7 +145,7 @@
             align-items: start;
         }
 
-        /* Center Main YouTube Thumbnail Gallery */
+        /* Center Main YouTube Shorts Gallery */
         .center-showcase-area {
             display: flex;
             flex-direction: column;
@@ -183,7 +183,7 @@
             color: #ffffff;
         }
 
-        /* 3-Per-Row Video Thumbnail Grid */
+        /* 3-Per-Row Vertical Shorts Thumbnail Grid */
         .video-grid-3col {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -192,7 +192,7 @@
         .video-thumb-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 16px;
+            border-radius: 18px;
             overflow: hidden;
             cursor: pointer;
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
@@ -201,13 +201,14 @@
         }
         .video-thumb-card:hover {
             transform: translateY(-4px);
-            border-color: rgba(245, 158, 11, 0.5);
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+            border-color: rgba(245, 158, 11, 0.55);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
         }
+        /* 9:16 Vertical Shorts Aspect Ratio */
         .thumb-wrapper {
             position: relative;
             width: 100%;
-            aspect-ratio: 16 / 9;
+            aspect-ratio: 9 / 16;
             background: #0f0a1e;
             overflow: hidden;
         }
@@ -218,66 +219,67 @@
             transition: transform 0.35s ease;
         }
         .video-thumb-card:hover .thumb-wrapper img {
-            transform: scale(1.06);
+            transform: scale(1.05);
         }
         .play-overlay {
             position: absolute;
             inset: 0;
-            background: rgba(6, 4, 13, 0.3);
+            background: linear-gradient(to top, rgba(6, 4, 13, 0.75) 0%, rgba(6, 4, 13, 0.1) 50%, rgba(6, 4, 13, 0.25) 100%);
             display: flex;
             align-items: center;
             justify-content: center;
             transition: background 0.2s;
         }
-        .video-thumb-card:hover .play-overlay {
-            background: rgba(6, 4, 13, 0.12);
-        }
         .play-circle {
-            width: 46px;
-            height: 46px;
+            width: 50px;
+            height: 50px;
             border-radius: 50%;
             background: rgba(244, 63, 94, 0.92);
             color: #ffffff;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.1rem;
-            box-shadow: 0 4px 18px rgba(244, 63, 94, 0.6);
+            font-size: 1.15rem;
+            box-shadow: 0 4px 20px rgba(244, 63, 94, 0.65);
             padding-left: 3px;
+            transition: transform 0.2s;
+        }
+        .video-thumb-card:hover .play-circle {
+            transform: scale(1.1);
         }
         .video-tag-badge {
             position: absolute;
-            top: 8px;
-            left: 8px;
-            background: rgba(6, 4, 13, 0.8);
+            top: 10px;
+            left: 10px;
+            background: rgba(6, 4, 13, 0.82);
             color: #fde68a;
-            font-size: 0.66rem;
+            font-size: 0.68rem;
             font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 6px;
+            padding: 4px 9px;
+            border-radius: 7px;
             border: 1px solid rgba(245, 158, 11, 0.35);
             backdrop-filter: blur(6px);
         }
         .video-card-info {
-            padding: 13px 14px;
+            padding: 14px;
             flex: 1;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
         .video-card-info h4 {
-            font-size: 0.92rem;
+            font-size: 0.94rem;
             font-weight: 700;
             color: #ffffff;
             line-height: 1.38;
-            margin-bottom: 6px;
+            margin-bottom: 8px;
             display: -webkit-box;
             -webkit-line-clamp: 2;
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
         .video-card-meta {
-            font-size: 0.74rem;
+            font-size: 0.75rem;
             color: #94a3b8;
             display: flex;
             align-items: center;
@@ -391,12 +393,12 @@
         .section-heading p { color: var(--text-sub); font-size: 0.96rem; }
         .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
 
-        /* Modals (Quiz & YouTube Video Player) */
+        /* Modals (Quiz & Vertical Shorts Video Player) */
         .quiz-modal {
             display: none;
             position: fixed;
             inset: 0;
-            background: rgba(4, 2, 10, 0.9);
+            background: rgba(4, 2, 10, 0.92);
             backdrop-filter: blur(14px);
             z-index: 200;
             align-items: center;
@@ -414,20 +416,22 @@
             position: relative;
             box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85);
         }
+        /* Vertical Shorts Player Box */
         .video-player-box {
             background: #0d081a;
-            border: 1px solid rgba(245, 158, 11, 0.35);
-            border-radius: 22px;
-            max-width: 820px;
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            border-radius: 24px;
+            max-width: 400px;
             width: 100%;
-            padding: 22px;
+            padding: 18px;
             position: relative;
-            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95);
         }
         .video-iframe-container {
             width: 100%;
-            aspect-ratio: 16 / 9;
-            border-radius: 14px;
+            aspect-ratio: 9 / 16;
+            max-height: 75vh;
+            border-radius: 16px;
             overflow: hidden;
             background: #000;
             margin-top: 10px;
@@ -439,8 +443,8 @@
         }
         .close-quiz {
             position: absolute;
-            top: 14px;
-            right: 20px;
+            top: 12px;
+            right: 18px;
             background: none;
             border: none;
             color: #94a3b8;
@@ -489,7 +493,7 @@
             .hero-brand-display h1 { font-size: 2.5rem; }
             .video-grid-3col { grid-template-columns: repeat(2, 1fr); }
         }
-        @media (max-width: 580px) {
+        @media (max-width: 540px) {
             .video-grid-3col { grid-template-columns: 1fr; }
         }
     </style>
@@ -530,14 +534,14 @@
         <section id="tab-dashboard" class="tab-panel active">
             <div class="dashboard-split-layout">
 
-                <!-- CENTER MAIN AREA: 3-Per-Row YouTube Video Thumbnail Grid -->
+                <!-- CENTER MAIN AREA: 3-Per-Row YouTube Shorts Thumbnail Grid -->
                 <div class="center-showcase-area" id="center-main-content">
                     <div class="center-header-bar">
-                        <h2>✨ Chic Orbit • Style, Nail Art & Gifts Videos</h2>
-                        <a href="https://www.youtube.com/@chicorbitstyle" target="_blank" rel="noopener" class="yt-subscribe-link">▶ Visit YouTube Channel</a>
+                        <h2>💖 DuoOrbit Lovers • Featured Shorts</h2>
+                        <a href="https://www.youtube.com/channel/UCXd18IHtApMKF6lHMikk_tQ" target="_blank" rel="noopener" class="yt-subscribe-link">▶ Visit YouTube Channel</a>
                     </div>
 
-                    <!-- 3-Column Thumbnail Container (Populated automatically from JS list below) -->
+                    <!-- 3-Column Vertical Thumbnail Container -->
                     <div class="video-grid-3col" id="youtube-gallery-grid"></div>
                 </div>
 
@@ -777,11 +781,11 @@
         </section>
     </div>
 
-    <!-- YouTube Video Player Modal (Plays Video Inside Your Site) -->
+    <!-- YouTube Vertical Shorts Player Modal (Plays Video Inside Your Site) -->
     <div class="quiz-modal" id="video-modal">
         <div class="video-player-box">
             <button type="button" class="close-quiz" id="close-video-btn">&times;</button>
-            <h4 id="modal-video-title" style="font-size:1.15rem; color:#fde68a; padding-right:30px;">Video Title</h4>
+            <h4 id="modal-video-title" style="font-size:1.05rem; color:#fde68a; padding-right:32px; line-height:1.35;">Video Title</h4>
             <div class="video-iframe-container">
                 <iframe id="youtube-player-iframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
@@ -805,32 +809,33 @@
 
     <script>
         // ==========================================
-        // YOUR YOUTUBE VIDEOS LIST (Add new videos here!)
-        // Just paste your YouTube Video ID (the code after v= or /shorts/)
+        // YOUR YOUTUBE SHORTS LIST
         // ==========================================
         const youtubeVideos = [
             {
-                id: "YOUR_VIDEO_ID_1",
-                title: "Luxury Rose-Gold Nail Art Inspiration ✨",
-                category: "Nail Art",
-                shopLink: "chic-orbit.html"
+                id: "zbkG5JPh21c",
+                title: "We Grew Old, But Love Never Did ❤️",
+                category: "Love Story",
+                toolLink: "questions-for-couples.html",
+                toolText: "Deep Questions →"
             },
             {
-                id: "YOUR_VIDEO_ID_2",
-                title: "Effortless Chic Outfit Ideas for Every Body Shape",
-                category: "Fashion",
-                shopLink: "chic-orbit.html"
+                id: "JXWsAwore-s",
+                title: "The Psychology of Caring 💖",
+                category: "Psychology",
+                toolLink: "zodiac-compatibility.html",
+                toolText: "Test Compatibility →"
             },
             {
-                id: "YOUR_VIDEO_ID_3",
-                title: "Thoughtful Zodiac Gift Ideas She Will Love 🎁",
-                category: "Gifts",
-                shopLink: "chic-orbit.html"
+                id: "JxbmwxhWhBk",
+                title: "3 Secrets to Lasting Love ❤️",
+                category: "Relationship",
+                toolLink: "chic-orbit.html",
+                toolText: "Explore Gifts →"
             }
-            // To add a 4th, 5th, 6th video: copy one { ... } block above, add a comma, and paste!
         ];
 
-        // Render 3-Column YouTube Thumbnail Gallery
+        // Render 3-Column YouTube Shorts Thumbnail Gallery
         const galleryGrid = document.getElementById('youtube-gallery-grid');
         const videoModal = document.getElementById('video-modal');
         const videoIframe = document.getElementById('youtube-player-iframe');
@@ -839,14 +844,11 @@
         youtubeVideos.forEach(video => {
             const card = document.createElement('div');
             card.className = 'video-thumb-card';
-            // Uses YouTube's automatic HD thumbnail URL; falls back to banner.jpg if placeholder ID hasn't been replaced yet
-            const thumbUrl = video.id.startsWith('YOUR_VIDEO_ID')
-                ? 'banner.jpg'
-                : `https://img.youtube.com/vi/${video.id}/hqdefault.jpg`;
+            const thumbUrl = `https://i.ytimg.com/vi/${video.id}/oar2.jpg`;
 
             card.innerHTML = `
                 <div class="thumb-wrapper">
-                    <img src="${thumbUrl}" alt="${video.title}" loading="lazy">
+                    <img src="${thumbUrl}" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${video.id}/hqdefault.jpg';" alt="${video.title}" loading="lazy">
                     <span class="video-tag-badge">${video.category}</span>
                     <div class="play-overlay">
                         <div class="play-circle">▶</div>
@@ -855,17 +857,13 @@
                 <div class="video-card-info">
                     <h4>${video.title}</h4>
                     <div class="video-card-meta">
-                        <span>▶ Watch Video</span>
-                        <a href="${video.shopLink}" onclick="event.stopPropagation()" style="color:#f59e0b; text-decoration:none; font-weight:700;">Shop Look →</a>
+                        <span>▶ Watch Short</span>
+                        <a href="${video.toolLink}" onclick="event.stopPropagation()" style="color:#f59e0b; text-decoration:none; font-weight:700;">${video.toolText}</a>
                     </div>
                 </div>
             `;
 
             card.addEventListener('click', () => {
-                if (video.id.startsWith('YOUR_VIDEO_ID')) {
-                    alert("Replace 'YOUR_VIDEO_ID_1' in index.html with your real YouTube Video ID to play your video here!");
-                    return;
-                }
                 modalVideoTitle.innerText = video.title;
                 videoIframe.src = `https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0`;
                 videoModal.classList.add('open');
