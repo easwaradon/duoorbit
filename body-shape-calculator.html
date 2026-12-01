@@ -76,7 +76,10 @@
         .nav-links { display: flex; gap: 20px; align-items: center; }
         .nav-links a { color: var(--text-sub); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
         .nav-links a:hover, .nav-links a.active { color: var(--gold-accent); }
-        main { max-width: 940px; width: 100%; margin: 0 auto; padding: 46px 5%; flex: 1; }
+        main { max-width: 940px; width: 100%; margin: 0 auto; padding: 36px 5% 46px; flex: 1; }
+        .back-bar { margin-bottom: 22px; }
+        .back-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 10px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.4); color: #fde68a; font-size: 0.88rem; font-weight: 700; text-decoration: none; transition: 0.2s; }
+        .back-btn:hover { background: rgba(245, 158, 11, 0.24); }
         .hero-header { text-align: center; margin-bottom: 34px; }
         .card-tag { display: inline-block; background: rgba(245, 158, 11, 0.15); color: var(--gold-accent); font-size: 0.75rem; font-weight: 700; padding: 6px 14px; border-radius: 8px; margin-bottom: 14px; letter-spacing: 0.5px; border: 1px solid rgba(245, 158, 11, 0.25); }
         h1 { font-size: 2.35rem; font-weight: 800; line-height: 1.2; margin-bottom: 14px; background: linear-gradient(135deg, #ffffff 0%, #fbbf24 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -147,6 +150,10 @@
     </header>
 
     <main>
+        <div class="back-bar">
+            <a href="index.html#love-orbits" class="back-btn">← Back to Love Orbits & Tools</a>
+        </div>
+
         <div class="hero-header">
             <span class="card-tag">⚖️ VISUAL BODY SHAPE & SILHOUETTE CHECKER</span>
             <h1>Body Shape Calculator & Visual Silhouette</h1>
