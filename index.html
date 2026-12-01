@@ -140,8 +140,8 @@
         /* Scroll-Down 2-Column Layout (Center Thumbnails Only + Right Interactive Suite) */
         .dashboard-split-layout {
             display: grid;
-            grid-template-columns: 1fr 355px;
-            gap: 30px;
+            grid-template-columns: 1fr 340px;
+            gap: 26px;
             align-items: start;
         }
 
@@ -151,17 +151,17 @@
             flex-direction: column;
         }
 
-        /* 3-Per-Row Vertical Thumbnails Grid */
-        .video-grid-3col {
+        /* 6-Per-Row Vertical Thumbnails Grid */
+        .video-grid-6col {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 12px;
         }
         .video-thumb-card {
             display: block;
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 18px;
+            border-radius: 12px;
             overflow: hidden;
             text-decoration: none;
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
@@ -169,7 +169,7 @@
         .video-thumb-card:hover {
             transform: translateY(-4px);
             border-color: rgba(245, 158, 11, 0.55);
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.65);
         }
         .thumb-wrapper {
             position: relative;
@@ -348,17 +348,17 @@
         .quiz-option:hover { border-color: var(--gold-accent); background: rgba(245, 158, 11, 0.12); }
 
         /* Responsive Breakpoints */
-        @media (max-width: 1250px) {
-            .video-grid-3col {
-                grid-template-columns: repeat(2, 1fr);
+        @media (max-width: 1350px) {
+            .video-grid-6col {
+                grid-template-columns: repeat(4, 1fr);
             }
         }
-        @media (max-width: 1050px) {
+        @media (max-width: 1100px) {
             .dashboard-split-layout {
                 grid-template-columns: 1fr;
             }
-            .video-grid-3col {
-                grid-template-columns: repeat(3, 1fr);
+            .video-grid-6col {
+                grid-template-columns: repeat(6, 1fr);
             }
         }
         @media (max-width: 900px) {
@@ -369,10 +369,10 @@
             .main-wrapper { margin-left: 0; }
             .hero-section { min-height: 360px; }
             .hero-brand-display h1 { font-size: 2.5rem; }
-            .video-grid-3col { grid-template-columns: repeat(2, 1fr); }
+            .video-grid-6col { grid-template-columns: repeat(3, 1fr); }
         }
         @media (max-width: 540px) {
-            .video-grid-3col { grid-template-columns: 1fr; }
+            .video-grid-6col { grid-template-columns: repeat(2, 1fr); }
         }
     </style>
 </head>
@@ -412,9 +412,9 @@
         <section id="tab-dashboard" class="tab-panel active">
             <div class="dashboard-split-layout">
 
-                <!-- CENTER MAIN AREA: 3-Per-Row YouTube Thumbnails Only -->
+                <!-- CENTER MAIN AREA: 6-Per-Row YouTube Thumbnails Only -->
                 <div class="center-showcase-area" id="center-main-content">
-                    <div class="video-grid-3col" id="youtube-gallery-grid"></div>
+                    <div class="video-grid-6col" id="youtube-gallery-grid"></div>
                 </div>
 
                 <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards Stacked Top-to-Bottom) -->
@@ -670,7 +670,7 @@
 
     <script>
         // ==========================================
-        // YOUR YOUTUBE THUMBNAILS LIST
+        // YOUR YOUTUBE THUMBNAILS LIST (6 Per Row)
         // ==========================================
         const youtubeVideos = [
             { id: "zbkG5JPh21c", thumb: "thumb1.png", title: "We Grew Old, But Love Never Did" },
@@ -678,7 +678,7 @@
             { id: "JxbmwxhWhBk", thumb: "https://i.ytimg.com/vi/JxbmwxhWhBk/oar2.jpg", title: "3 Secrets to Lasting Love" }
         ];
 
-        // Render 3-Column Thumbnails Only
+        // Render 6-Column Thumbnails Only
         const galleryGrid = document.getElementById('youtube-gallery-grid');
 
         youtubeVideos.forEach(video => {
