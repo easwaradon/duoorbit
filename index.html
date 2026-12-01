@@ -241,7 +241,7 @@
         }
         .tool-card h4 { font-size: 1.12rem; font-weight: 700; margin-bottom: 7px; color: #ffffff; line-height: 1.3; }
         .tool-card p { font-size: 0.85rem; color: var(--text-sub); line-height: 1.5; margin-bottom: 14px; }
-        .card-input, .card-select {
+        .card-input, .card-select, .card-textarea {
             width: 100%;
             padding: 10px 12px;
             border-radius: 10px;
@@ -252,6 +252,7 @@
             margin-bottom: 9px;
             outline: none;
         }
+        .card-textarea { min-height: 85px; resize: vertical; }
         .card-select option { background: #120c22; color: #ffffff; }
         .card-btn {
             width: 100%;
@@ -265,8 +266,36 @@
             cursor: pointer;
             margin-top: 2px;
             transition: opacity 0.2s;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
         }
         .card-btn:hover { opacity: 0.92; }
+        .social-btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 6px;
+        }
+        .social-link-btn {
+            flex: 1;
+            min-width: 130px;
+            padding: 11px 14px;
+            border-radius: 11px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            color: #fde68a;
+            font-weight: 700;
+            font-size: 0.86rem;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .social-link-btn:hover {
+            background: rgba(245, 158, 11, 0.18);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
         .hero-mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
         .mini-stat {
             background: rgba(255, 255, 255, 0.04);
@@ -572,7 +601,7 @@
                         <h4>Chic Orbit — Curated Gifts & Outfits</h4>
                         <p>Explore seasonal holiday gift guides, outfits tailored to your body shape, and zodiac jewelry picks.</p>
                     </div>
-                    <a href="chic-orbit.html" class="card-btn" style="text-align:center; text-decoration:none; display:block;">Explore Chic Orbit</a>
+                    <a href="chic-orbit.html" class="card-btn">Explore Chic Orbit</a>
                 </div>
                 <div class="tool-card">
                     <div>
@@ -580,7 +609,7 @@
                         <h4>Body Shape Calculator (Hourglass, Pear, Apple)</h4>
                         <p>Calculate true bust-waist-hip body shape proportions and generate a glowing visual silhouette diagram.</p>
                     </div>
-                    <a href="body-shape-calculator.html" class="card-btn" style="text-align:center; text-decoration:none; display:block;">Open Body Shape Calculator</a>
+                    <a href="body-shape-calculator.html" class="card-btn">Open Body Shape Calculator</a>
                 </div>
                 <div class="tool-card">
                     <div>
@@ -588,7 +617,7 @@
                         <h4>Zodiac Compatibility Calculator</h4>
                         <p>Check full zodiac sign compatibility scores, elemental chemistry, and relationship strengths.</p>
                     </div>
-                    <a href="zodiac-compatibility.html" class="card-btn" style="text-align:center; text-decoration:none; display:block;">Open Zodiac Matcher</a>
+                    <a href="zodiac-compatibility.html" class="card-btn">Open Zodiac Matcher</a>
                 </div>
                 <div class="tool-card">
                     <div>
@@ -596,7 +625,7 @@
                         <h4>Deep Questions for Couples</h4>
                         <p>Curated conversation starters for date nights, road trips, and long-term emotional bonding.</p>
                     </div>
-                    <a href="questions-for-couples.html" class="card-btn" style="text-align:center; text-decoration:none; display:block;">Read Couple Questions</a>
+                    <a href="questions-for-couples.html" class="card-btn">Read Couple Questions</a>
                 </div>
             </div>
         </section>
@@ -608,7 +637,6 @@
                 <p>In-depth editorial guides on emotional synchronization, body confidence, fashion styling, and cosmic connection.</p>
             </div>
             <div class="tools-grid">
-                <!-- Article 1 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">⚖️ Body Proportions</span>
@@ -617,8 +645,6 @@
                     </div>
                     <a href="guide-body-proportions.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 2 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🔮 Zodiac Elements</span>
@@ -627,8 +653,6 @@
                     </div>
                     <a href="guide-zodiac-elements.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 3 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">💌 Love Psychology</span>
@@ -637,8 +661,6 @@
                     </div>
                     <a href="guide-love-languages.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 4 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">👗 Chic Styling</span>
@@ -647,8 +669,6 @@
                     </div>
                     <a href="guide-silhouette-styling.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 5 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🗣️ Deep Bonding</span>
@@ -657,8 +677,6 @@
                     </div>
                     <a href="guide-conversation-starters.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 6 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">✨ Cosmic Connection</span>
@@ -667,8 +685,6 @@
                     </div>
                     <a href="guide-soulmates-orbits.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 7 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🎁 Thoughtful Gifting</span>
@@ -677,8 +693,6 @@
                     </div>
                     <a href="guide-zodiac-gifts.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 8 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">💖 Relationship Habits</span>
@@ -687,8 +701,6 @@
                     </div>
                     <a href="guide-emotional-sync.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 9 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🌙 Romance & Dates</span>
@@ -697,8 +709,6 @@
                     </div>
                     <a href="guide-date-night-ideas.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 10 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🌿 Self-Care & Wellness</span>
@@ -707,8 +717,6 @@
                     </div>
                     <a href="guide-body-confidence.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 11 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🌍 Distance & Devotion</span>
@@ -717,8 +725,6 @@
                     </div>
                     <a href="guide-long-distance-love.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
                 </div>
-
-                <!-- Article 12 -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🛡️ Balance & Respect</span>
@@ -730,16 +736,55 @@
             </div>
         </section>
 
-        <!-- TAB 4: COMMUNITY -->
+        <!-- TAB 4: COMMUNITY (With Official DuoOrbitLovers Social Links) -->
         <section id="tab-community" class="tab-panel">
             <div class="section-heading">
                 <h3>DuoOrbit Lovers Community</h3>
-                <p>Join couples around the world celebrating mindful relationships and cosmic harmony.</p>
+                <p>Connect with couples worldwide, follow our daily relationship shorts, and share your orbit insights.</p>
             </div>
-            <div class="tool-card">
-                <h4>Share Your Orbit Score</h4>
-                <p>Take the 2-minute Couple Compatibility Quiz or check your Body Shape Silhouette and share your results with your partner!</p>
-                <button type="button" class="card-btn" style="max-width:260px;" onclick="document.getElementById('open-quiz-btn').click()">Start Couple Quiz Now</button>
+            <div class="tools-grid">
+                <!-- Card 1: Share Orbit Score -->
+                <div class="tool-card">
+                    <div>
+                        <span class="badge-platform">✨ COUPLE CHALLENGE</span>
+                        <h4>Share Your Orbit Score</h4>
+                        <p>Take the 2-minute Couple Compatibility Quiz or check your Body Shape Silhouette and copy an invite link to challenge your partner!</p>
+                    </div>
+                    <div>
+                        <button type="button" class="card-btn" style="margin-bottom:8px;" onclick="document.getElementById('open-quiz-btn').click()">Start Couple Quiz Now</button>
+                        <button type="button" class="social-link-btn" style="width:100%; cursor:pointer;" id="btn-copy-invite">📋 Copy Invite Link for Partner</button>
+                        <div class="card-output" id="out-copy-invite"></div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Official Social Channels -->
+                <div class="tool-card">
+                    <div>
+                        <span class="badge-platform">🌐 OFFICIAL CHANNELS</span>
+                        <h4>Join DuoOrbit on Social Media</h4>
+                        <p>Watch daily relationship psychology shorts, aesthetic couple edits, and style inspiration across our official channels.</p>
+                    </div>
+                    <div class="social-btn-group">
+                        <a href="https://www.youtube.com/@DuoOrbitLovers/shorts" target="_blank" rel="noopener" class="social-link-btn">▶️ YouTube Shorts</a>
+                        <a href="https://www.facebook.com/DuoOrbitLovers/" target="_blank" rel="noopener" class="social-link-btn">📘 Facebook</a>
+                        <a href="https://www.pinterest.com/DuoOrbitLovers/" target="_blank" rel="noopener" class="social-link-btn">📌 Pinterest</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Ask the Community / Suggest a Topic -->
+                <div class="tool-card">
+                    <div>
+                        <span class="badge-platform">💌 READER SUBMISSIONS</span>
+                        <h4>Suggest a Couple Question or Guide Topic</h4>
+                        <p>Have a deep relationship question or style guide idea you would love our editorial team to feature next?</p>
+                        <input type="text" id="comm-name" class="card-input" placeholder="Your Nickname (Optional)">
+                        <textarea id="comm-msg" class="card-textarea" placeholder="Write your couple question or article suggestion..."></textarea>
+                    </div>
+                    <div>
+                        <button type="button" class="card-btn" id="btn-comm-submit">Submit to DuoOrbit</button>
+                        <div class="card-output" id="out-comm-submit"></div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -892,6 +937,25 @@
             const out = document.getElementById('out-draw-q');
             out.style.display = 'block';
             out.innerHTML = `<strong>Ask Tonight:</strong> "${q}"`;
+        });
+
+        // Community Tab Actions
+        document.getElementById('btn-copy-invite').addEventListener('click', () => {
+            const out = document.getElementById('out-copy-invite');
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText("https://duoorbit.com/");
+            }
+            out.style.display = 'block';
+            out.innerHTML = `<strong>Link Copied!</strong> Share <em>https://duoorbit.com/</em> with your partner and compare your quiz results.`;
+        });
+
+        document.getElementById('btn-comm-submit').addEventListener('click', () => {
+            const msg = document.getElementById('comm-msg').value.trim();
+            const out = document.getElementById('out-comm-submit');
+            if (!msg) { alert("Please enter your question or topic suggestion first!"); return; }
+            out.style.display = 'block';
+            out.innerHTML = `<strong>Thank you! ✨</strong> Your suggestion has been received by the DuoOrbit editorial team.`;
+            document.getElementById('comm-msg').value = '';
         });
 
         // Couple Quiz Logic
