@@ -673,9 +673,9 @@
         // YOUR YOUTUBE THUMBNAILS LIST
         // ==========================================
         const youtubeVideos = [
-            { id: "zbkG5JPh21c", title: "We Grew Old, But Love Never Did" },
-            { id: "JXWsAwore-s", title: "The Psychology of Caring" },
-            { id: "JxbmwxhWhBk", title: "3 Secrets to Lasting Love" }
+            { id: "zbkG5JPh21c", thumb: "thumb1.png", title: "We Grew Old, But Love Never Did" },
+            { id: "JXWsAwore-s", thumb: "thumb2.png", title: "The Psychology of Caring" },
+            { id: "JxbmwxhWhBk", thumb: "https://i.ytimg.com/vi/JxbmwxhWhBk/oar2.jpg", title: "3 Secrets to Lasting Love" }
         ];
 
         // Render 3-Column Thumbnails Only
@@ -688,11 +688,9 @@
             link.target = '_blank';
             link.rel = 'noopener';
 
-            const thumbUrl = `https://i.ytimg.com/vi/${video.id}/frame0.jpg`;
-
             link.innerHTML = `
                 <div class="thumb-wrapper">
-                    <img src="${thumbUrl}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${video.id}/oar2.jpg';" alt="${video.title}" loading="lazy">
+                    <img src="${video.thumb}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${video.id}/oar2.jpg';" alt="${video.title}" loading="lazy">
                 </div>
             `;
 
