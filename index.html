@@ -851,15 +851,33 @@
             galleryGrid.appendChild(link);
         });
 
-        // Sidebar Navigation Tabs
+        // Sidebar Navigation Tabs & Direct Hash Support (#guides, #love-orbits, #community, #settings)
+        function activateTab(tabName) {
+            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+            const activeNav = document.querySelector(`.nav-item[data-tab="${tabName}"]`);
+            const activePanel = document.getElementById('tab-' + tabName);
+            if (activeNav && activePanel) {
+                activeNav.classList.add('active');
+                activePanel.classList.add('active');
+                setTimeout(() => {
+                    activePanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 80);
+            }
+        }
+
         document.querySelectorAll('.nav-item[data-tab]').forEach(item => {
             item.addEventListener('click', () => {
-                document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-                item.classList.add('active');
-                const target = document.getElementById('tab-' + item.dataset.tab);
-                if (target) target.classList.add('active');
+                activateTab(item.dataset.tab);
+                history.replaceState(null, null, '#' + item.dataset.tab);
             });
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById('tab-' + hash)) {
+                activateTab(hash);
+            }
         });
 
         // Tool 1: Name Sync
