@@ -140,6 +140,35 @@
             border-color: var(--text-dark);
         }
 
+        /* Highlighted Blinking / Pulsing Trending Button */
+        .filter-btn.trending-btn {
+            background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+            border: 1.5px solid var(--accent-gold);
+            color: var(--text-dark);
+            font-weight: 700;
+            animation: trendingPulse 1.8s infinite ease-in-out;
+        }
+        .filter-btn.trending-btn:hover,
+        .filter-btn.trending-btn.active {
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent-rose));
+            border-color: var(--accent-rose);
+            color: #FFFFFF;
+            animation: none;
+            box-shadow: 0 0 18px rgba(190, 18, 60, 0.35);
+        }
+        @keyframes trendingPulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(180, 138, 62, 0.55), 0 0 10px rgba(180, 138, 62, 0.25);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.04);
+                box-shadow: 0 0 0 8px rgba(180, 138, 62, 0), 0 0 20px rgba(190, 18, 60, 0.45);
+                opacity: 0.88;
+            }
+        }
+
         /* Product Grid */
         .container {
             max-width: 1220px;
@@ -326,6 +355,7 @@
 
     <div class="filter-bar">
         <button class="filter-btn active" data-filter="all">All Edits</button>
+        <button class="filter-btn trending-btn" data-filter="trending-now">🔥 Trending Now</button>
         <button class="filter-btn" data-filter="holiday-gifts">Holiday Gifts</button>
         <button class="filter-btn" data-filter="outfits-shape">Outfits by Shape</button>
         <button class="filter-btn" data-filter="couple-style">Couple Style</button>
@@ -335,6 +365,136 @@
 
     <main class="container">
         <div class="product-grid">
+
+            <!-- ================= TRENDING NOW (8 ITEMS) ================= -->
+
+            <!-- Trending 1 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Western Fringe</span>
+                    <img src="https://m.media-amazon.com/images/I/7195oEEcTgL._AC_SY550_.jpg" alt="[BLANKNYC] Women's Maple Sugar Faux Suede Fringe Jacket">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">[BLANKNYC] Women's Maple Sugar Faux Suede Fringe Jacket</h3>
+                        <p class="card-desc">Warm maple-sugar faux suede with swaying movement fringe—an instant statement layer for western-chic fall and winter outfits.</p>
+                    </div>
+                    <a href="https://link.amazon/B04srzPMX" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 2 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Boot Edit</span>
+                    <img src="https://m.media-amazon.com/images/I/71XTFNIZcaL._AC_SY575_.jpg" alt="Sam Edelman Women's Sylvia Boots">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">Sam Edelman Women's Sylvia Boots</h3>
+                        <p class="card-desc">Elevated cold-weather boots designed to pair effortlessly with wide-leg denim, sweater dresses, and cozy layered outerwear.</p>
+                    </div>
+                    <a href="https://link.amazon/B08yEaZnU" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 3 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Boho Bag</span>
+                    <img src="https://m.media-amazon.com/images/I/71Z1UFPWe9L._AC_SY695_.jpg" alt="JW PEI Women's Avery Fringe Faux Suede Shoulder Bag">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">JW PEI Women's Avery Fringe Faux Suede Shoulder Bag</h3>
+                        <p class="card-desc">Textured faux suede shoulder silhouette finished with playful fringe trim—adds tactile warmth to everyday and evening looks.</p>
+                    </div>
+                    <a href="https://link.amazon/B0gmtqz1O" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 4 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Wide-Leg Denim</span>
+                    <img src="https://m.media-amazon.com/images/I/81UvhWOowQL._AC_SY550_.jpg" alt="CHOUYATOU Women's Frayed Fringe Wide Leg Jeans Pleated Baggy Denim Pants">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">CHOUYATOU Frayed Fringe Wide-Leg Denim Pants</h3>
+                        <p class="card-desc">Relaxed pleated wide-leg jeans with frayed fringe details—brings laid-back street-style movement to casual and boho pairings.</p>
+                    </div>
+                    <a href="https://link.amazon/B0ag0Twym" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 5 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Cozy Knit</span>
+                    <img src="https://m.media-amazon.com/images/I/61roE0Cp6wL._AC_SX569_.jpg" alt="Amazon Essentials Women's Relaxed-Fit Cable Knit Short Sweater Dress">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">Amazon Essentials Relaxed-Fit Cable Knit Sweater Dress</h3>
+                        <p class="card-desc">Classic cable-knit texture in an easy relaxed silhouette—wear solo with tall boots or layer under a fringed jacket for chilly days.</p>
+                    </div>
+                    <a href="https://link.amazon/B0biZmcTN" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 6 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Icon Slipper</span>
+                    <img src="https://m.media-amazon.com/images/I/712enQI-g9L._AC_SX575_.jpg" alt="UGG womens Tasman Nubuck">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">UGG Women's Tasman Nubuck</h3>
+                        <p class="card-desc">Signature braid-accented nubuck slip-on crafted for plush indoor comfort and quick outdoor errands all season long.</p>
+                    </div>
+                    <a href="https://link.amazon/B0f0CjfCu" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 7 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • 2-Piece Set</span>
+                    <img src="https://m.media-amazon.com/images/I/717WLx1eK5L._AC_SY550_.jpg" alt="Saodimallsu Womens Fringe Button Up Sweater Sets 2 Piece Vacation Outfits">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">Saodimallsu Fringe Button-Up Sweater 2-Piece Set</h3>
+                        <p class="card-desc">Coordinated knit two-piece outfit with fringe accents—an effortless matching set for travel, brunch, and getaway styling.</p>
+                    </div>
+                    <a href="https://link.amazon/B0113AIVY" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
+
+            <!-- Trending 8 -->
+            <article class="product-card" data-category="trending-now">
+                <div class="card-img-wrap">
+                    <span class="card-badge">Trending • Statement Knit</span>
+                    <img src="https://m.media-amazon.com/images/I/811J3tbaf7L._AC_SY550_.jpg" alt="SOLY HUX Women's Oversized Cardigan Sweater Leopard Print Fringe V Neck Button Down Long Sleeve Knit Outerwear with Pockets">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-cat">Trending Now</div>
+                        <h3 class="card-title">SOLY HUX Leopard Print Fringe Oversized Cardigan</h3>
+                        <p class="card-desc">Bold leopard knit and fringe trim on a cozy button-down oversized fit with pockets—made for standout cold-weather layering.</p>
+                    </div>
+                    <a href="https://link.amazon/B0h1RoEPz" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">Check Price on Amazon →</a>
+                </div>
+            </article>
 
             <!-- ================= HOLIDAY GIFTS (8 ITEMS) ================= -->
 
