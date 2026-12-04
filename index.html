@@ -105,6 +105,27 @@
             background: rgba(245, 158, 11, 0.18);
             color: #ffffff;
         }
+        .nav-item.trending-link,
+        .tool-card.trending-highlight {
+            border-color: rgba(245, 158, 11, 0.65);
+            background: linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(245, 158, 11, 0.14));
+            color: #fde68a;
+            animation: indexTrendingPulse 1.8s infinite ease-in-out;
+        }
+        .nav-item.trending-link:hover {
+            background: linear-gradient(135deg, rgba(244, 63, 94, 0.28), rgba(245, 158, 11, 0.26));
+            color: #ffffff;
+        }
+        @keyframes indexTrendingPulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.45), 0 0 12px rgba(244, 63, 94, 0.22);
+                opacity: 1;
+            }
+            50% {
+                box-shadow: 0 0 0 6px rgba(245, 158, 11, 0), 0 0 20px rgba(244, 63, 94, 0.42);
+                opacity: 0.88;
+            }
+        }
         .sidebar-footer { font-size: 0.78rem; color: #64748b; padding-left: 10px; line-height: 1.5; }
         .sidebar-footer a { color: #94a3b8; text-decoration: none; }
         .sidebar-footer a:hover { color: var(--gold-accent); }
@@ -473,6 +494,7 @@
                 <li class="nav-item active" data-tab="dashboard">🪐 Dashboard</li>
                 <li class="nav-item" data-tab="love-orbits">💖 Love Orbits</li>
                 <li><a href="chic-orbit.html" class="nav-item chic-link">✨ Chic Orbit (Gifts & Style)</a></li>
+                <li><a href="chic-orbit.html#trending" class="nav-item trending-link">🔥 Trending Now</a></li>
                 <li class="nav-item" data-tab="guides">📘 Guides & Articles</li>
                 <li class="nav-item" data-tab="community">💬 Community</li>
                 <li class="nav-item" data-tab="settings">⚙️ Settings</li>
@@ -653,6 +675,14 @@
                 <p>Launch our full-screen interactive calculators, style edits, and compatibility guides.</p>
             </div>
             <div class="tools-grid">
+                <div class="tool-card trending-highlight">
+                    <div>
+                        <span class="badge-platform">🔥 Trending Now • Boho Fringe</span>
+                        <h4>Trending Now — Fast-Moving Style Edit</h4>
+                        <p>Shop trending faux suede fringe jackets, boots, fringe bags, wide-leg denim & cozy winter knits.</p>
+                    </div>
+                    <a href="chic-orbit.html#trending" class="card-btn">Explore Trending Now →</a>
+                </div>
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">✨ Holiday & Style Edit</span>
