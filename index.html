@@ -24,7 +24,7 @@
     <style>
         :root {
             --bg-dark: #06040d;
-            --sidebar-bg: rgba(12, 8, 24, 0.94);
+            --sidebar-bg: rgba(12, 8, 24, 0.96);
             --card-bg: rgba(18, 12, 34, 0.85);
             --card-border: rgba(255, 255, 255, 0.12);
             --pink-accent: #f43f5e;
@@ -34,8 +34,15 @@
             --text-sub: #cbd5e1;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
-        html { scroll-behavior: smooth; }
-        body { background-color: var(--bg-dark); color: var(--text-main); min-height: 100vh; display: flex; overflow-x: hidden; }
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+        }
+        body { min-height: 100vh; display: flex; }
 
         /* Left Sidebar Navigation */
         .sidebar {
@@ -101,12 +108,20 @@
         .sidebar-footer a:hover { color: var(--gold-accent); }
 
         /* Main Content Area */
-        .main-wrapper { margin-left: 245px; flex: 1; display: flex; flex-direction: column; min-height: 100vh; }
+        .main-wrapper {
+            margin-left: 245px;
+            width: calc(100% - 245px);
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
 
         /* Clean Full-Width Hero Banner */
         .hero-section {
             position: relative;
-            min-height: 480px;
+            width: 100%;
+            min-height: 460px;
             background: linear-gradient(to bottom, rgba(6, 4, 13, 0.25), rgba(6, 4, 13, 0.85)), url('banner.jpg') center/cover no-repeat, url('hero-bg.jpg') center/cover no-repeat;
             display: flex;
             flex-direction: column;
@@ -117,7 +132,7 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
         .hero-brand-display h1 {
-            font-size: 3.8rem;
+            font-size: 3.6rem;
             font-weight: 800;
             background: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #fb7185 100%);
             -webkit-background-clip: text;
@@ -125,6 +140,7 @@
             text-shadow: 0 10px 35px rgba(0, 0, 0, 0.75);
             letter-spacing: 0.5px;
             margin-bottom: 12px;
+            line-height: 1.15;
         }
         .hero-brand-display p {
             font-size: 1.1rem;
@@ -132,31 +148,34 @@
             max-width: 600px;
             margin: 0 auto;
             text-shadow: 0 4px 15px rgba(0, 0, 0, 0.85);
+            line-height: 1.55;
         }
 
         /* Tab Sections */
-        .tab-panel { display: none; padding: 38px 3%; width: 100%; scroll-margin-top: 20px; }
+        .tab-panel { display: none; padding: 34px 3%; width: 100%; scroll-margin-top: 20px; }
         .tab-panel.active { display: block; }
 
-        /* Scroll-Down 2-Column Layout (Center Thumbnails Only + Right Interactive Suite) */
+        /* Scroll-Down 2-Column Layout */
         .dashboard-split-layout {
             display: grid;
             grid-template-columns: 1fr 340px;
             gap: 26px;
             align-items: start;
+            width: 100%;
         }
 
-        /* Center Main YouTube Shorts Thumbnails Only */
         .center-showcase-area {
             display: flex;
             flex-direction: column;
+            width: 100%;
         }
 
-        /* 6-Per-Row Vertical Thumbnails Grid */
+        /* Vertical Thumbnails Grid */
         .video-grid-6col {
             display: grid;
             grid-template-columns: repeat(6, 1fr);
             gap: 12px;
+            width: 100%;
         }
         .video-thumb-card {
             display: block;
@@ -190,11 +209,12 @@
             transform: scale(1.05);
         }
 
-        /* Right Edge Vertical Stack (All Quizzes & Cards) */
+        /* Right Edge Vertical Stack */
         .right-tools-column {
             display: flex;
             flex-direction: column;
             gap: 20px;
+            width: 100%;
         }
         .right-column-header {
             padding-bottom: 10px;
@@ -222,6 +242,7 @@
             justify-content: space-between;
             backdrop-filter: blur(18px);
             transition: transform 0.2s, border-color 0.2s;
+            width: 100%;
         }
         .tool-card:hover { transform: translateY(-2px); border-color: rgba(245, 158, 11, 0.4); }
         .tool-card.featured-quiz-card {
@@ -321,10 +342,10 @@
         }
 
         /* Other Tabs Grid */
-        .section-heading { margin-bottom: 26px; }
-        .section-heading h3 { font-size: 1.75rem; font-weight: 800; margin-bottom: 6px; }
-        .section-heading p { color: var(--text-sub); font-size: 0.96rem; }
-        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
+        .section-heading { margin-bottom: 24px; }
+        .section-heading h3 { font-size: 1.65rem; font-weight: 800; margin-bottom: 6px; }
+        .section-heading p { color: var(--text-sub); font-size: 0.95rem; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; width: 100%; }
 
         /* Interactive Quiz Modal */
         .quiz-modal {
@@ -345,7 +366,7 @@
             border-radius: 26px;
             max-width: 540px;
             width: 100%;
-            padding: 34px;
+            padding: 30px 24px;
             position: relative;
             box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85);
         }
@@ -388,21 +409,55 @@
                 grid-template-columns: 1fr;
             }
             .video-grid-6col {
-                grid-template-columns: repeat(6, 1fr);
+                grid-template-columns: repeat(4, 1fr);
             }
         }
         @media (max-width: 900px) {
-            .sidebar { width: 100%; position: relative; flex-direction: row; align-items: center; padding: 14px 5%; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
-            .brand-logo { margin-bottom: 0; }
-            .nav-menu { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+            body {
+                display: block;
+            }
+            .sidebar {
+                width: 100%;
+                position: relative;
+                bottom: auto;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 14px 16px;
+                border-right: none;
+                border-bottom: 1px solid rgba(255,255,255,0.08);
+            }
+            .brand-logo {
+                margin-bottom: 12px;
+                padding-left: 4px;
+                font-size: 1.25rem;
+            }
+            .nav-menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .nav-item {
+                padding: 8px 12px;
+                font-size: 0.84rem;
+                gap: 6px;
+            }
             .sidebar-footer { display: none; }
-            .main-wrapper { margin-left: 0; }
-            .hero-section { min-height: 360px; }
-            .hero-brand-display h1 { font-size: 2.5rem; }
-            .video-grid-6col { grid-template-columns: repeat(3, 1fr); }
+            .main-wrapper {
+                margin-left: 0;
+                width: 100%;
+            }
+            .hero-section {
+                min-height: 300px;
+                padding: 36px 20px;
+            }
+            .hero-brand-display h1 { font-size: 2.35rem; }
+            .hero-brand-display p { font-size: 0.98rem; }
+            .tab-panel { padding: 24px 16px; }
+            .video-grid-6col { grid-template-columns: repeat(3, 1fr); gap: 10px; }
         }
         @media (max-width: 540px) {
-            .video-grid-6col { grid-template-columns: repeat(2, 1fr); }
+            .hero-brand-display h1 { font-size: 2.05rem; }
+            .video-grid-6col { grid-template-columns: repeat(2, 1fr); gap: 10px; }
         }
     </style>
 </head>
@@ -438,23 +493,23 @@
             </div>
         </section>
 
-        <!-- TAB 1: DASHBOARD (Scroll Down to View Split Layout) -->
+        <!-- TAB 1: DASHBOARD -->
         <section id="tab-dashboard" class="tab-panel active">
             <div class="dashboard-split-layout">
 
-                <!-- CENTER MAIN AREA: 6-Per-Row YouTube Thumbnails Only -->
+                <!-- CENTER MAIN AREA: YouTube Thumbnails -->
                 <div class="center-showcase-area" id="center-main-content">
                     <div class="video-grid-6col" id="youtube-gallery-grid"></div>
                 </div>
 
-                <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards Stacked Top-to-Bottom) -->
+                <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards) -->
                 <aside class="right-tools-column">
                     <div class="right-column-header">
                         <h3>Interactive Orbit Suite</h3>
-                        <span>Scroll down to explore all quizzes & tools</span>
+                        <span>Explore all couple quizzes & tools</span>
                     </div>
 
-                    <!-- Featured Quiz Card: Are Your Orbits Truly in Sync? -->
+                    <!-- Featured Quiz Card -->
                     <div class="tool-card featured-quiz-card">
                         <div>
                             <span class="badge-platform">✨ STARGAZING WITH DUOORBIT</span>
@@ -631,7 +686,7 @@
             </div>
         </section>
 
-        <!-- TAB 3: GUIDES & ARTICLES (All 12 Linked Full SEO Articles) -->
+        <!-- TAB 3: GUIDES & ARTICLES -->
         <section id="tab-guides" class="tab-panel">
             <div class="section-heading">
                 <h3>Relationship Guides & Wellness Articles</h3>
@@ -737,14 +792,13 @@
             </div>
         </section>
 
-        <!-- TAB 4: COMMUNITY (With Official DuoOrbitLovers Social Links) -->
+        <!-- TAB 4: COMMUNITY -->
         <section id="tab-community" class="tab-panel">
             <div class="section-heading">
                 <h3>DuoOrbit Lovers Community</h3>
                 <p>Connect with couples worldwide, follow our daily relationship shorts, and share your orbit insights.</p>
             </div>
             <div class="tools-grid">
-                <!-- Card 1: Share Orbit Score -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">✨ COUPLE CHALLENGE</span>
@@ -758,7 +812,6 @@
                     </div>
                 </div>
 
-                <!-- Card 2: Official Social Channels -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">🌐 OFFICIAL CHANNELS</span>
@@ -772,7 +825,6 @@
                     </div>
                 </div>
 
-                <!-- Card 3: Ask the Community / Suggest a Topic -->
                 <div class="tool-card">
                     <div>
                         <span class="badge-platform">💌 READER SUBMISSIONS</span>
@@ -798,7 +850,7 @@
             <div class="tool-card">
                 <p><strong>Domain:</strong> https://duoorbit.com</p>
                 <p><strong>Privacy & Terms:</strong> All calculator measurements run locally in your browser for 100% privacy.</p>
-                <div style="display:flex; gap:16px; margin-top:10px;">
+                <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:10px;">
                     <a href="about.html" style="color:var(--gold-accent); text-decoration:none;">About Us</a>
                     <a href="privacy.html" style="color:var(--gold-accent); text-decoration:none;">Privacy Policy</a>
                     <a href="terms.html" style="color:var(--gold-accent); text-decoration:none;">Terms of Service</a>
@@ -824,16 +876,12 @@
     </div>
 
     <script>
-        // ==========================================
-        // YOUR YOUTUBE THUMBNAILS LIST (6 Per Row)
-        // ==========================================
         const youtubeVideos = [
             { id: "zbkG5JPh21c", thumb: "thumb1.png", title: "We Grew Old, But Love Never Did" },
             { id: "JXWsAwore-s", thumb: "thumb2.png", title: "The Psychology of Caring" },
             { id: "JxbmwxhWhBk", thumb: "https://i.ytimg.com/vi/JxbmwxhWhBk/oar2.jpg", title: "3 Secrets to Lasting Love" }
         ];
 
-        // Render 6-Column Thumbnails Only
         const galleryGrid = document.getElementById('youtube-gallery-grid');
 
         youtubeVideos.forEach(video => {
@@ -852,7 +900,6 @@
             galleryGrid.appendChild(link);
         });
 
-        // Sidebar Navigation Tabs & Direct Hash Support (#guides, #love-orbits, #community, #settings)
         function activateTab(tabName) {
             document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
             document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
@@ -881,7 +928,6 @@
             }
         });
 
-        // Tool 1: Name Sync
         document.getElementById('btn-name-sync').addEventListener('click', () => {
             const n1 = document.getElementById('name1').value.trim();
             const n2 = document.getElementById('name2').value.trim();
@@ -893,7 +939,6 @@
             out.innerHTML = `<strong>${n1} & ${n2}: ${score}% Orbit Resonance!</strong><br>Strong emotional harmony and shared curiosity keep your connection glowing.`;
         });
 
-        // Tool 2: Quick Zodiac
         document.getElementById('btn-zodiac-quick').addEventListener('click', () => {
             const z1 = document.getElementById('z1').value;
             const z2 = document.getElementById('z2').value;
@@ -905,7 +950,6 @@
                 : `<strong>${z1} + ${z2}: 81% Growth Orbit! 💫</strong><br>Your differences inspire balance, excitement, and fresh perspectives.`;
         });
 
-        // Tool 3: Love Language
         document.getElementById('btn-love-lang').addEventListener('click', () => {
             const tips = {
                 words: "Send an unexpected voice note or handwritten message appreciating one specific thing they did today.",
@@ -920,7 +964,6 @@
             out.innerHTML = `<strong>Today's Spark:</strong> ${tips[val]}`;
         });
 
-        // Tool 4: Date Night
         document.getElementById('btn-date-idea').addEventListener('click', () => {
             const ideas = {
                 cozy: "Cook a new recipe together with acoustic music playing and no screens allowed.",
@@ -933,7 +976,6 @@
             out.innerHTML = `<strong>Curated Date:</strong> ${ideas[mood]}`;
         });
 
-        // Tool 5: Quick BMI Harmony
         document.getElementById('btn-quick-bmi').addEventListener('click', () => {
             const h = parseFloat(document.getElementById('quick-h').value);
             const w = parseFloat(document.getElementById('quick-w').value);
@@ -944,7 +986,6 @@
             out.innerHTML = `<strong>BMI Index: ${bmi}</strong> — Want your full visual silhouette & Hourglass/Pear shape analysis? <a href="body-shape-calculator.html" style="color:#fff; text-decoration:underline;">Open Full Calculator →</a>`;
         });
 
-        // Tool 6: Deep Question
         const deepQuestions = [
             "What is one small daily ritual that makes you feel deeply loved?",
             "If we could wake up anywhere in the world tomorrow morning, where would you choose?",
@@ -958,7 +999,6 @@
             out.innerHTML = `<strong>Ask Tonight:</strong> "${q}"`;
         });
 
-        // Community Tab Actions
         document.getElementById('btn-copy-invite').addEventListener('click', () => {
             const out = document.getElementById('out-copy-invite');
             if (navigator.clipboard) {
@@ -977,7 +1017,6 @@
             document.getElementById('comm-msg').value = '';
         });
 
-        // Couple Quiz Logic
         const quizData = [
             { q: "How do you and your partner best recharge after a long week?", opts: ["Quiet cozy night talking at home", "Exploring a new place or outdoor adventure", "Cooking a great meal & listening to music"] },
             { q: "When a small misunderstanding happens, what helps most?", opts: ["Talking calmly right away", "Taking 15 minutes to cool down, then reconnecting", "Sharing a hug and reminding each other we're on the same team"] },
