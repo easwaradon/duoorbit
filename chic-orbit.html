@@ -13,10 +13,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="12a8b0e276930067108c6ac2ab1b25b8"/>
-    <title>Chic Orbit — Curated Holiday Gifts & Timeless Style | DuoOrbit</title>
-    <meta name="description" content="Explore Chic Orbit by DuoOrbit: Curated seasonal holiday gifts, flattering outfits tailored to your body shape, couple gifts, and celestial zodiac jewelry.">
-    <meta name="keywords" content="Chic Orbit, DuoOrbit, holiday gift guide, outfits by body shape, couple gifts, zodiac necklace, luxury fashion picks">
+    <title>Chic Orbit — Curated Holiday Gifts &amp; Timeless Style | DuoOrbit</title>
+    <meta name="description" content="No notes, just style. Explore Chic Orbit by DuoOrbit: Curated seasonal holiday gifts, flattering outfits tailored to your body shape, couple gifts, bags & shoes, and celestial zodiac jewelry.">
+    <meta name="keywords" content="Chic Orbit, DuoOrbit, holiday gift guide, outfits by body shape, couple gifts, zodiac necklace, luxury fashion picks, trending fashion 2026">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://duoorbit.com/chic-orbit.html">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chic Orbit — Curated Holiday Gifts &amp; Timeless Style | DuoOrbit">
+    <meta property="og:description" content="No notes, just style. Curated holiday gifts, outfits by body shape, couple style, bags & shoes, and zodiac picks.">
+    <meta property="og:url" content="https://duoorbit.com/chic-orbit.html">
+    <meta property="og:site_name" content="DuoOrbit">
+
+    <!-- JSON-LD Structured Data for Google & ChatGPT AI Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "name": "Chic Orbit — Curated Holiday Gifts & Timeless Style",
+          "description": "Curated seasonal holiday gifts, flattering outfits tailored to your body shape, couple gifts, bags, footwear, and celestial zodiac jewelry by DuoOrbit.",
+          "url": "https://duoorbit.com/chic-orbit.html",
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "DuoOrbit",
+            "url": "https://duoorbit.com"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What categories and style guides are available on Chic Orbit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Chic Orbit features 6 curated edits with dedicated style guides: Trending Now, Holiday Gifts, Outfits by Shape, Couple Style, Zodiac Picks, and Bags & Shoes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I find outfits tailored to my body shape or zodiac sign?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use DuoOrbit's free Body Shape Calculator and Zodiac Compatibility tools linked on Chic Orbit, or browse our Outfits by Shape and Zodiac Picks style guides."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -271,13 +321,83 @@
             background: var(--accent-gold);
         }
 
+        /* Editorial Style Guides Hub (6 Categories + Featured Guide) */
+        .guides-hub {
+            background: #FFFFFF;
+            border: 1px solid var(--border-soft);
+            border-radius: 20px;
+            padding: 36px;
+            margin-top: 56px;
+        }
+        .guides-hub-header {
+            text-align: center;
+            margin-bottom: 26px;
+        }
+        .guides-hub-header h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.1rem;
+            margin-bottom: 8px;
+        }
+        .guides-hub-header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .guides-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 18px;
+        }
+        .guide-card {
+            background: var(--bg-cream);
+            border: 1px solid var(--border-soft);
+            border-radius: 14px;
+            padding: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.2s ease;
+        }
+        .guide-card:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
+        }
+        .guide-card-tag {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-gold);
+            margin-bottom: 6px;
+        }
+        .guide-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.32rem;
+            line-height: 1.25;
+            margin-bottom: 8px;
+        }
+        .guide-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+        .guide-card-cta {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
         /* Interactive Tool Cross-Links */
         .tools-banner {
             background: #FFFFFF;
             border: 1px solid var(--border-soft);
             border-radius: 20px;
             padding: 36px;
-            margin-top: 56px;
+            margin-top: 32px;
             text-align: center;
         }
         .tools-banner h2 {
@@ -337,6 +457,7 @@
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.35rem; }
             .product-grid { grid-template-columns: 1fr; }
+            .guides-hub, .tools-banner { padding: 24px 18px; }
         }
     </style>
 </head>
@@ -344,11 +465,11 @@
 
     <header>
         <a href="chic-orbit.html" class="brand">Chic <span>Orbit</span></a>
-        <a href="index.html#love-orbits" class="back-link">← Back to Love Orbits & Tools</a>
+        <a href="index.html#love-orbits" class="back-link">← Back to Love Orbits &amp; Tools</a>
     </header>
 
     <section class="hero">
-        <span class="hero-eyebrow">Seasonal Edit • 2026</span>
+        <span class="hero-eyebrow">No Notes, Just Style • 2026</span>
         <h1>Curated Holiday Gifts &amp; Timeless Style</h1>
         <p>Thoughtfully selected seasonal gifts, flattering silhouettes tailored to your body shape, and cosmic keepsakes—styled on a clean canvas so every piece shines.</p>
     </section>
@@ -806,7 +927,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 2 (Navy Blue Hawaiian Set) -->
+            <!-- Couple Style 2 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Tropical Duo</span>
@@ -822,7 +943,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 3 (PATPAT Family/Couple Hawaiian) -->
+            <!-- Couple Style 3 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Vacation Edit</span>
@@ -838,7 +959,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 4 (Couple Matching Swimwear) -->
+            <!-- Couple Style 4 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Beach &amp; Pool</span>
@@ -854,7 +975,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 5 (EISHOPEER Cotton Matching Pajamas) -->
+            <!-- Couple Style 5 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Cozy Nights</span>
@@ -870,7 +991,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 6 (LecGee Festive Couples Matching Sleepwear Set) -->
+            <!-- Couple Style 6 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Festive Loungewear</span>
@@ -886,7 +1007,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 7 (King & Queen Kitchen Aprons) -->
+            <!-- Couple Style 7 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Wedding &amp; Kitchen</span>
@@ -902,7 +1023,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 8 (Hubby & Wifey 2026 Caps) -->
+            <!-- Couple Style 8 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Newlywed Gift</span>
@@ -918,7 +1039,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 9 (Muscle Santa Funny Pullover) -->
+            <!-- Couple Style 9 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Holiday Party Fun</span>
@@ -934,7 +1055,7 @@
                 </div>
             </article>
 
-            <!-- Couple Style 10 (Tevimum Tiger Mountain Landscape Set) -->
+            <!-- Couple Style 10 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Artistic Resort Edit</span>
@@ -952,7 +1073,7 @@
 
             <!-- ================= ZODIAC PICKS (10 ITEMS) ================= -->
 
-            <!-- Zodiac Picks 1 (Original) -->
+            <!-- Zodiac Picks 1 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">All 12 Signs</span>
@@ -1275,6 +1396,78 @@
             </article>
 
         </div>
+
+        <!-- Editorial Style Guides Hub (All 6 Categories + Featured Guide) -->
+        <section class="guides-hub">
+            <div class="guides-hub-header">
+                <h2>Chic Orbit Editorial Style Guides</h2>
+                <p>Explore our complete styling breakdowns, fit tips, and curated gift checklists for every category.</p>
+            </div>
+            <div class="guides-grid">
+                <a href="trending-now-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">🔥 Trending Now Guide</div>
+                        <h3>Western Fringe, Cozy Knits &amp; Statement Boots</h3>
+                        <p>How to wear suede fringe jackets, cable-knit sweater dresses, and iconic cold-weather boots.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Trend Guide →</span>
+                </a>
+
+                <a href="holiday-gifts-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">🎁 Holiday Gifts Guide</div>
+                        <h3>2026 Holiday Gift Guide for Her</h3>
+                        <p>Thoughtful lavender spa baskets, satin beauty sleep sets, soy candles, and insulated tumblers.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Gift Guide →</span>
+                </a>
+
+                <a href="outfits-by-shape-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">👗 Outfits by Shape Guide</div>
+                        <h3>Flattering Silhouettes for Your Body Frame</h3>
+                        <p>Wrap dresses, high-waisted wide-leg trousers, and blazers tailored for Hourglass, Pear, Apple &amp; Rectangle shapes.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Silhouette Guide →</span>
+                </a>
+
+                <a href="couple-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">💑 Couple Style Guide</div>
+                        <h3>Coordinated Resort Wear, Pajamas &amp; Newlywed Gifts</h3>
+                        <p>Matching tropical vacation outfits, cozy cotton sleepwear, and keepsake gifts for two.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Couple Guide →</span>
+                </a>
+
+                <a href="zodiac-picks-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">🔮 Zodiac Picks Guide</div>
+                        <h3>Celestial Jewelry, Crystal Candles &amp; Cosmic Decor</h3>
+                        <p>Constellation necklaces, 3D laser-engraved crystal balls, and starry gifts for all 12 signs.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Zodiac Guide →</span>
+                </a>
+
+                <a href="bags-and-shoes-style-guide.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">👜 Bags &amp; Shoes Guide</div>
+                        <h3>Everyday Carryalls, Weekenders &amp; Comfort Shoes</h3>
+                        <p>Leather totes, 38L weekender bags, hand-painted footwear, and cushioned travel loafers.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Bags &amp; Shoes Guide →</span>
+                </a>
+
+                <a href="vintage-brown-hobo-bag-work-style.html" class="guide-card">
+                    <div>
+                        <div class="guide-card-tag">✨ Featured Workwear Edit</div>
+                        <h3>Whatever Your Title, Walk With Pride: Vintage Brown Hobo Bag</h3>
+                        <p>5 career-ready ways to style one convertible distressed brown hobo bag from entry-level to executive.</p>
+                    </div>
+                    <span class="guide-card-cta">Read Work Bag Guide →</span>
+                </a>
+            </div>
+        </section>
 
         <!-- Cross-promotion to Interactive Tools -->
         <section class="tools-banner">
