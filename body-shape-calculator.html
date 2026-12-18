@@ -11,14 +11,14 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Body Shape Calculator & Visual BMI Silhouette Checker | DuoOrbit</title>
-    <meta name="description" content="Free online Body Shape Calculator & Visual Silhouette Generator. Calculate your exact body type (Hourglass, Pear, Apple, Rectangle, Inverted Triangle) using bust, waist, and hip measurements or check your visual BMI silhouette.">
-    <meta name="keywords" content="body shape calculator, female body shape calculator, male body shape calculator, hourglass pear apple rectangle calculator, visual bmi calculator, body silhouette generator, waist to hip ratio calculator, DuoOrbit">
+    <title>Body Proportions & Type Calculator — Visual BMI & Ratios | DuoOrbit</title>
+    <meta name="description" content="Check body proportions, body ratios, body type, and a visual BMI calculator in one place. Explore balanced silhouette insights and perfect proportions on DuoOrbit.">
+    <meta name="keywords" content="body shape calculator, body proportions, body type calculator, visual bmi calculator, perfect proportions, body ratios, body visualiser, hourglass pear apple rectangle calculator, DuoOrbit">
     <meta name="author" content="DuoOrbit">
     <link rel="canonical" href="https://duoorbit.com/body-shape-calculator.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Body Shape Calculator & Visual Silhouette Checker - DuoOrbit">
-    <meta property="og:description" content="Find your true body shape (Hourglass, Pear, Rectangle, Apple, Inverted Triangle) and generate an instant glowing visual silhouette diagram.">
+    <meta property="og:title" content="Body Proportions & Type Calculator — Visual BMI & Ratios | DuoOrbit">
+    <meta property="og:description" content="Check body proportions, body ratios, body type, and a visual BMI calculator in one place. Explore balanced silhouette insights and perfect proportions on DuoOrbit.">
     <meta property="og:url" content="https://duoorbit.com/body-shape-calculator.html">
     <meta property="og:site_name" content="DuoOrbit">
 
@@ -71,7 +71,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root { --bg-dark: #05030a; --card-bg: rgba(18, 12, 34, 0.88); --card-border: rgba(255, 255, 255, 0.14); --pink-accent: #f43f5e; --gold-accent: #f59e0b; --pink-gradient: linear-gradient(135deg, #f43f5e, #fb7185); --text-main: #ffffff; --text-sub: #cbd5e1; }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
         body { background-color: var(--bg-dark); background-image: radial-gradient(circle at top right, rgba(244, 63, 94, 0.15), transparent 45%), radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.12), transparent 45%); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; }
         header { background: rgba(12, 8, 23, 0.94); border-bottom: 1px solid rgba(255, 255, 255, 0.08); backdrop-filter: blur(20px); padding: 18px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
         .brand-logo { font-size: 1.4rem; font-weight: 800; letter-spacing: 1.5px; background: linear-gradient(135deg, #fff 0%, var(--gold-accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none; text-transform: uppercase; }
@@ -134,6 +134,9 @@
         .shape-item h4 { color: #fb7185; font-size: 1.05rem; margin-bottom: 6px; }
         .faq-item { border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 16px; margin-top: 16px; }
         .faq-item strong { color: #ffffff; display: block; margin-bottom: 6px; font-size: 1.02rem; }
+        .internal-links-box { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+        .internal-links-box a { color: var(--gold-accent); text-decoration: none; font-weight: 600; margin-right: 16px; }
+        .internal-links-box a:hover { text-decoration: underline; }
 
         footer { text-align: center; padding: 24px; color: #94a3b8; font-size: 0.85rem; border-top: 1px solid rgba(255, 255, 255, 0.06); background: rgba(5, 3, 10, 0.95); }
         footer a { color: var(--gold-accent); text-decoration: none; margin: 0 8px; }
@@ -158,8 +161,8 @@
 
         <div class="hero-header">
             <span class="card-tag">⚖️ VISUAL BODY SHAPE & SILHOUETTE CHECKER</span>
-            <h1>Body Shape Calculator & Visual Silhouette</h1>
-            <p>Calculate your exact body type (Hourglass, Pear, Apple, Rectangle, Inverted Triangle) from your measurements, or generate a visual BMI silhouette diagram.</p>
+            <h1>Body Proportions, Ratios & Visual BMI Guide</h1>
+            <p>Use our body type calculator and body visualiser to explore shoulder-to-waist ratios, balanced silhouettes, and healthy visual BMI context without rigid labels.</p>
         </div>
 
         <div class="mode-tabs">
@@ -291,6 +294,11 @@
                 <strong>What is a healthy Waist-to-Hip Ratio (WHR)?</strong>
                 <p>According to general wellness guidelines, a waist-to-hip ratio of 0.85 or lower for women and 0.90 or lower for men is associated with balanced cardiovascular wellness.</p>
             </div>
+
+            <div class="internal-links-box">
+                <a href="zodiac-compatibility.html">🔮 Zodiac Compatibility Calculator</a>
+                <a href="index.html#love-orbits">🌌 Explore More Love Orbits</a>
+            </div>
         </article>
     </main>
 
@@ -306,7 +314,6 @@
         document.addEventListener("DOMContentLoaded", function() {
             const STORE_ID = "duoorbit-20";
 
-            // Curated Affiliate Outfit & Foundation Recommendations by Shape & Gender (4 Cards each)
             const STYLE_PICKS = {
                 female: {
                     hourglass: [
@@ -391,7 +398,6 @@
                 `).join('');
             }
 
-            // Mode Tab Switching
             const tabTrue = document.getElementById('tab-true-shape');
             const tabBmi = document.getElementById('tab-bmi-shape');
             const panelTrue = document.getElementById('panel-true-shape');
@@ -410,7 +416,6 @@
                 resultBox.classList.add('hidden');
             });
 
-            // Dynamic Unit Labels
             document.getElementById('shape-unit').addEventListener('change', function() {
                 const u = this.value;
                 document.getElementById('label-bust').innerText = `Bust / Chest (${u})`;
@@ -452,7 +457,6 @@
                 </svg>`;
             }
 
-            // Calculator 1: True Body Shape (Bust/Waist/Hip)
             document.getElementById('btn-calc-true-shape').addEventListener('click', function() {
                 const bust = parseFloat(document.getElementById('meas-bust').value);
                 const waist = parseFloat(document.getElementById('meas-waist').value);
@@ -510,7 +514,6 @@
                 resultBox.classList.remove('hidden');
             });
 
-            // Calculator 2: Visual BMI Silhouette
             document.getElementById('btn-calc-body').addEventListener('click', function() {
                 const unit = document.getElementById('body-unit').value;
                 const gender = document.getElementById('body-gender').value;
