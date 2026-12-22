@@ -4,563 +4,229 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1504734131164936"
      crossorigin="anonymous"></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MW7ZTJ74"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Body Proportions & Type Calculator — Visual BMI & Ratios | DuoOrbit</title>
-    <meta name="description" content="Check body proportions, body ratios, body type, and a visual BMI calculator in one place. Explore balanced silhouette insights and perfect proportions on DuoOrbit.">
-    <meta name="keywords" content="body shape calculator, body proportions, body type calculator, visual bmi calculator, perfect proportions, body ratios, body visualiser, hourglass pear apple rectangle calculator, DuoOrbit">
-    <meta name="author" content="DuoOrbit">
+    <title>Body Proportions &amp; Visual BMI Calculator | DuoOrbit</title>
+    <meta name="description" content="Calculate body shape proportions, waist-to-hip ratio, and visual BMI context with Metric and Imperial units.">
     <link rel="canonical" href="https://duoorbit.com/body-shape-calculator.html">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Body Proportions & Type Calculator — Visual BMI & Ratios | DuoOrbit">
-    <meta property="og:description" content="Check body proportions, body ratios, body type, and a visual BMI calculator in one place. Explore balanced silhouette insights and perfect proportions on DuoOrbit.">
-    <meta property="og:url" content="https://duoorbit.com/body-shape-calculator.html">
-    <meta property="og:site_name" content="DuoOrbit">
-
-    <!-- WebApplication & FAQ Schema for Google Rich Snippets -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebApplication",
-          "name": "DuoOrbit Body Shape Calculator & Visual Silhouette Checker",
-          "url": "https://duoorbit.com/body-shape-calculator.html",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "All",
-          "description": "Free interactive body shape calculator and visual silhouette generator supporting bust-waist-hip body typing and metric/imperial BMI calculation."
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How do I calculate my exact body shape?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Measure the fullest part of your bust or shoulders, the narrowest part of your natural waist, and the widest part of your hips. Enter those three numbers into the True Body Shape Calculator to classify your proportions into Hourglass, Pear, Inverted Triangle, Rectangle, or Apple."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the 5 main body shapes?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The five classic body shapes are Hourglass (balanced bust and hips with a defined narrow waist), Pear or Triangle (hips wider than shoulders/bust), Inverted Triangle (shoulders/bust broader than hips), Rectangle (similar bust, waist, and hip measurements), and Apple or Round (fuller midsection relative to hips)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does this body shape calculator work in both inches and centimeters?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Because body shape is determined by proportional differences and ratios between your bust, waist, and hips, you can enter your measurements in either inches or centimeters for accurate results."
-              }
-            }
-          ]
-        }
-      ]
-    }
-    </script>
-
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        :root { --bg-dark: #05030a; --card-bg: rgba(18, 12, 34, 0.88); --card-border: rgba(255, 255, 255, 0.14); --pink-accent: #f43f5e; --gold-accent: #f59e0b; --pink-gradient: linear-gradient(135deg, #f43f5e, #fb7185); --text-main: #ffffff; --text-sub: #cbd5e1; }
+        :root {
+            --bg-dark: #0b0a0d;
+            --card-bg: rgba(20, 18, 24, 0.94);
+            --card-border: rgba(212, 175, 55, 0.24);
+            --gold-accent: #d4af37;
+            --gold-soft: #ead7a1;
+            --ivory: #f7f3eb;
+            --gold-gradient: linear-gradient(135deg, #e5c76b 0%, #b88c2a 100%);
+            --text-main: #f7f3eb;
+            --text-sub: #b8b0a4;
+        }
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
-        body { background-color: var(--bg-dark); background-image: radial-gradient(circle at top right, rgba(244, 63, 94, 0.15), transparent 45%), radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.12), transparent 45%); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; }
-        header { background: rgba(12, 8, 23, 0.94); border-bottom: 1px solid rgba(255, 255, 255, 0.08); backdrop-filter: blur(20px); padding: 18px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
-        .brand-logo { font-size: 1.4rem; font-weight: 800; letter-spacing: 1.5px; background: linear-gradient(135deg, #fff 0%, var(--gold-accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none; text-transform: uppercase; }
-        .nav-links { display: flex; gap: 20px; align-items: center; }
-        .nav-links a { color: var(--text-sub); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
-        .nav-links a:hover, .nav-links a.active { color: var(--gold-accent); }
-        main { max-width: 940px; width: 100%; margin: 0 auto; padding: 36px 5% 46px; flex: 1; }
-        .back-bar { margin-bottom: 22px; }
-        .back-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 10px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.4); color: #fde68a; font-size: 0.88rem; font-weight: 700; text-decoration: none; transition: 0.2s; }
-        .back-btn:hover { background: rgba(245, 158, 11, 0.24); }
-        .hero-header { text-align: center; margin-bottom: 34px; }
-        .card-tag { display: inline-block; background: rgba(245, 158, 11, 0.15); color: var(--gold-accent); font-size: 0.75rem; font-weight: 700; padding: 6px 14px; border-radius: 8px; margin-bottom: 14px; letter-spacing: 0.5px; border: 1px solid rgba(245, 158, 11, 0.25); }
-        h1 { font-size: 2.35rem; font-weight: 800; line-height: 1.2; margin-bottom: 14px; background: linear-gradient(135deg, #ffffff 0%, #fbbf24 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero-header p { color: var(--text-sub); font-size: 1.04rem; max-width: 670px; margin: 0 auto; line-height: 1.6; }
+        body {
+            background-color: var(--bg-dark);
+            background-image:
+                radial-gradient(circle at 15% 0%, rgba(212, 175, 55, 0.12), transparent 42%),
+                radial-gradient(circle at 85% 100%, rgba(212, 175, 55, 0.08), transparent 45%);
+            color: var(--text-main); line-height: 1.65; min-height: 100vh;
+        }
+        .luxury-header {
+            position: sticky; top: 0; z-index: 100;
+            display: flex; justify-content: space-between; align-items: center;
+            gap: 16px; flex-wrap: wrap; padding: 18px 5%;
+            background: rgba(11, 10, 13, 0.96);
+            border-bottom: 1px solid var(--card-border); backdrop-filter: blur(18px);
+        }
+        .brand-logo {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.65rem; font-weight: 700; letter-spacing: 0.18em;
+            color: var(--ivory); text-decoration: none;
+        }
+        .top-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+        .top-nav a {
+            color: var(--text-sub); text-decoration: none; font-size: 0.82rem;
+            font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+        }
+        .top-nav a:hover, .top-nav a.active { color: var(--gold-accent); }
+        .pill-btn {
+            padding: 8px 14px; border-radius: 999px; border: 1px solid var(--card-border);
+            color: var(--gold-soft); text-decoration: none; font-size: 0.78rem;
+            letter-spacing: 0.08em; text-transform: uppercase;
+        }
+        .pill-btn:hover { background: var(--gold-gradient); color: #120e09; border-color: transparent; }
 
-        /* Mode Switch Tabs */
-        .mode-tabs { display: flex; gap: 12px; justify-content: center; margin-bottom: 26px; flex-wrap: wrap; }
-        .mode-btn { padding: 12px 22px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.05); color: var(--text-sub); font-weight: 700; font-size: 0.94rem; cursor: pointer; transition: all 0.2s; }
-        .mode-btn.active { background: var(--pink-gradient); color: #ffffff; border-color: transparent; box-shadow: 0 4px 20px rgba(244, 63, 94, 0.4); }
+        .page-wrap { max-width: 980px; margin: 0 auto; padding: 46px 5% 76px; }
+        .top-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+        .eyebrow { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-accent); margin-bottom: 8px; }
+        h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.2rem, 4.2vw, 3.2rem); font-weight: 600; line-height: 1.12; }
+        .unit-toggle { display: flex; gap: 8px; }
+        .unit-btn {
+            padding: 8px 14px; border-radius: 999px; border: 1px solid var(--card-border);
+            background: transparent; color: var(--text-sub); font-size: 0.8rem; cursor: pointer;
+        }
+        .unit-btn.active { background: var(--gold-gradient); color: #120e09; border-color: transparent; font-weight: 700; }
 
-        .calc-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 26px; padding: 36px; backdrop-filter: blur(22px); box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6); margin-bottom: 42px; }
-        .input-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
-        .input-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 20px; }
-        .input-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--text-sub); margin-bottom: 8px; }
-        .orbit-input, .orbit-select { width: 100%; padding: 14px 16px; border-radius: 12px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); color: #ffffff; font-size: 0.95rem; outline: none; }
-        .orbit-select option { background-color: #120c22; color: #ffffff; }
-        .orbit-input:focus, .orbit-select:focus { border-color: var(--gold-accent); }
-        .launch-btn { width: 100%; padding: 16px; border-radius: 14px; background: var(--pink-gradient); color: white; font-weight: 700; font-size: 1.05rem; border: none; cursor: pointer; box-shadow: 0 6px 25px rgba(244, 63, 94, 0.45); transition: transform 0.2s, box-shadow 0.2s; }
-        .launch-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(244, 63, 94, 0.65); }
-        .hidden { display: none !important; }
+        .grid-main { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; }
+        .card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; padding: 28px; }
+        .fields { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 18px; }
+        label { display: block; font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 6px; }
+        input {
+            width: 100%; padding: 11px 13px; border-radius: 10px;
+            background: #0e0d12; border: 1px solid var(--card-border); color: var(--ivory); font-size: 0.95rem;
+        }
+        .gold-btn {
+            width: 100%; padding: 13px 18px; border-radius: 12px; border: none;
+            background: var(--gold-gradient); color: #120e09; font-weight: 700;
+            font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+        }
+        .stat-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(212, 175, 55, 0.14); font-size: 0.92rem; }
+        .stat-row:last-child { border-bottom: none; }
+        .stat-label { color: var(--text-sub); }
+        .stat-val { color: var(--gold-soft); font-weight: 600; }
+        .shape-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; color: var(--gold-accent); margin-bottom: 8px; }
+        .bar-track { width: 100%; height: 10px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; margin: 12px 0 18px; }
+        .bar-fill { height: 100%; width: 50%; background: var(--gold-gradient); transition: width 0.3s ease; }
 
-        .result-box { margin-top: 28px; padding: 26px; border-radius: 20px; background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.3); text-align: center; }
-        .silhouette-stage { display: flex; align-items: center; justify-content: center; gap: 32px; margin-bottom: 18px; padding: 18px; border-radius: 16px; background: rgba(5, 3, 12, 0.65); border: 1px solid rgba(255, 255, 255, 0.08); }
-        .silhouette-svg { height: 200px; width: auto; filter: drop-shadow(0 0 15px rgba(245, 158, 11, 0.55)); }
-        .silhouette-metrics { text-align: left; font-size: 0.95rem; color: #cbd5e1; line-height: 1.85; }
-        .silhouette-metrics span { color: #fbbf24; font-weight: 700; }
-        .result-title { font-size: 1.7rem; font-weight: 800; color: var(--gold-accent); margin-bottom: 8px; }
-        .result-desc { font-size: 0.98rem; color: #e2e8f0; line-height: 1.65; max-width: 640px; margin: 0 auto; }
-
-        /* Affiliate Style Recommendations (2x2 Balanced Grid) */
-        .affiliate-box { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.12); text-align: center; }
-        .affiliate-heading { font-size: 1.15rem; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
-        .affiliate-sub { font-size: 0.85rem; color: var(--text-sub); margin-bottom: 18px; }
-        .outfit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; text-align: left; }
-        .outfit-card { background: rgba(12, 8, 23, 0.85); border: 1px solid rgba(245, 158, 11, 0.28); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s; }
-        .outfit-card:hover { transform: translateY(-3px); border-color: var(--gold-accent); }
-        .outfit-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--gold-accent); background: rgba(245, 158, 11, 0.14); padding: 3px 9px; border-radius: 6px; margin-bottom: 8px; width: fit-content; }
-        .outfit-title { font-size: 0.98rem; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
-        .outfit-note { font-size: 0.82rem; color: #cbd5e1; line-height: 1.45; margin-bottom: 14px; }
-        .amazon-btn { display: block; text-align: center; padding: 10px 14px; border-radius: 10px; background: linear-gradient(135deg, #f59e0b, #d97706); color: #05030a; font-weight: 800; font-size: 0.85rem; text-decoration: none; transition: opacity 0.2s; }
-        .amazon-btn:hover { opacity: 0.92; }
-        .affiliate-disclosure { font-size: 0.74rem; color: #94a3b8; margin-top: 14px; font-style: italic; }
-
-        .seo-content { background: rgba(18, 12, 34, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 22px; padding: 34px; line-height: 1.75; color: var(--text-sub); margin-bottom: 32px; }
-        .seo-content h2 { color: #ffffff; font-size: 1.5rem; margin-bottom: 14px; }
-        .seo-content h3 { color: var(--gold-accent); font-size: 1.15rem; margin: 22px 0 8px; }
-        .seo-content p { margin-bottom: 14px; font-size: 0.96rem; }
-        .shape-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 20px 0; }
-        .shape-item { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 14px; padding: 18px; }
-        .shape-item h4 { color: #fb7185; font-size: 1.05rem; margin-bottom: 6px; }
-        .faq-item { border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 16px; margin-top: 16px; }
-        .faq-item strong { color: #ffffff; display: block; margin-bottom: 6px; font-size: 1.02rem; }
-        .internal-links-box { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
-        .internal-links-box a { color: var(--gold-accent); text-decoration: none; font-weight: 600; margin-right: 16px; }
-        .internal-links-box a:hover { text-decoration: underline; }
-
-        footer { text-align: center; padding: 24px; color: #94a3b8; font-size: 0.85rem; border-top: 1px solid rgba(255, 255, 255, 0.06); background: rgba(5, 3, 10, 0.95); }
+        footer {
+            text-align: center; padding: 28px 5%; color: var(--text-sub);
+            font-size: 0.86rem; background: #08070a; border-top: 1px solid var(--card-border);
+        }
         footer a { color: var(--gold-accent); text-decoration: none; margin: 0 8px; }
-        .footer-disclosure { max-width: 720px; margin: 10px auto 0; font-size: 0.76rem; color: #64748b; }
-        @media (max-width: 720px) { .input-grid, .input-grid-3, .outfit-grid { grid-template-columns: 1fr; } .silhouette-stage { flex-direction: column; gap: 14px; } h1 { font-size: 1.85rem; } }
+        @media (max-width: 820px) { .grid-main { grid-template-columns: 1fr; } }
+        @media (max-width: 520px) { .fields { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
-    <header>
-        <a href="index.html" class="brand-logo">DuoOrbit</a>
-        <nav class="nav-links">
-            <a href="index.html">🌌 Home</a>
-            <a href="body-shape-calculator.html" class="active">⚖️ Body Shape Calculator</a>
-            <a href="zodiac-compatibility.html">🔮 Zodiac Matcher</a>
+    <header class="luxury-header">
+        <a href="index.html" class="brand-logo">DUOORBIT</a>
+        <nav class="top-nav" aria-label="Calculator Navigation">
+            <a href="index.html">← Home</a>
+            <a href="index.html#latest-posts">Guides</a>
+            <a href="index.html#calculators" class="active">Calculators</a>
+            <a href="index.html#chic-orbit">Shop</a>
+            <a href="chic-orbit.html">Chic Orbit</a>
         </nav>
+        <a href="zodiac-compatibility.html" class="pill-btn">Zodiac Matcher</a>
     </header>
 
-    <main>
-        <div class="back-bar">
-            <a href="index.html#love-orbits" class="back-btn">← Back to Love Orbits & Tools</a>
+    <main class="page-wrap">
+        <div class="top-bar">
+            <div>
+                <p class="eyebrow">Precision Tools · Body Proportions</p>
+                <h1>Body Proportions &amp; Visual BMI</h1>
+            </div>
+            <div class="unit-toggle" role="group" aria-label="Units">
+                <button type="button" class="unit-btn active" id="btn-metric">Metric (cm/kg)</button>
+                <button type="button" class="unit-btn" id="btn-imperial">Imperial (in/lb)</button>
+            </div>
         </div>
 
-        <div class="hero-header">
-            <span class="card-tag">⚖️ VISUAL BODY SHAPE & SILHOUETTE CHECKER</span>
-            <h1>Body Proportions, Ratios & Visual BMI Guide</h1>
-            <p>Use our body type calculator and body visualiser to explore shoulder-to-waist ratios, balanced silhouettes, and healthy visual BMI context without rigid labels.</p>
+        <div class="grid-main">
+            <section class="card">
+                <div class="fields">
+                    <div><label id="lbl-bust" for="m-bust">Bust / Chest (cm)</label><input id="m-bust" type="number" value="92" min="40" max="200"></div>
+                    <div><label id="lbl-waist" for="m-waist">Waist (cm)</label><input id="m-waist" type="number" value="70" min="35" max="180"></div>
+                    <div><label id="lbl-hips" for="m-hips">Hips (cm)</label><input id="m-hips" type="number" value="98" min="45" max="210"></div>
+                    <div><label id="lbl-height" for="m-height">Height (cm)</label><input id="m-height" type="number" value="165" min="100" max="240"></div>
+                    <div><label id="lbl-weight" for="m-weight">Weight (kg)</label><input id="m-weight" type="number" value="60" min="30" max="250"></div>
+                </div>
+                <button type="button" class="gold-btn" id="btn-calc-body">Update Proportions</button>
+            </section>
+
+            <aside class="card" aria-live="polite">
+                <p class="eyebrow">Silhouette Readout</p>
+                <div class="shape-title" id="out-shape">Hourglass</div>
+                <p id="out-tip" style="color:var(--text-sub);font-size:0.92rem;">Balanced bust and hip framing with defined waist tailoring.</p>
+                <div class="bar-track"><div class="bar-fill" id="bmi-bar"></div></div>
+                <div class="stat-row"><span class="stat-label">Waist-to-Hip Ratio</span><span class="stat-val" id="out-whr">0.71</span></div>
+                <div class="stat-row"><span class="stat-label">Bust-to-Hip Delta</span><span class="stat-val" id="out-delta">-6.0 cm</span></div>
+                <div class="stat-row"><span class="stat-label">BMI Context</span><span class="stat-val" id="out-bmi">22.0 (Nominal)</span></div>
+            </aside>
         </div>
-
-        <div class="mode-tabs">
-            <button type="button" class="mode-btn active" id="tab-true-shape">📐 True Body Shape (Bust / Waist / Hip)</button>
-            <button type="button" class="mode-btn" id="tab-bmi-shape">⚖️ Visual BMI Silhouette (Height / Weight)</button>
-        </div>
-
-        <section class="calc-card">
-            <!-- MODE 1: TRUE BODY SHAPE CALCULATOR -->
-            <div id="panel-true-shape">
-                <div class="input-grid">
-                    <div class="input-group">
-                        <label for="shape-unit">Measurement Unit</label>
-                        <select id="shape-unit" class="orbit-select">
-                            <option value="in">Inches (in)</option>
-                            <option value="cm">Centimeters (cm)</option>
-                        </select>
-                    </div>
-                    <div class="input-group">
-                        <label for="shape-gender">Silhouette Model</label>
-                        <select id="shape-gender" class="orbit-select">
-                            <option value="female">Feminine Proportions</option>
-                            <option value="male">Masculine Proportions</option>
-                        </select>
-                    </div>
-                </div>
-                <div class="input-grid-3">
-                    <div class="input-group">
-                        <label for="meas-bust" id="label-bust">Bust / Chest (in)</label>
-                        <input type="number" id="meas-bust" class="orbit-input" placeholder="e.g. 36">
-                    </div>
-                    <div class="input-group">
-                        <label for="meas-waist" id="label-waist">Natural Waist (in)</label>
-                        <input type="number" id="meas-waist" class="orbit-input" placeholder="e.g. 27">
-                    </div>
-                    <div class="input-group">
-                        <label for="meas-hip" id="label-hip">Hips (in)</label>
-                        <input type="number" id="meas-hip" class="orbit-input" placeholder="e.g. 38">
-                    </div>
-                </div>
-                <button type="button" id="btn-calc-true-shape" class="launch-btn">✨ Calculate My Body Shape & Silhouette</button>
-            </div>
-
-            <!-- MODE 2: VISUAL BMI SILHOUETTE -->
-            <div id="panel-bmi-shape" class="hidden">
-                <div class="input-grid">
-                    <div class="input-group">
-                        <label for="body-unit">Measurement System</label>
-                        <select id="body-unit" class="orbit-select">
-                            <option value="metric">Metric (cm / kg)</option>
-                            <option value="imperial">US Standard (inches / lbs)</option>
-                        </select>
-                    </div>
-                    <div class="input-group">
-                        <label for="body-gender">Silhouette Model</label>
-                        <select id="body-gender" class="orbit-select">
-                            <option value="female">Feminine Silhouette</option>
-                            <option value="male">Masculine Silhouette</option>
-                        </select>
-                    </div>
-                    <div class="input-group">
-                        <label for="body-height" id="label-height">Height (cm)</label>
-                        <input type="number" id="body-height" class="orbit-input" placeholder="e.g. 170">
-                    </div>
-                    <div class="input-group">
-                        <label for="body-weight" id="label-weight">Weight (kg)</label>
-                        <input type="number" id="body-weight" class="orbit-input" placeholder="e.g. 65">
-                    </div>
-                </div>
-                <button type="button" id="btn-calc-body" class="launch-btn">✨ Generate Visual BMI Silhouette</button>
-            </div>
-
-            <!-- SHARED VISUAL RESULT BOX + AFFILIATE STYLE GUIDE -->
-            <div id="body-result" class="result-box hidden">
-                <div class="silhouette-stage">
-                    <div id="silhouette-svg-container"></div>
-                    <div class="silhouette-metrics" id="silhouette-metrics-text"></div>
-                </div>
-                <div class="result-title" id="body-shape-title">Hourglass Silhouette ✨</div>
-                <p class="result-desc" id="body-shape-desc"></p>
-
-                <!-- DYNAMIC AMAZON AFFILIATE RECOMMENDATIONS (4 CARDS) -->
-                <div class="affiliate-box" id="affiliate-recommendations">
-                    <div class="affiliate-heading" id="affiliate-heading">✨ Curated Style Harmony Picks for Your Shape</div>
-                    <p class="affiliate-sub">Top-rated outfits & seamless foundation essentials tailored to flatter your exact silhouette:</p>
-                    <div class="outfit-grid" id="outfit-cards-container"></div>
-                    <p class="affiliate-disclosure">As an Amazon Associate, DuoOrbit earns from qualifying purchases at no extra cost to you.</p>
-                </div>
-            </div>
-        </section>
-
-        <article class="seo-content">
-            <h2>Complete Guide to the 5 Classic Body Shapes</h2>
-            <p>Every body has unique, natural proportions. Using a <strong>Body Shape Calculator</strong> helps you understand how your shoulders/bust, waist, and hips relate to one another—making outfit styling, tailored shopping, and partner fitness routines effortless.</p>
-
-            <div class="shape-grid">
-                <div class="shape-item">
-                    <h4>⏳ Hourglass Shape</h4>
-                    <p>Bust and hip measurements are nearly equal (within 5% of each other) with a well-defined, narrower natural waist.</p>
-                </div>
-                <div class="shape-item">
-                    <h4>🍐 Pear (Triangle) Shape</h4>
-                    <p>Hips and thighs are noticeably wider than the shoulders and bust, creating a graceful lower-body curve and defined waist.</p>
-                </div>
-                <div class="shape-item">
-                    <h4>🔻 Inverted Triangle</h4>
-                    <p>Shoulders or bust are broader than the hips, giving a strong, athletic upper-body silhouette.</p>
-                </div>
-                <div class="shape-item">
-                    <h4>📏 Rectangle (Athletic)</h4>
-                    <p>Bust, waist, and hip measurements are closely aligned, forming a balanced, streamlined vertical frame.</p>
-                </div>
-                <div class="shape-item">
-                    <h4>🍎 Apple (Round) Shape</h4>
-                    <p>Weight is carried primarily around the midsection/waist relative to slender hips and legs.</p>
-                </div>
-            </div>
-
-            <h3>Frequently Asked Questions (FAQ)</h3>
-            <div class="faq-item">
-                <strong>How do I measure myself accurately for the Body Shape Calculator?</strong>
-                <p>Use a flexible measuring tape held snug (not tight) parallel to the floor: measure around the fullest part of your bust/chest, the narrowest part of your natural waist (just above the navel), and the widest part of your hips.</p>
-            </div>
-            <div class="faq-item">
-                <strong>Can I use centimeters instead of inches?</strong>
-                <p>Yes! Body shape classification is based on proportional ratios and percentage differences between your bust, waist, and hips, so both inches and centimeters produce the exact same result.</p>
-            </div>
-            <div class="faq-item">
-                <strong>What is a healthy Waist-to-Hip Ratio (WHR)?</strong>
-                <p>According to general wellness guidelines, a waist-to-hip ratio of 0.85 or lower for women and 0.90 or lower for men is associated with balanced cardiovascular wellness.</p>
-            </div>
-
-            <div class="internal-links-box">
-                <a href="zodiac-compatibility.html">🔮 Zodiac Compatibility Calculator</a>
-                <a href="index.html#love-orbits">🌌 Explore More Love Orbits</a>
-            </div>
-        </article>
     </main>
 
     <footer>
-        © 2026 <a href="index.html">DuoOrbit</a> |
-        <a href="zodiac-compatibility.html">Zodiac Compatibility</a> |
-        <a href="questions-for-couples.html">Questions for Couples</a> |
+        © 2026 <a href="index.html">DuoOrbit</a> ·
+        <a href="zodiac-compatibility.html">Zodiac Compatibility</a> ·
         <a href="privacy.html">Privacy Policy</a>
-        <p class="footer-disclosure">Affiliate Disclosure: As an Amazon Associate I earn from qualifying purchases.</p>
     </footer>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const STORE_ID = "duoorbit-20";
+        let unit = "metric";
+        const bustEl = document.getElementById("m-bust");
+        const waistEl = document.getElementById("m-waist");
+        const hipsEl = document.getElementById("m-hips");
+        const heightEl = document.getElementById("m-height");
+        const weightEl = document.getElementById("m-weight");
 
-            const STYLE_PICKS = {
-                female: {
-                    hourglass: [
-                        { badge: "BEST FIT", title: "Belted Wrap Midi Dress", note: "Accentuates your defined waist while balancing bust and hip curves.", query: "womens+belted+wrap+midi+dress" },
-                        { badge: "EVERYDAY ESSENTIAL", title: "High-Waisted Curve Jeans", note: "Contoured waistband eliminates gapping and highlights natural symmetry.", query: "womens+high+waisted+curvy+jeans" },
-                        { badge: "FLATTERING TOP", title: "V-Neck Fitted Bodysuit", note: "Clean, tailored lines that frame your shoulders and waist effortlessly.", query: "womens+v+neck+fitted+bodysuit" },
-                        { badge: "SEAMLESS FOUNDATION", title: "Sculpting Seamless Shapewear & No-Show Briefs", note: "Smooths under fitted dresses without flattening your natural waist curve.", query: "womens+seamless+sculpting+shapewear+shorts+no+show+underwear" }
-                    ],
-                    pear: [
-                        { badge: "SILHOUETTE BALANCER", title: "Flowy A-Line Midi Skirt", note: "Skims gracefully over hips and thighs while cinching the waist.", query: "womens+high+waisted+a+line+midi+skirt" },
-                        { badge: "UPPER BODY FOCUS", title: "Off-Shoulder & Boat Neck Tops", note: "Draws attention upward to balance narrower shoulders with fuller hips.", query: "womens+off+shoulder+blouse+top" },
-                        { badge: "TAILORED LAYER", title: "Cropped Structured Blazer", note: "Hits right at the natural waist to create crisp upper-body proportion.", query: "womens+cropped+tailored+blazer" },
-                        { badge: "SEAMLESS FOUNDATION", title: "Anti-Chafing Thigh-Slimming Seamless Shorts", note: "Invisible under skirts and dresses for all-day hip and thigh comfort.", query: "womens+seamless+thigh+slimming+slip+shorts+underwear" }
-                    ],
-                    apple: [
-                        { badge: "MOST FLATTERING", title: "Empire Waist Flowy Dress", note: "Cinched just below the bust for an elongated, effortless drape.", query: "womens+empire+waist+maxi+dress" },
-                        { badge: "WARDROBE STAPLE", title: "V-Neck Tunic Blouse", note: "Creates a vertical neckline that elongates the torso comfortably.", query: "womens+v+neck+tunic+blouse" },
-                        { badge: "COMFORT & STYLE", title: "High-Rise Wide Leg Trousers", note: "Smooth tummy-control waistband paired with leg-lengthening drape.", query: "womens+high+rise+wide+leg+dress+pants" },
-                        { badge: "SEAMLESS FOUNDATION", title: "High-Waisted Tummy Control Seamless Briefs", note: "Gentle core support that creates a sleek, smooth foundation under tops.", query: "womens+high+waisted+tummy+control+seamless+underwear" }
-                    ],
-                    inverted: [
-                        { badge: "PROPORTION BUILDER", title: "Pleated Wide-Leg Palazzo Pants", note: "Adds graceful volume to the lower half to balance broader shoulders.", query: "womens+pleated+wide+leg+palazzo+pants" },
-                        { badge: "SOFT NECKLINE", title: "Scoop & V-Neck Soft Knit Top", note: "Softens the shoulder line while maintaining a sleek, modern look.", query: "womens+v+neck+soft+knit+top" },
-                        { badge: "FEMININE CURVE", title: "Peplum Waist Blouse", note: "Creates instant hip definition and balances athletic upper proportions.", query: "womens+peplum+waist+blouse" },
-                        { badge: "SEAMLESS FOUNDATION", title: "Supportive Wireless Smoothing Bra & Seamless Hipsters", note: "All-day upper support with smooth, invisible edges under fitted knits.", query: "womens+supportive+wireless+smoothing+bra+seamless+underwear" }
-                    ],
-                    rectangle: [
-                        { badge: "CURVE CREATOR", title: "Fit & Flare Belted Dress", note: "Defines the waist and adds soft movement through the skirt.", query: "womens+fit+and+flare+belted+dress" },
-                        { badge: "DIMENSION & TEXTURE", title: "Ruffle & Wrap Front Blouse", note: "Adds subtle volume and waist definition to an athletic frame.", query: "womens+wrap+front+ruffle+blouse" },
-                        { badge: "TAILORED DENIM", title: "Paperbag Waist Tapered Pants", note: "Cinched tie-waist creates an instant hourglass illusion.", query: "womens+paperbag+waist+pants" },
-                        { badge: "SEAMLESS FOUNDATION", title: "Waist-Defining Bodysuit & Seamless Cheeky Briefs", note: "Creates subtle waist contour and invisible comfort under any outfit.", query: "womens+waist+defining+seamless+bodysuit+shapewear" }
-                    ]
-                },
-                male: {
-                    hourglass: [
-                        { badge: "TAILORED FIT", title: "Athletic Slim-Fit Oxford Shirt", note: "Tapered waist cut highlights balanced shoulders and chest.", query: "mens+athletic+fit+oxford+dress+shirt" },
-                        { badge: "EVERYDAY ESSENTIAL", title: "Tapered Stretch Chino Pants", note: "Clean leg line that complements proportionate build.", query: "mens+athletic+tapered+stretch+chinos" },
-                        { badge: "SMART LAYER", title: "Structured Tailored Blazer", note: "Sharp shoulder framing with natural waist suppression.", query: "mens+slim+fit+casual+blazer" },
-                        { badge: "DAILY COMFORT", title: "Breathable Modal Boxer Briefs", note: "No-ride-up athletic fit engineered for all-day tailored comfort.", query: "mens+breathable+modal+boxer+briefs" }
-                    ],
-                    pear: [
-                        { badge: "SHOULDER BUILDER", title: "Structured Harrington Jacket", note: "Adds crisp structure to the upper torso for balanced proportions.", query: "mens+structured+harrington+jacket" },
-                        { badge: "CLEAN SILHOUETTE", title: "Straight-Fit Dark Wash Jeans", note: "Streamlines the lower half for a tall, balanced profile.", query: "mens+straight+fit+dark+wash+jeans" },
-                        { badge: "UPPER FOCUS", title: "Textured Crewneck Sweater", note: "Draws visual focus upward to broaden the chest and shoulders.", query: "mens+textured+crewneck+sweater" },
-                        { badge: "DAILY COMFORT", title: "Performance Stretch Boxer Briefs", note: "Smooth, chafe-free leg fit for active movement and comfort.", query: "mens+performance+stretch+boxer+briefs" }
-                    ],
-                    apple: [
-                        { badge: "VERTICAL LINE", title: "Unstructured Open Overshirt", note: "Creates clean vertical lines that elongate the torso.", query: "mens+casual+button+down+overshirt" },
-                        { badge: "COMFORT FIT", title: "Flex-Waist Straight Trousers", note: "All-day waist comfort with a sharp, tailored leg drape.", query: "mens+flex+waist+straight+fit+chinos" },
-                        { badge: "CLASSIC STAPLE", title: "V-Neck Merino Layering Sweater", note: "Frames the face and elongates the upper body effortlessly.", query: "mens+v+neck+merino+wool+sweater" },
-                        { badge: "DAILY COMFORT", title: "Soft-Waistband Cotton Stretch Trunks", note: "Roll-free comfort waistband designed for effortless daily wear.", query: "mens+soft+waistband+cotton+stretch+boxer+briefs" }
-                    ],
-                    inverted: [
-                        { badge: "ATHLETIC CUT", title: "Muscle-Fit Stretch Polo Shirt", note: "Tailored to accommodate broad shoulders without billowing at the waist.", query: "mens+athletic+stretch+polo+shirt" },
-                        { badge: "BALANCED LOWER", title: "Relaxed Straight-Leg Chinos", note: "Adds balanced proportion below a broad, athletic upper body.", query: "mens+relaxed+straight+chinos" },
-                        { badge: "SMART CASUAL", title: "Quarter-Zip Knit Pullover", note: "Clean, minimalist chest line tailored for athletic frames.", query: "mens+quarter+zip+knit+pullover" },
-                        { badge: "DAILY COMFORT", title: "Fitted Crewneck Undershirt Multipack", note: "Smooth base layer under dress shirts and polos for athletic builds.", query: "mens+fitted+crewneck+undershirt+pack" }
-                    ],
-                    rectangle: [
-                        { badge: "DIMENSION BUILDER", title: "Layered Bomber Jacket", note: "Adds structured shoulder width and modern layered depth.", query: "mens+classic+bomber+jacket" },
-                        { badge: "TEXTURED TOP", title: "Waffle-Knit Henley Shirt", note: "Button placket and texture add visual interest to the chest.", query: "mens+waffle+knit+henley+shirt" },
-                        { badge: "MODERN FIT", title: "Slim-Straight Stretch Denim", note: "Clean, versatile cut suited for a balanced vertical frame.", query: "mens+slim+straight+stretch+jeans" },
-                        { badge: "DAILY COMFORT", title: "Micro-Modal Everyday Boxer Briefs", note: "Lightweight, breathable base layer for everyday versatility.", query: "mens+micro+modal+boxer+briefs" }
-                    ]
-                }
-            };
+        function setUnit(next) {
+            if (next === unit) return;
+            const toIn = next === "imperial";
+            const lenFactor = toIn ? 1 / 2.54 : 2.54;
+            const wtFactor = toIn ? 2.20462 : 1 / 2.20462;
+            [bustEl, waistEl, hipsEl, heightEl].forEach(el => {
+                el.value = (parseFloat(el.value || 0) * lenFactor).toFixed(1);
+            });
+            weightEl.value = (parseFloat(weightEl.value || 0) * wtFactor).toFixed(1);
+            unit = next;
 
-            function renderOutfitRecommendations(shapeKey, gender, headingText) {
-                const g = gender === 'male' ? 'male' : 'female';
-                const items = STYLE_PICKS[g][shapeKey] || STYLE_PICKS[g].hourglass;
-                document.getElementById('affiliate-heading').innerText = headingText;
-                const container = document.getElementById('outfit-cards-container');
-                container.innerHTML = items.map(item => `
-                    <div class="outfit-card">
-                        <div>
-                            <span class="outfit-badge">${item.badge}</span>
-                            <div class="outfit-title">${item.title}</div>
-                            <p class="outfit-note">${item.note}</p>
-                        </div>
-                        <a href="https://www.amazon.com/s?k=${item.query}&tag=${STORE_ID}" target="_blank" rel="nofollow sponsored noopener" class="amazon-btn">Shop Styles on Amazon →</a>
-                    </div>
-                `).join('');
+            document.getElementById("btn-metric").classList.toggle("active", !toIn);
+            document.getElementById("btn-imperial").classList.toggle("active", toIn);
+            document.getElementById("lbl-bust").textContent = `Bust / Chest (${toIn ? "in" : "cm"})`;
+            document.getElementById("lbl-waist").textContent = `Waist (${toIn ? "in" : "cm"})`;
+            document.getElementById("lbl-hips").textContent = `Hips (${toIn ? "in" : "cm"})`;
+            document.getElementById("lbl-height").textContent = `Height (${toIn ? "in" : "cm"})`;
+            document.getElementById("lbl-weight").textContent = `Weight (${toIn ? "lb" : "kg"})`;
+            compute();
+        }
+
+        function compute() {
+            const isImp = unit === "imperial";
+            const bustCm = parseFloat(bustEl.value || 0) * (isImp ? 2.54 : 1);
+            const waistCm = parseFloat(waistEl.value || 0) * (isImp ? 2.54 : 1);
+            const hipsCm = parseFloat(hipsEl.value || 0) * (isImp ? 2.54 : 1);
+            const heightCm = parseFloat(heightEl.value || 0) * (isImp ? 2.54 : 1);
+            const weightKg = parseFloat(weightEl.value || 0) * (isImp ? 0.453592 : 1);
+
+            const whr = hipsCm > 0 ? (waistCm / hipsCm) : 0;
+            const deltaCm = bustCm - hipsCm;
+            const bmi = heightCm > 0 ? weightKg / Math.pow(heightCm / 100, 2) : 0;
+
+            let shape = "Rectangle / Athletic";
+            let tip = "Structured blazers and belted layers add gentle waist definition.";
+            if (Math.abs(deltaCm) <= 7.5 && (hipsCm - waistCm) >= 18 && (bustCm - waistCm) >= 16) {
+                shape = "Hourglass";
+                tip = "Wrap silhouettes, draped necklines, and fluid fabrics follow natural balance.";
+            } else if ((hipsCm - bustCm) > 7.5) {
+                shape = "Pear / Triangle";
+                tip = "Bright or structured shoulder framing balances tailored dark trousers.";
+            } else if ((bustCm - hipsCm) > 7.5) {
+                shape = "Inverted Triangle";
+                tip = "Soft V-necklines paired with wide-leg trousers create effortless flow.";
             }
 
-            const tabTrue = document.getElementById('tab-true-shape');
-            const tabBmi = document.getElementById('tab-bmi-shape');
-            const panelTrue = document.getElementById('panel-true-shape');
-            const panelBmi = document.getElementById('panel-bmi-shape');
-            const resultBox = document.getElementById('body-result');
+            const bmiLabel = bmi < 18.5 ? "Underweight" : bmi < 25 ? "Nominal" : bmi < 30 ? "Elevated" : "High";
+            const deltaDisplay = isImp ? `${(deltaCm / 2.54).toFixed(1)} in` : `${deltaCm.toFixed(1)} cm`;
 
-            tabTrue.addEventListener('click', () => {
-                tabTrue.classList.add('active'); tabBmi.classList.remove('active');
-                panelTrue.classList.remove('hidden'); panelBmi.classList.add('hidden');
-                resultBox.classList.add('hidden');
-            });
+            document.getElementById("out-shape").textContent = shape;
+            document.getElementById("out-tip").textContent = tip;
+            document.getElementById("out-whr").textContent = whr.toFixed(2);
+            document.getElementById("out-delta").textContent = deltaDisplay;
+            document.getElementById("out-bmi").textContent = `${bmi.toFixed(1)} (${bmiLabel})`;
+            document.getElementById("bmi-bar").style.width = `${Math.max(8, Math.min(100, ((bmi - 14) / 26) * 100))}%`;
+        }
 
-            tabBmi.addEventListener('click', () => {
-                tabBmi.classList.add('active'); tabTrue.classList.remove('active');
-                panelBmi.classList.remove('hidden'); panelTrue.classList.add('hidden');
-                resultBox.classList.add('hidden');
-            });
-
-            document.getElementById('shape-unit').addEventListener('change', function() {
-                const u = this.value;
-                document.getElementById('label-bust').innerText = `Bust / Chest (${u})`;
-                document.getElementById('label-waist').innerText = `Natural Waist (${u})`;
-                document.getElementById('label-hip').innerText = `Hips (${u})`;
-                document.getElementById('meas-bust').placeholder = u === 'in' ? "e.g. 36" : "e.g. 92";
-                document.getElementById('meas-waist').placeholder = u === 'in' ? "e.g. 27" : "e.g. 68";
-                document.getElementById('meas-hip').placeholder = u === 'in' ? "e.g. 38" : "e.g. 96";
-            });
-
-            document.getElementById('body-unit').addEventListener('change', function() {
-                if (this.value === 'metric') {
-                    document.getElementById('label-height').innerText = "Height (cm)";
-                    document.getElementById('label-weight').innerText = "Weight (kg)";
-                    document.getElementById('body-height').placeholder = "e.g. 170";
-                    document.getElementById('body-weight').placeholder = "e.g. 65";
-                } else {
-                    document.getElementById('label-height').innerText = "Height (inches)";
-                    document.getElementById('label-weight').innerText = "Weight (lbs)";
-                    document.getElementById('body-height').placeholder = "e.g. 67";
-                    document.getElementById('body-weight').placeholder = "e.g. 145";
-                }
-            });
-
-            function renderSVG(shoulderW, waistW, hipW, glowColor) {
-                const cx = 60;
-                return `<svg class="silhouette-svg" viewBox="0 0 120 220" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                            <stop offset="0%" stop-color="${glowColor}" stop-opacity="0.9"/>
-                            <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.6"/>
-                        </linearGradient>
-                    </defs>
-                    <line x1="12" y1="55" x2="108" y2="55" stroke="rgba(255,255,255,0.14)" stroke-dasharray="3,3"/>
-                    <line x1="12" y1="100" x2="108" y2="100" stroke="rgba(255,255,255,0.14)" stroke-dasharray="3,3"/>
-                    <line x1="12" y1="130" x2="108" y2="130" stroke="rgba(255,255,255,0.14)" stroke-dasharray="3,3"/>
-                    <circle cx="${cx}" cy="24" r="13" fill="url(#bodyGrad)" stroke="#fff" stroke-width="1.2"/>
-                    <path d="M ${cx - 5} 38 L ${cx - shoulderW} 52 Q ${cx - shoulderW - 6} 85, ${cx - shoulderW - 3} 115 L ${cx - shoulderW + 2} 115 L ${cx - shoulderW + 4} 68 Q ${cx - waistW} 95, ${cx - hipW} 125 L ${cx - 12} 205 L ${cx - 4} 205 L ${cx} 140 L ${cx + 4} 205 L ${cx + 12} 205 L ${cx + hipW} 125 Q ${cx + waistW} 95, ${cx + shoulderW - 4} 68 L ${cx + shoulderW - 2} 115 L ${cx + shoulderW + 3} 115 Q ${cx + shoulderW + 6} 85, ${cx + shoulderW} 52 L ${cx + 5} 38 Z" fill="url(#bodyGrad)" stroke="#ffffff" stroke-width="1.2"/>
-                </svg>`;
-            }
-
-            document.getElementById('btn-calc-true-shape').addEventListener('click', function() {
-                const bust = parseFloat(document.getElementById('meas-bust').value);
-                const waist = parseFloat(document.getElementById('meas-waist').value);
-                const hip = parseFloat(document.getElementById('meas-hip').value);
-                const unit = document.getElementById('shape-unit').value;
-                const gender = document.getElementById('shape-gender').value;
-
-                if (!bust || !waist || !hip || bust <= 0 || waist <= 0 || hip <= 0) {
-                    alert("Please enter valid bust/chest, waist, and hip measurements!"); return;
-                }
-
-                const whr = (waist / hip).toFixed(2);
-                const bustHipDiff = Math.abs(bust - hip) / Math.max(bust, hip);
-                const waistToBust = waist / bust;
-                const waistToHip = waist / hip;
-
-                let shapeName = "", shapeKey = "hourglass", title = "", desc = "", sw = 24, ww = 14, hw = 24, color = "#f59e0b";
-
-                if (waistToBust >= 0.88 && waistToHip >= 0.88) {
-                    shapeName = "Apple (Round)"; shapeKey = "apple";
-                    title = "Apple Body Shape 🍎";
-                    desc = "Your proportions center gracefully around your midsection with slender legs and hips. V-necklines, empire waists, and core-strengthening walks complement your frame.";
-                    sw = gender === 'male' ? 30 : 25; ww = 24; hw = 21; color = "#fb7185";
-                } else if (bustHipDiff <= 0.06 && waistToBust <= 0.78 && waistToHip <= 0.78) {
-                    shapeName = "Hourglass"; shapeKey = "hourglass";
-                    title = "Hourglass Body Shape ⏳";
-                    desc = "Your bust and hips are beautifully balanced with a well-defined, narrower natural waist. Fitted silhouettes and wrap styles highlight your natural symmetry.";
-                    sw = gender === 'male' ? 29 : 25; ww = 12; hw = 25; color = "#f59e0b";
-                } else if (hip > bust && (hip - bust) / hip > 0.05) {
-                    shapeName = "Pear (Triangle)"; shapeKey = "pear";
-                    title = "Pear / Triangle Body Shape 🍐";
-                    desc = "Your hips are wider than your shoulders and bust, creating a classic lower-body curve and defined waist. Structured tops and A-line bottoms balance your silhouette effortlessly.";
-                    sw = 20; ww = 13; hw = 28; color = "#38bdf8";
-                } else if (bust > hip && (bust - hip) / bust > 0.05) {
-                    shapeName = "Inverted Triangle"; shapeKey = "inverted";
-                    title = "Inverted Triangle Body Shape 🔻";
-                    desc = "Your shoulders and chest are broader than your hips, giving you a strong, athletic upper-body frame. Flowy bottoms and tailored jackets create effortless balance.";
-                    sw = gender === 'male' ? 33 : 28; ww = 15; hw = 19; color = "#a855f7";
-                } else {
-                    shapeName = "Rectangle (Athletic)"; shapeKey = "rectangle";
-                    title = "Rectangle Body Shape 📏";
-                    desc = "Your bust, waist, and hips are evenly aligned, creating a sleek, athletic vertical silhouette. Belted outfits and layered textures add dynamic dimension.";
-                    sw = gender === 'male' ? 28 : 23; ww = 18; hw = 22; color = "#10b981";
-                }
-
-                document.getElementById('silhouette-svg-container').innerHTML = renderSVG(sw, ww, hw, color);
-                document.getElementById('silhouette-metrics-text').innerHTML = `
-                    Body Type: <span>${shapeName}</span><br>
-                    Bust / Waist / Hip: <span>${bust} / ${waist} / ${hip} ${unit}</span><br>
-                    Waist-to-Hip Ratio: <span>${whr}</span>
-                `;
-                document.getElementById('body-shape-title').innerText = title;
-                document.getElementById('body-shape-desc').innerText = desc;
-                renderOutfitRecommendations(shapeKey, gender, `✨ Best Flattering Outfits & Essentials for ${shapeName} Shape`);
-                resultBox.classList.remove('hidden');
-            });
-
-            document.getElementById('btn-calc-body').addEventListener('click', function() {
-                const unit = document.getElementById('body-unit').value;
-                const gender = document.getElementById('body-gender').value;
-                const h = parseFloat(document.getElementById('body-height').value);
-                const w = parseFloat(document.getElementById('body-weight').value);
-
-                if (!h || !w || h <= 0 || w <= 0) {
-                    alert("Please enter valid height and weight numbers!"); return;
-                }
-
-                let bmi = unit === 'metric' ? w / ((h / 100) * (h / 100)) : (w / (h * h)) * 703;
-                let displayHeight = unit === 'metric' ? `${h} cm` : `${h} in`;
-                let displayWeight = unit === 'metric' ? `${w} kg` : `${w} lbs`;
-                const bmiRounded = bmi.toFixed(1);
-
-                let sw = 23, ww = 13, hw = 24, color = "#f59e0b", shapeTitle = "", shapeDesc = "", frameLabel = "", shapeKey = "hourglass";
-                if (bmi < 18.5) {
-                    frameLabel = "Slender & Graceful"; shapeTitle = "Slender Silhouette 🌿"; shapeKey = "rectangle";
-                    shapeDesc = "Light, agile frame. Nourishing meals and light strength workouts boost vitality.";
-                    sw = gender === 'female' ? 20 : 24; ww = gender === 'female' ? 11 : 15; hw = gender === 'female' ? 19 : 17; color = "#38bdf8";
-                } else if (bmi <= 24.9) {
-                    frameLabel = "Balanced & Proportioned"; shapeTitle = "Balanced Silhouette ✨"; shapeKey = "hourglass";
-                    shapeDesc = "Ideal body harmony! Keep up your active lifestyle and balanced nutrition.";
-                    sw = gender === 'female' ? 23 : 29; ww = gender === 'female' ? 13 : 18; hw = gender === 'female' ? 24 : 20; color = "#f59e0b";
-                } else if (bmi <= 29.9) {
-                    frameLabel = "Curvy / Athletic"; shapeTitle = "Curvy & Athletic Frame 🔥"; shapeKey = "pear";
-                    shapeDesc = "Strong, grounded build. Fun cardio dates like hiking or dancing keep energy high.";
-                    sw = gender === 'female' ? 26 : 33; ww = gender === 'female' ? 17 : 23; hw = gender === 'female' ? 29 : 24; color = "#fb7185";
-                } else {
-                    frameLabel = "Full & Grounded"; shapeTitle = "Full Silhouette 💫"; shapeKey = "apple";
-                    shapeDesc = "Focus on steady, joyful movement together and mindful daily wellness habits.";
-                    sw = gender === 'female' ? 30 : 36; ww = gender === 'female' ? 24 : 29; hw = gender === 'female' ? 34 : 28; color = "#f43f5e";
-                }
-
-                document.getElementById('silhouette-svg-container').innerHTML = renderSVG(sw, ww, hw, color);
-                document.getElementById('silhouette-metrics-text').innerHTML = `
-                    Height: <span>${displayHeight}</span><br>
-                    Weight: <span>${displayWeight}</span><br>
-                    BMI Index: <span>${bmiRounded}</span><br>
-                    Profile: <span>${frameLabel}</span>
-                `;
-                document.getElementById('body-shape-title').innerText = shapeTitle;
-                document.getElementById('body-shape-desc').innerText = shapeDesc;
-                renderOutfitRecommendations(shapeKey, gender, `✨ Curated Wardrobe & Foundation Picks for Your Silhouette`);
-                resultBox.classList.remove('hidden');
-            });
-        });
+        document.getElementById("btn-metric").addEventListener("click", () => setUnit("metric"));
+        document.getElementById("btn-imperial").addEventListener("click", () => setUnit("imperial"));
+        document.getElementById("btn-calc-body").addEventListener("click", compute);
+        compute();
     </script>
 </body>
 </html>
