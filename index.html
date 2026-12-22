@@ -299,14 +299,26 @@
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 18px;
-            padding: 28px;
+            padding: 24px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             gap: 18px;
+            overflow: hidden;
             transition: border-color 0.25s ease, transform 0.25s ease;
         }
         .post-card:hover { border-color: var(--gold-accent); transform: translateY(-3px); }
+        .post-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            display: block;
+            margin-bottom: 14px;
+            background-color: var(--bg-elevated);
+        }
         .post-meta {
             display: flex;
             justify-content: space-between;
@@ -586,6 +598,7 @@
         <div class="posts-grid-3" id="latest-fashion-posts">
             <article class="post-card" data-published="2026-12-22">
                 <div>
+                    <img src="post-bags-shoes.jpg" alt="Statement Satchels & Floral Sneakers Edit" class="post-thumb" loading="lazy">
                     <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
                     <h3>Statement Satchels &amp; Floral Sneakers Edit</h3>
                     <p>How to pair expressive bags and canvas sneakers with clean neutral tailoring.</p>
@@ -595,6 +608,7 @@
 
             <article class="post-card" data-published="2026-12-15">
                 <div>
+                    <img src="post-body-confidence.jpg" alt="Body Confidence & Silhouette Dressing" class="post-thumb" loading="lazy">
                     <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
                     <h3>Body Confidence &amp; Silhouette Dressing</h3>
                     <p>Practical proportion cues for choosing structured outerwear and everyday layers.</p>
@@ -604,6 +618,7 @@
 
             <article class="post-card" data-published="2026-12-08">
                 <div>
+                    <img src="post-date-night.jpg" alt="Evening Capsule Looks for Date Nights" class="post-thumb" loading="lazy">
                     <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
                     <h3>Evening Capsule Looks for Date Nights</h3>
                     <p>Effortless monochrome and metallic accents designed for dinner and gallery walks.</p>
