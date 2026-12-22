@@ -289,21 +289,22 @@
         }
         .section-sub { color: var(--text-sub); font-size: 0.92rem; }
 
-        /* My Latest Posts: Strictly 3 Newest Fashion Articles */
+        /* My Latest Posts: 3 Newest Fashion Articles + 1 Vertical Scrolling Archive Card */
         .posts-grid-3 {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            align-items: stretch;
         }
         .post-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 18px;
-            padding: 24px;
+            padding: 22px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            gap: 18px;
+            gap: 16px;
             overflow: hidden;
             transition: border-color 0.25s ease, transform 0.25s ease;
         }
@@ -330,21 +331,100 @@
         }
         .post-card h3 {
             font-family: 'Cormorant Garamond', Georgia, serif;
-            font-size: 1.62rem;
+            font-size: 1.52rem;
             font-weight: 600;
             line-height: 1.2;
             margin-bottom: 10px;
         }
-        .post-card p { color: var(--text-sub); font-size: 0.92rem; line-height: 1.55; }
+        .post-card p { color: var(--text-sub); font-size: 0.9rem; line-height: 1.55; }
         .text-link {
             color: var(--gold-accent);
             text-decoration: none;
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             letter-spacing: 0.1em;
             text-transform: uppercase;
             font-weight: 700;
         }
         .text-link:hover { text-decoration: underline; }
+
+        /* 4th Card: Vertical Auto-Scroll Style Guides Ticker */
+        .ticker-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            min-height: 360px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+        .ticker-card:hover { border-color: var(--gold-accent); transform: translateY(-3px); }
+        .ticker-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+        }
+        .ticker-header span {
+            font-size: 0.72rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--gold-accent);
+            font-weight: 700;
+        }
+        .ticker-viewport {
+            position: relative;
+            flex: 1;
+            overflow: hidden;
+            max-height: 300px;
+            -webkit-mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+            mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+        }
+        .ticker-track {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            animation: scrollUp 22s linear infinite;
+            will-change: transform;
+        }
+        .ticker-card:hover .ticker-track {
+            animation-play-state: paused;
+        }
+        .ticker-item {
+            display: block;
+            padding: 11px 14px;
+            border-radius: 12px;
+            background: rgba(212, 175, 55, 0.06);
+            border: 1px solid rgba(212, 175, 55, 0.16);
+            text-decoration: none;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        .ticker-item:hover {
+            border-color: var(--gold-accent);
+            background: rgba(212, 175, 55, 0.14);
+        }
+        .ticker-item strong {
+            display: block;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.12rem;
+            color: var(--ivory);
+            line-height: 1.2;
+            margin-bottom: 2px;
+        }
+        .ticker-item span {
+            font-size: 0.72rem;
+            color: var(--gold-soft);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        @keyframes scrollUp {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-50%); }
+        }
 
         /* Calculators (2 Cards) */
         .tools-grid-2 {
@@ -493,13 +573,19 @@
         }
         footer a { color: var(--gold-accent); text-decoration: none; margin: 0 8px; }
 
+        @media (max-width: 1120px) {
+            .posts-grid-3 { grid-template-columns: repeat(2, 1fr); }
+        }
         @media (max-width: 1024px) {
             .shop-grid-4 { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 900px) {
             .editorial-split { grid-template-columns: 1fr; height: auto; max-height: none; }
             .split-panel { min-height: 420px; border-right: none; border-bottom: 1px solid var(--card-border); }
-            .posts-grid-3, .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
+            .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+            .posts-grid-3 { grid-template-columns: 1fr; }
         }
         @media (max-width: 560px) {
             .shop-grid-4 { grid-template-columns: 1fr; }
@@ -585,14 +671,14 @@
         </a>
     </section>
 
-    <!-- My Latest Posts: Strictly 3 Newest Fashion Articles -->
+    <!-- My Latest Posts: 3 Newest Fashion Articles + 1 Vertical Scrolling Archive Card -->
     <section id="latest-posts" class="section-wrap">
         <div class="section-head">
             <div>
                 <div class="section-kicker">Weekly Fashion Dispatch</div>
                 <h2 class="section-title">My Latest Posts</h2>
             </div>
-            <p class="section-sub">Showing the 3 newest fashion articles only.</p>
+            <p class="section-sub">Showing the 3 newest fashion articles + scrolling style archive.</p>
         </div>
 
         <div class="posts-grid-3" id="latest-fashion-posts">
@@ -625,6 +711,68 @@
                 </div>
                 <a href="guide-date-night-ideas.html" class="text-link">Read Article →</a>
             </article>
+
+            <aside class="ticker-card" aria-label="More Fashion & Style Guides">
+                <div class="ticker-header">
+                    <span>Style Archive</span>
+                    <span style="color:var(--text-sub);">Hover to pause</span>
+                </div>
+                <div class="ticker-viewport">
+                    <div class="ticker-track">
+                        <!-- Set 1 -->
+                        <a href="couple-style-guide.html" class="ticker-item">
+                            <strong>Couple Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="holiday-gifts-style-guide.html" class="ticker-item">
+                            <strong>Holiday Gifts Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="outfits-by-shape-style-guide.html" class="ticker-item">
+                            <strong>Outfits by Shape Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="trending-now-style-guide.html" class="ticker-item">
+                            <strong>Trending Now Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="vintage-brown-hobo-bag-work-style.html" class="ticker-item">
+                            <strong>Vintage Brown Hobo Bag Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="zodiac-picks-style-guide.html" class="ticker-item">
+                            <strong>Zodiac Picks Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+
+                        <!-- Set 2 (Seamless Loop Duplicate) -->
+                        <a href="couple-style-guide.html" class="ticker-item" aria-hidden="true">
+                            <strong>Couple Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="holiday-gifts-style-guide.html" class="ticker-item" aria-hidden="true">
+                            <strong>Holiday Gifts Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="outfits-by-shape-style-guide.html" class="ticker-item" aria-hidden="true">
+                            <strong>Outfits by Shape Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="trending-now-style-guide.html" class="ticker-item" aria-hidden="true">
+                            <strong>Trending Now Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="vintage-brown-hobo-bag-work-style.html" class="ticker-item" aria-hidden="true">
+                            <strong>Vintage Brown Hobo Bag Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                        <a href="zodiac-picks-style-guide.html" class="ticker-item" aria-hidden="true">
+                            <strong>Zodiac Picks Style Guide</strong>
+                            <span>Read Guide →</span>
+                        </a>
+                    </div>
+                </div>
+            </aside>
         </div>
     </section>
 
@@ -781,13 +929,15 @@
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            // Enforce strictly 3 newest fashion articles in My Latest Posts
+            // Enforce strictly 3 newest fashion articles + preserve scrolling ticker card
             const container = document.getElementById("latest-fashion-posts");
             if (container) {
                 const cards = Array.from(container.querySelectorAll(".post-card"));
+                const ticker = container.querySelector(".ticker-card");
                 cards.sort((a, b) => (b.dataset.published || "").localeCompare(a.dataset.published || ""));
                 container.innerHTML = "";
                 cards.slice(0, 3).forEach(card => container.appendChild(card));
+                if (ticker) container.appendChild(ticker);
             }
 
             // Toggle extra panels from top navigation
