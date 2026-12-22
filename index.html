@@ -179,11 +179,13 @@
             border-color: transparent;
         }
 
-        /* 3-Column Editorial Split */
+        /* 3-Column Editorial Split with Visual Assets */
         .editorial-split {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            min-height: 68vh;
+            height: 76vh;
+            min-height: 540px;
+            max-height: 920px;
             width: 100%;
             border-bottom: 1px solid var(--card-border);
         }
@@ -196,18 +198,43 @@
             color: var(--ivory);
             border-right: 1px solid var(--card-border);
             overflow: hidden;
-            background:
-                linear-gradient(180deg, rgba(11, 10, 13, 0.25) 12%, rgba(11, 10, 13, 0.94) 100%),
-                radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.22), var(--bg-elevated) 72%);
-            transition: background 0.3s ease;
+            background-color: var(--bg-elevated);
         }
         .split-panel:last-child { border-right: none; }
-        .split-panel:hover {
-            background:
-                linear-gradient(180deg, rgba(11, 10, 13, 0.15) 8%, rgba(11, 10, 13, 0.96) 100%),
-                radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.34), var(--bg-elevated) 75%);
+        .split-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 18%;
+            transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+            z-index: 0;
         }
-        .split-content { position: relative; z-index: 1; }
+        .panel-calculators .split-bg {
+            object-position: center 32%;
+        }
+        .panel-shop .split-bg {
+            object-position: center 14%;
+        }
+        .split-panel::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                180deg,
+                rgba(11, 10, 13, 0.12) 0%,
+                rgba(11, 10, 13, 0.38) 52%,
+                rgba(11, 10, 13, 0.94) 100%
+            );
+            z-index: 1;
+            transition: opacity 0.35s ease;
+        }
+        .split-panel:hover .split-bg {
+            transform: scale(1.045);
+            filter: brightness(1.06);
+        }
+        .split-content { position: relative; z-index: 2; }
         .split-num {
             display: block;
             font-size: 0.72rem;
@@ -222,11 +249,13 @@
             font-weight: 500;
             line-height: 1.05;
             margin-bottom: 10px;
+            text-shadow: 0 4px 18px rgba(0, 0, 0, 0.7);
         }
         .split-panel p {
             color: var(--text-sub);
             font-size: 0.95rem;
             max-width: 34ch;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
         }
 
         /* Section Containers */
@@ -455,8 +484,8 @@
             .shop-grid-4 { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 900px) {
-            .editorial-split { grid-template-columns: 1fr; min-height: auto; }
-            .split-panel { min-height: 240px; border-right: none; border-bottom: 1px solid var(--card-border); }
+            .editorial-split { grid-template-columns: 1fr; height: auto; max-height: none; }
+            .split-panel { min-height: 420px; border-right: none; border-bottom: 1px solid var(--card-border); }
             .posts-grid-3, .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
         }
         @media (max-width: 560px) {
@@ -517,21 +546,24 @@
     </section>
 
     <section class="editorial-split" aria-label="Main Sections">
-        <a href="#latest-posts" class="split-panel">
+        <a href="#latest-posts" class="split-panel panel-guides">
+            <img src="split-guides.jpg" alt="DuoOrbit Tailored Fashion Guides" class="split-bg" loading="eager">
             <div class="split-content">
                 <span class="split-num">01 · Editorial</span>
                 <h2>Guides</h2>
                 <p>Weekly fashion notes, styling edits, and confident silhouettes.</p>
             </div>
         </a>
-        <a href="#calculators" class="split-panel">
+        <a href="#calculators" class="split-panel panel-calculators">
+            <img src="split-calculators_2.jpg" alt="DuoOrbit Celestial Love and Style Calculators" class="split-bg" loading="eager">
             <div class="split-content">
                 <span class="split-num">02 · Interactive</span>
                 <h2>Calculators</h2>
                 <p>Zodiac compatibility, body proportions, and visual BMI tools.</p>
             </div>
         </a>
-        <a href="#chic-orbit" class="split-panel">
+        <a href="#chic-orbit" class="split-panel panel-shop">
+            <img src="split-shop.jpg" alt="DuoOrbit Curated Luxury Shop Lookbook" class="split-bg" loading="eager">
             <div class="split-content">
                 <span class="split-num">03 · Curated</span>
                 <h2>Shop</h2>
