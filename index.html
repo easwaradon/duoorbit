@@ -12,267 +12,325 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="12a8b0e276930067108c6ac2ab1b25b8"/>
-    <title>DuoOrbit - Couple Compatibility Quiz, Body Shape & Zodiac Tools</title>
-    <meta name="description" content="Explore DuoOrbit Lovers: Take the free Couple Compatibility Quiz, check your Visual Body Shape & Harmony, test Zodiac Compatibility, and discover deep relationship questions.">
-    <meta name="keywords" content="DuoOrbit, DuoOrbit Lovers, couple compatibility quiz, body shape calculator, visual body harmony checker, zodiac compatibility, relationship test, questions for couples">
+    <title>DuoOrbit - Luxury Fashion Guides, Style Calculators & Curated Shop</title>
+    <meta name="description" content="Explore DuoOrbit Lovers: Weekly luxury fashion articles, Guides, Calculators, Chic Orbit Shop, Zodiac Compatibility, and Body Shape Proportions.">
+    <meta name="keywords" content="DuoOrbit, DuoOrbit Lovers, luxury fashion blog, couple compatibility quiz, body shape calculator, visual body harmony checker, zodiac compatibility, relationship test, questions for couples">
     <meta name="author" content="DuoOrbit">
     <link rel="canonical" href="https://duoorbit.com/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="DuoOrbit - Couple Compatibility Quiz, Body Shape & Zodiac Tools">
-    <meta property="og:description" content="Are your orbits truly in sync? Discover emotional intimacy, visual body shape harmony, and zodiac compatibility with DuoOrbit.">
+    <meta property="og:title" content="DuoOrbit - Luxury Fashion Guides, Style Calculators & Curated Shop">
+    <meta property="og:description" content="Obsidian & Champagne Gold editorial hub featuring weekly fashion posts, Love Orbits, Chic Orbit shop picks, and interactive calculators.">
     <meta property="og:url" content="https://duoorbit.com/">
     <meta property="og:site_name" content="DuoOrbit">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-dark: #06040d;
-            --sidebar-bg: rgba(12, 8, 24, 0.96);
-            --card-bg: rgba(18, 12, 34, 0.85);
-            --card-border: rgba(255, 255, 255, 0.12);
-            --pink-accent: #f43f5e;
-            --gold-accent: #f59e0b;
-            --pink-gradient: linear-gradient(135deg, #f43f5e, #fb7185);
-            --text-main: #ffffff;
-            --text-sub: #cbd5e1;
+            --bg-dark: #0b0a0d;
+            --bg-elevated: #141218;
+            --card-bg: rgba(20, 18, 24, 0.94);
+            --card-border: rgba(212, 175, 55, 0.24);
+            --gold-accent: #d4af37;
+            --gold-soft: #ead7a1;
+            --ivory: #f7f3eb;
+            --gold-gradient: linear-gradient(135deg, #e5c76b 0%, #b88c2a 100%);
+            --text-main: #f7f3eb;
+            --text-sub: #b8b0a4;
         }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
         html, body {
             width: 100%;
             max-width: 100%;
             overflow-x: hidden;
             scroll-behavior: smooth;
             background-color: var(--bg-dark);
+            background-image:
+                radial-gradient(circle at 15% 0%, rgba(212, 175, 55, 0.12), transparent 42%),
+                radial-gradient(circle at 85% 100%, rgba(212, 175, 55, 0.08), transparent 45%);
             color: var(--text-main);
-        }
-        body { min-height: 100vh; display: flex; }
-
-        /* Left Sidebar Navigation */
-        .sidebar {
-            width: 245px;
-            background: var(--sidebar-bg);
-            border-right: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 28px 18px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: fixed;
-            top: 0;
-            bottom: 0;
-            left: 0;
-            z-index: 100;
-            backdrop-filter: blur(20px);
-        }
-        .brand-logo {
-            font-size: 1.35rem;
-            font-weight: 800;
-            letter-spacing: 1.5px;
-            background: linear-gradient(135deg, #ffffff 0%, var(--gold-accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 36px;
-            padding-left: 10px;
-        }
-        .nav-menu { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-        .nav-item {
-            padding: 13px 16px;
-            border-radius: 12px;
-            color: var(--text-sub);
-            font-size: 0.95rem;
-            font-weight: 600;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transition: all 0.2s ease;
-            border: 1px solid transparent;
-            text-decoration: none;
-        }
-        .nav-item:hover { background: rgba(255, 255, 255, 0.05); color: #ffffff; }
-        .nav-item.active {
-            background: rgba(255, 255, 255, 0.08);
-            color: #ffffff;
-            border-color: rgba(245, 158, 11, 0.45);
-            box-shadow: 0 0 18px rgba(245, 158, 11, 0.15);
-        }
-        .nav-item.chic-link {
-            border-color: rgba(245, 158, 11, 0.35);
-            background: rgba(245, 158, 11, 0.08);
-            color: #fde68a;
-        }
-        .nav-item.chic-link:hover {
-            background: rgba(245, 158, 11, 0.18);
-            color: #ffffff;
-        }
-        .nav-item.trending-link,
-        .tool-card.trending-highlight {
-            border-color: rgba(245, 158, 11, 0.65);
-            background: linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(245, 158, 11, 0.14));
-            color: #fde68a;
-            animation: indexTrendingPulse 1.8s infinite ease-in-out;
-        }
-        .nav-item.trending-link:hover {
-            background: linear-gradient(135deg, rgba(244, 63, 94, 0.28), rgba(245, 158, 11, 0.26));
-            color: #ffffff;
-        }
-        @keyframes indexTrendingPulse {
-            0%, 100% {
-                box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.45), 0 0 12px rgba(244, 63, 94, 0.22);
-                opacity: 1;
-            }
-            50% {
-                box-shadow: 0 0 0 6px rgba(245, 158, 11, 0), 0 0 20px rgba(244, 63, 94, 0.42);
-                opacity: 0.88;
-            }
-        }
-        .sidebar-footer { font-size: 0.78rem; color: #64748b; padding-left: 10px; line-height: 1.5; }
-        .sidebar-footer a { color: #94a3b8; text-decoration: none; }
-        .sidebar-footer a:hover { color: var(--gold-accent); }
-
-        /* Main Content Area */
-        .main-wrapper {
-            margin-left: 245px;
-            width: calc(100% - 245px);
-            flex: 1;
-            display: flex;
-            flex-direction: column;
             min-height: 100vh;
         }
 
-        /* Clean Full-Width Hero Banner (Text Positioned at Bottom) */
-        .hero-section {
-            position: relative;
-            width: 100%;
-            min-height: 460px;
-            background: linear-gradient(to bottom, rgba(6, 4, 13, 0.1) 0%, rgba(6, 4, 13, 0.45) 55%, rgba(6, 4, 13, 0.94) 100%), url('banner.jpg') center/cover no-repeat, url('hero-bg.jpg') center/cover no-repeat;
+        /* Single-Row Luxury Top Header */
+        .luxury-header {
+            position: sticky;
+            top: 0;
+            z-index: 120;
             display: flex;
-            flex-direction: column;
+            justify-content: space-between;
             align-items: center;
-            justify-content: flex-end;
-            text-align: center;
-            padding: 50px 6% 24px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            gap: 20px;
+            padding: 18px 5%;
+            background: rgba(11, 10, 13, 0.96);
+            border-bottom: 1px solid var(--card-border);
+            backdrop-filter: blur(18px);
         }
-        .hero-brand-display h1 {
-            font-size: 3.4rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #fb7185 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-shadow: 0 10px 35px rgba(0, 0, 0, 0.85);
-            letter-spacing: 0.5px;
-            margin-bottom: 8px;
+        .brand-logo {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            color: var(--ivory);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .top-nav {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .top-nav a,
+        .top-nav button {
+            background: none;
+            border: none;
+            color: var(--text-sub);
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            cursor: pointer;
+            padding: 4px 0;
+            transition: color 0.2s ease;
+            white-space: nowrap;
+        }
+        .top-nav a:hover,
+        .top-nav button:hover,
+        .top-nav a.active,
+        .top-nav button.active {
+            color: var(--gold-accent);
+        }
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            white-space: nowrap;
+        }
+        .icon-btn {
+            background: transparent;
+            border: none;
+            padding: 4px;
+            color: var(--ivory);
+            opacity: 0.86;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            text-decoration: none;
+            transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+        }
+        .icon-btn:hover {
+            color: var(--gold-accent);
+            opacity: 1;
+            transform: translateY(-1px);
+        }
+
+        /* Clean Dashboard Entry (No Banner, No Video Links, No Calculators) */
+        #dashboard {
+            padding: 28px 5%;
+            border-bottom: 1px solid var(--card-border);
+            background: rgba(20, 18, 24, 0.58);
+        }
+        .dashboard-inner {
+            max-width: 1260px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .dashboard-kicker {
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold-accent);
+            margin-bottom: 4px;
+        }
+        .dashboard-title {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--ivory);
             line-height: 1.15;
         }
-        .hero-brand-display p {
-            font-size: 1.05rem;
-            color: #e2e8f0;
-            max-width: 600px;
-            margin: 0 auto;
-            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.95);
-            line-height: 1.5;
-        }
-
-        /* Tab Sections */
-        .tab-panel { display: none; padding: 34px 3%; width: 100%; scroll-margin-top: 20px; }
-        .tab-panel.active { display: block; }
-
-        /* Scroll-Down 2-Column Layout */
-        .dashboard-split-layout {
-            display: grid;
-            grid-template-columns: 1fr 340px;
-            gap: 26px;
-            align-items: start;
-            width: 100%;
-        }
-
-        .center-showcase-area {
+        .quick-pills {
             display: flex;
-            flex-direction: column;
-            width: 100%;
+            gap: 10px;
+            flex-wrap: wrap;
         }
-
-        /* Vertical Thumbnails Grid */
-        .video-grid-6col {
-            display: grid;
-            grid-template-columns: repeat(6, 1fr);
-            gap: 12px;
-            width: 100%;
-        }
-        .video-thumb-card {
-            display: block;
-            background: var(--card-bg);
+        .pill-link {
+            padding: 8px 16px;
+            border-radius: 999px;
             border: 1px solid var(--card-border);
-            border-radius: 12px;
-            overflow: hidden;
+            color: var(--gold-soft);
             text-decoration: none;
-            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+            font-size: 0.78rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
         }
-        .video-thumb-card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(245, 158, 11, 0.55);
-            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.65);
+        .pill-link:hover {
+            background: var(--gold-gradient);
+            color: #120e09;
+            border-color: transparent;
         }
-        .thumb-wrapper {
+
+        /* 3-Column Editorial Split */
+        .editorial-split {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            min-height: 68vh;
+            width: 100%;
+            border-bottom: 1px solid var(--card-border);
+        }
+        .split-panel {
             position: relative;
-            width: 100%;
-            aspect-ratio: 9 / 16;
-            background: #0f0a1e;
-            overflow: hidden;
-        }
-        .thumb-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.35s ease;
-        }
-        .video-thumb-card:hover .thumb-wrapper img {
-            transform: scale(1.05);
-        }
-
-        /* Right Edge Vertical Stack */
-        .right-tools-column {
             display: flex;
-            flex-direction: column;
-            gap: 20px;
-            width: 100%;
+            align-items: flex-end;
+            padding: 44px 36px;
+            text-decoration: none;
+            color: var(--ivory);
+            border-right: 1px solid var(--card-border);
+            overflow: hidden;
+            background:
+                linear-gradient(180deg, rgba(11, 10, 13, 0.25) 12%, rgba(11, 10, 13, 0.94) 100%),
+                radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.22), var(--bg-elevated) 72%);
+            transition: background 0.3s ease;
         }
-        .right-column-header {
-            padding-bottom: 10px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        .split-panel:last-child { border-right: none; }
+        .split-panel:hover {
+            background:
+                linear-gradient(180deg, rgba(11, 10, 13, 0.15) 8%, rgba(11, 10, 13, 0.96) 100%),
+                radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.34), var(--bg-elevated) 75%);
         }
-        .right-column-header h3 {
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: #fde68a;
-            letter-spacing: 0.3px;
+        .split-content { position: relative; z-index: 1; }
+        .split-num {
+            display: block;
+            font-size: 0.72rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--gold-accent);
+            margin-bottom: 10px;
         }
-        .right-column-header span {
-            font-size: 0.8rem;
-            color: #94a3b8;
+        .split-panel h2 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: clamp(2.2rem, 3.6vw, 3.3rem);
+            font-weight: 500;
+            line-height: 1.05;
+            margin-bottom: 10px;
+        }
+        .split-panel p {
+            color: var(--text-sub);
+            font-size: 0.95rem;
+            max-width: 34ch;
         }
 
-        /* Compact Tool Cards */
-        .tool-card {
+        /* Section Containers */
+        .section-wrap {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 68px 5%;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+        }
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 16px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .section-kicker {
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold-accent);
+            margin-bottom: 6px;
+        }
+        .section-title {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 2.3rem;
+            font-weight: 600;
+            line-height: 1.1;
+        }
+        .section-sub { color: var(--text-sub); font-size: 0.92rem; }
+
+        /* My Latest Posts: Strictly 3 Newest Fashion Articles */
+        .posts-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .post-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 22px;
+            border-radius: 18px;
+            padding: 28px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            backdrop-filter: blur(18px);
-            transition: transform 0.2s, border-color 0.2s;
-            width: 100%;
+            gap: 18px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
         }
-        .tool-card:hover { transform: translateY(-2px); border-color: rgba(245, 158, 11, 0.4); }
-        .tool-card.featured-quiz-card {
-            background: linear-gradient(160deg, rgba(24, 15, 44, 0.95), rgba(16, 11, 29, 0.92));
-            border-color: rgba(244, 63, 94, 0.35);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+        .post-card:hover { border-color: var(--gold-accent); transform: translateY(-3px); }
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--gold-soft);
+            margin-bottom: 10px;
         }
+        .post-card h3 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.62rem;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+        .post-card p { color: var(--text-sub); font-size: 0.92rem; line-height: 1.55; }
+        .text-link {
+            color: var(--gold-accent);
+            text-decoration: none;
+            font-size: 0.84rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        .text-link:hover { text-decoration: underline; }
+
+        /* Calculators (2 Cards) */
+        .tools-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        .tool-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+        .tool-card:hover { border-color: var(--gold-accent); transform: translateY(-3px); }
+        .tool-card h3, .tool-card h4 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.7rem;
+            color: var(--gold-soft);
+            margin-bottom: 6px;
+        }
+        .tool-card p { color: var(--text-sub); font-size: 0.92rem; line-height: 1.55; }
         .badge-platform {
             display: inline-block;
             font-size: 0.7rem;
@@ -280,812 +338,442 @@
             padding: 4px 10px;
             border-radius: 7px;
             margin-bottom: 10px;
-            background: rgba(245, 158, 11, 0.14);
+            background: rgba(212, 175, 55, 0.14);
             color: var(--gold-accent);
-            border: 1px solid rgba(245, 158, 11, 0.25);
+            border: 1px solid var(--card-border);
+            width: fit-content;
         }
-        .tool-card h4 { font-size: 1.12rem; font-weight: 700; margin-bottom: 7px; color: #ffffff; line-height: 1.3; }
-        .tool-card p { font-size: 0.85rem; color: var(--text-sub); line-height: 1.5; margin-bottom: 14px; }
-        .card-input, .card-select, .card-textarea {
-            width: 100%;
-            padding: 10px 12px;
-            border-radius: 10px;
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            color: #ffffff;
-            font-size: 0.86rem;
-            margin-bottom: 9px;
-            outline: none;
+
+        /* Shop (4 Cards) */
+        .shop-grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
         }
-        .card-textarea { min-height: 85px; resize: vertical; }
-        .card-select option { background: #120c22; color: #ffffff; }
-        .card-btn {
-            width: 100%;
-            padding: 11px;
+        .shop-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .shop-card h3 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.38rem;
+            margin-bottom: 6px;
+        }
+        .shop-card p { color: var(--text-sub); font-size: 0.86rem; line-height: 1.5; }
+        .gold-btn {
+            display: block;
+            text-align: center;
+            padding: 11px 14px;
             border-radius: 10px;
-            background: var(--pink-gradient);
-            color: #ffffff;
+            background: var(--gold-gradient);
+            color: #120e09;
             font-weight: 700;
-            font-size: 0.88rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            text-decoration: none;
             border: none;
             cursor: pointer;
-            margin-top: 2px;
-            transition: opacity 0.2s;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
         }
-        .card-btn:hover { opacity: 0.92; }
-        .social-btn-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 6px;
+        .disclosure { margin-top: 16px; font-size: 0.78rem; color: var(--text-sub); }
+
+        /* Expandable Archive / Extra Panels (Guides Archive, Community, Settings) */
+        .archive-panel {
+            display: none;
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 56px 5%;
+            border-bottom: 1px solid var(--card-border);
         }
-        .social-link-btn {
-            flex: 1;
-            min-width: 130px;
-            padding: 11px 14px;
-            border-radius: 11px;
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(245, 158, 11, 0.35);
-            color: #fde68a;
-            font-weight: 700;
-            font-size: 0.86rem;
-            text-align: center;
-            text-decoration: none;
-            transition: all 0.2s ease;
+        .archive-panel.open { display: block; }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
         }
-        .social-link-btn:hover {
-            background: rgba(245, 158, 11, 0.18);
-            color: #ffffff;
-            transform: translateY(-2px);
-        }
-        .hero-mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
-        .mini-stat {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+        .card-input, .card-textarea {
+            width: 100%;
+            padding: 11px 13px;
             border-radius: 10px;
-            padding: 8px;
-            text-align: center;
-            font-size: 0.74rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--card-border);
+            color: var(--ivory);
+            font-size: 0.88rem;
+            margin-bottom: 10px;
+            outline: none;
         }
-        .mini-stat strong { display: block; color: #ffffff; margin-bottom: 1px; }
-        .mini-stat span { color: #94a3b8; font-size: 0.68rem; }
+        .card-textarea { min-height: 86px; resize: vertical; }
         .card-output {
             margin-top: 10px;
             padding: 10px 12px;
             border-radius: 10px;
-            background: rgba(245, 158, 11, 0.1);
-            border: 1px solid rgba(245, 158, 11, 0.25);
+            background: rgba(212, 175, 55, 0.12);
+            border: 1px solid var(--card-border);
             font-size: 0.84rem;
-            color: #fde68a;
+            color: var(--gold-soft);
             display: none;
-            line-height: 1.45;
         }
 
-        /* Other Tabs Grid */
-        .section-heading { margin-bottom: 24px; }
-        .section-heading h3 { font-size: 1.65rem; font-weight: 800; margin-bottom: 6px; }
-        .section-heading p { color: var(--text-sub); font-size: 0.95rem; }
-        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; width: 100%; }
+        /* Info Grid */
+        .info-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        .info-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 26px;
+        }
+        .info-card h3 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.55rem;
+            color: var(--gold-soft);
+            margin-bottom: 8px;
+        }
+        .info-card p, .info-card a { color: var(--text-sub); font-size: 0.92rem; }
+        .info-card a { color: var(--gold-accent); text-decoration: none; }
+        .info-card a:hover { text-decoration: underline; }
 
-        /* Interactive Quiz Modal */
-        .quiz-modal {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(4, 2, 10, 0.92);
-            backdrop-filter: blur(14px);
-            z-index: 200;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
+        footer {
+            text-align: center;
+            padding: 32px 5%;
+            color: var(--text-sub);
+            font-size: 0.86rem;
+            background: #08070a;
         }
-        .quiz-modal.open { display: flex; }
-        .quiz-box {
-            background: #130d24;
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            border-radius: 26px;
-            max-width: 540px;
-            width: 100%;
-            padding: 30px 24px;
-            position: relative;
-            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.85);
-        }
-        .close-quiz {
-            position: absolute;
-            top: 12px;
-            right: 18px;
-            background: none;
-            border: none;
-            color: #94a3b8;
-            font-size: 1.7rem;
-            cursor: pointer;
-            z-index: 10;
-        }
-        .close-quiz:hover { color: #ffffff; }
-        .quiz-option {
-            display: block;
-            width: 100%;
-            text-align: left;
-            padding: 14px 16px;
-            margin-bottom: 10px;
-            border-radius: 12px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            color: #ffffff;
-            font-size: 0.94rem;
-            cursor: pointer;
-            transition: all 0.18s;
-        }
-        .quiz-option:hover { border-color: var(--gold-accent); background: rgba(245, 158, 11, 0.12); }
+        footer a { color: var(--gold-accent); text-decoration: none; margin: 0 8px; }
 
-        /* Responsive Breakpoints */
-        @media (max-width: 1350px) {
-            .video-grid-6col {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-        @media (max-width: 1100px) {
-            .dashboard-split-layout {
-                grid-template-columns: 1fr;
-            }
-            .video-grid-6col {
-                grid-template-columns: repeat(4, 1fr);
-            }
+        @media (max-width: 1024px) {
+            .shop-grid-4 { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 900px) {
-            body {
-                display: block;
-            }
-            .sidebar {
-                width: 100%;
-                position: relative;
-                bottom: auto;
-                flex-direction: column;
-                align-items: stretch;
-                padding: 14px 16px;
-                border-right: none;
-                border-bottom: 1px solid rgba(255,255,255,0.08);
-            }
-            .brand-logo {
-                margin-bottom: 12px;
-                padding-left: 4px;
-                font-size: 1.25rem;
-            }
-            .nav-menu {
-                flex-direction: row;
-                flex-wrap: wrap;
-                gap: 6px;
-            }
-            .nav-item {
-                padding: 8px 12px;
-                font-size: 0.84rem;
-                gap: 6px;
-            }
-            .sidebar-footer { display: none; }
-            .main-wrapper {
-                margin-left: 0;
-                width: 100%;
-            }
-            .hero-section {
-                min-height: 320px;
-                padding: 36px 20px 18px;
-            }
-            .hero-brand-display h1 { font-size: 2.35rem; }
-            .hero-brand-display p { font-size: 0.98rem; }
-            .tab-panel { padding: 24px 16px; }
-            .video-grid-6col { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+            .editorial-split { grid-template-columns: 1fr; min-height: auto; }
+            .split-panel { min-height: 240px; border-right: none; border-bottom: 1px solid var(--card-border); }
+            .posts-grid-3, .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
         }
-        @media (max-width: 540px) {
-            .hero-brand-display h1 { font-size: 2.05rem; }
-            .video-grid-6col { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        @media (max-width: 560px) {
+            .shop-grid-4 { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
+    <header class="luxury-header">
+        <a href="index.html" class="brand-logo">DUOORBIT</a>
 
-    <!-- Left Navigation Sidebar -->
-    <aside class="sidebar">
-        <div>
-            <a href="index.html" class="brand-logo">DUOORBIT</a>
-            <ul class="nav-menu">
-                <li class="nav-item active" data-tab="dashboard">🪐 Dashboard</li>
-                <li class="nav-item" data-tab="love-orbits">💖 Love Orbits</li>
-                <li><a href="chic-orbit.html" class="nav-item chic-link">✨ Chic Orbit (Gifts & Style)</a></li>
-                <li><a href="chic-orbit.html#trending" class="nav-item trending-link">🔥 Trending Now</a></li>
-                <li class="nav-item" data-tab="guides">📘 Guides & Articles</li>
-                <li class="nav-item" data-tab="community">💬 Community</li>
-                <li class="nav-item" data-tab="settings">⚙️ Settings</li>
-            </ul>
+        <nav class="top-nav" aria-label="Primary Navigation">
+            <a href="#dashboard" class="active">Home</a>
+            <a href="#love-orbits">Love Orbits</a>
+            <a href="#chic-orbit">Chic Orbit</a>
+            <button type="button" id="nav-guides-btn">Guides</button>
+            <button type="button" id="nav-community-btn">Community</button>
+            <button type="button" id="nav-settings-btn">Settings</button>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#latest-posts" class="icon-btn" aria-label="Latest Fashion Posts" title="Latest Fashion Posts">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                </svg>
+            </a>
+            <a href="https://www.youtube.com/channel/UCpJFH-TrgAdGzr13B6riKLQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="icon-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                </svg>
+            </a>
+            <a href="https://www.facebook.com/chicorbitstyle" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="icon-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.4H8v3.2h2.7V22h2.8z"/>
+                </svg>
+            </a>
+            <a href="https://www.pinterest.com/DuoOrbitLovers/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" class="icon-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.4 9.3-.1-.8-.2-2 0-2.9.2-.8 1.2-5.1 1.2-5.1s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1.1.5 2 1.6 2 1.9 0 3.4-2 3.4-4.9 0-2.6-1.8-4.4-4.5-4.4-3.1 0-4.9 2.3-4.9 4.7 0 .9.4 1.9.8 2.5.1.1.1.2.1.4-.1.3-.3 1.1-.3 1.3-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.7 0-3.8 2.8-7.3 8-7.3 4.2 0 7.5 3 7.5 7 0 4.2-2.6 7.5-6.3 7.5-1.2 0-2.4-.6-2.8-1.4l-.8 2.9c-.3 1.1-1 2.4-1.5 3.2 1.1.3 2.3.5 3.5.5 5.5 0 10-4.5 10-10S17.5 2 12 2z"/>
+                </svg>
+            </a>
         </div>
-        <div class="sidebar-footer">
-            © 2026 DuoOrbit Lovers<br>
-            Exploring cosmic love orbits.<br>
-            <a href="about.html">About</a> • <a href="privacy.html">Privacy</a> • <a href="contact.html">Contact</a>
+    </header>
+
+    <section id="dashboard" aria-label="DuoOrbit Dashboard Entry">
+        <div class="dashboard-inner">
+            <div>
+                <div class="dashboard-kicker">Obsidian &amp; Champagne Edition</div>
+                <h1 class="dashboard-title">DuoOrbit Editorial</h1>
+            </div>
+            <div class="quick-pills">
+                <a href="#latest-posts" class="pill-link">My Latest Posts</a>
+                <a href="#calculators" class="pill-link">Calculators</a>
+                <a href="#chic-orbit" class="pill-link">Shop</a>
+            </div>
         </div>
-    </aside>
+    </section>
 
-    <!-- Main Content -->
-    <div class="main-wrapper">
-        <!-- Clean Full-Width Hero Banner -->
-        <section class="hero-section">
-            <div class="hero-brand-display">
-                <h1>DuoOrbit Lovers</h1>
-                <p>Curated fashion, thoughtful gifts, and cosmic compatibility tools crafted for modern couples.</p>
+    <section class="editorial-split" aria-label="Main Sections">
+        <a href="#latest-posts" class="split-panel">
+            <div class="split-content">
+                <span class="split-num">01 · Editorial</span>
+                <h2>Guides</h2>
+                <p>Weekly fashion notes, styling edits, and confident silhouettes.</p>
             </div>
-        </section>
-
-        <!-- TAB 1: DASHBOARD -->
-        <section id="tab-dashboard" class="tab-panel active">
-            <div class="dashboard-split-layout">
-
-                <!-- CENTER MAIN AREA: YouTube Thumbnails -->
-                <div class="center-showcase-area" id="center-main-content">
-                    <div class="video-grid-6col" id="youtube-gallery-grid"></div>
-                </div>
-
-                <!-- RIGHT EDGE COLUMN (All Quizzes & Interactive Cards) -->
-                <aside class="right-tools-column">
-                    <div class="right-column-header">
-                        <h3>Interactive Orbit Suite</h3>
-                        <span>Explore all couple quizzes & tools</span>
-                    </div>
-
-                    <!-- Featured Quiz Card -->
-                    <div class="tool-card featured-quiz-card">
-                        <div>
-                            <span class="badge-platform">✨ STARGAZING WITH DUOORBIT</span>
-                            <h4>Are Your Orbits Truly in Sync?</h4>
-                            <p>Discover emotional intimacy, communication styles, and core synchronization with our quick couple test!</p>
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="open-quiz-btn">✨ Launch Quiz (2 Mins)</button>
-                            <div class="hero-mini-stats">
-                                <div class="mini-stat">
-                                    <strong>💖 LoveStyle</strong>
-                                    <span>Psychology based</span>
-                                </div>
-                                <div class="mini-stat">
-                                    <strong>✨ 2 Mins</strong>
-                                    <span>Instant Insights</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 1: Couple Orbit Resonance -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">💫 Cosmic Name Sync</span>
-                            <h4>1. Couple Orbit Resonance</h4>
-                            <p>Enter both names to reveal your cosmic vibration and romantic synergy score.</p>
-                            <input type="text" id="name1" class="card-input" placeholder="Your Name">
-                            <input type="text" id="name2" class="card-input" placeholder="Partner's Name">
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-name-sync">Calculate Orbit Sync</button>
-                            <div class="card-output" id="out-name-sync"></div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 2: Zodiac Compatibility Matcher -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">🔮 Astrology Harmony</span>
-                            <h4>2. Zodiac Compatibility Matcher</h4>
-                            <p>Compare elemental energy between two star signs for love, trust, and passion.</p>
-                            <a href="zodiac-compatibility.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Open Full Zodiac Page</a>
-                            <select id="z1" class="card-select">
-                                <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
-                                <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
-                                <option value="Air">Gemini / Libra / Aquarius (Air)</option>
-                                <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
-                            </select>
-                            <select id="z2" class="card-select">
-                                <option value="Air">Gemini / Libra / Aquarius (Air)</option>
-                                <option value="Fire">Aries / Leo / Sagittarius (Fire)</option>
-                                <option value="Water">Cancer / Scorpio / Pisces (Water)</option>
-                                <option value="Earth">Taurus / Virgo / Capricorn (Earth)</option>
-                            </select>
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-zodiac-quick">Check Star Alignment</button>
-                            <div class="card-output" id="out-zodiac-quick"></div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 3: Primary Love Language -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">💌 Emotional Intimacy</span>
-                            <h4>3. Primary Love Language</h4>
-                            <p>Identify what makes your partner feel most cherished every single day.</p>
-                            <select id="love-lang" class="card-select">
-                                <option value="words">Words of Affirmation</option>
-                                <option value="time">Quality Uninterrupted Time</option>
-                                <option value="touch">Physical Touch & Affection</option>
-                                <option value="acts">Acts of Service</option>
-                                <option value="gifts">Thoughtful Gifting</option>
-                            </select>
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-love-lang">Get Daily Action Tip</button>
-                            <div class="card-output" id="out-love-lang"></div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 4: Spontaneous Date Night Idea -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">🌙 Romantic Sparks</span>
-                            <h4>4. Spontaneous Date Night Idea</h4>
-                            <p>Break routine with a curated date idea matched to your current mood.</p>
-                            <select id="date-mood" class="card-select">
-                                <option value="cozy">Cozy Indoor Night</option>
-                                <option value="adventure">Outdoor Adventure</option>
-                                <option value="stargaze">Romantic Stargazing</option>
-                            </select>
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-date-idea">Spin Date Orbit</button>
-                            <div class="card-output" id="out-date-idea"></div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 5: Body Shape & Harmony Checker -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">⚖️ Visual Body Harmony</span>
-                            <h4>5. Body Shape & Harmony Checker</h4>
-                            <p>Enter height and weight to view your visual body silhouette diagram and wellness balance.</p>
-                            <a href="body-shape-calculator.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Open Full Body Calculator</a>
-                            <input type="number" id="quick-h" class="card-input" placeholder="Height (cm) e.g. 168">
-                            <input type="number" id="quick-w" class="card-input" placeholder="Weight (kg) e.g. 62">
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-quick-bmi">Quick Harmony Check</button>
-                            <div class="card-output" id="out-quick-bmi"></div>
-                        </div>
-                    </div>
-
-                    <!-- Tool 6: Midnight Conversation Card -->
-                    <div class="tool-card">
-                        <div>
-                            <span class="badge-platform">🗣️ Deep Connection</span>
-                            <h4>6. Midnight Conversation Card</h4>
-                            <p>Draw a meaningful question designed to deepen trust and emotional closeness.</p>
-                            <a href="questions-for-couples.html" style="display:inline-block; margin-bottom:10px; color:#f59e0b; font-size:0.82rem; font-weight:700; text-decoration:none;">↗ Explore 100+ Couple Questions</a>
-                        </div>
-                        <div>
-                            <button type="button" class="card-btn" id="btn-draw-q">Draw Deep Question</button>
-                            <div class="card-output" id="out-draw-q"></div>
-                        </div>
-                    </div>
-                </aside>
-
+        </a>
+        <a href="#calculators" class="split-panel">
+            <div class="split-content">
+                <span class="split-num">02 · Interactive</span>
+                <h2>Calculators</h2>
+                <p>Zodiac compatibility, body proportions, and visual BMI tools.</p>
             </div>
-        </section>
-
-        <!-- TAB 2: LOVE ORBITS -->
-        <section id="tab-love-orbits" class="tab-panel">
-            <div class="section-heading">
-                <h3>Love Orbits & Dedicated SEO Tools</h3>
-                <p>Launch our full-screen interactive calculators, style edits, and compatibility guides.</p>
+        </a>
+        <a href="#chic-orbit" class="split-panel">
+            <div class="split-content">
+                <span class="split-num">03 · Curated</span>
+                <h2>Shop</h2>
+                <p>Statement satchels, floral sneakers, and wardrobe essentials.</p>
             </div>
-            <div class="tools-grid">
-                <div class="tool-card trending-highlight">
-                    <div>
-                        <span class="badge-platform">🔥 Trending Now • Boho Fringe</span>
-                        <h4>Trending Now — Fast-Moving Style Edit</h4>
-                        <p>Shop trending faux suede fringe jackets, boots, fringe bags, wide-leg denim & cozy winter knits.</p>
-                    </div>
-                    <a href="chic-orbit.html#trending" class="card-btn">Explore Trending Now →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">✨ Holiday & Style Edit</span>
-                        <h4>Chic Orbit — Curated Gifts & Outfits</h4>
-                        <p>Explore seasonal holiday gift guides, outfits tailored to your body shape, and zodiac jewelry picks.</p>
-                    </div>
-                    <a href="chic-orbit.html" class="card-btn">Explore Chic Orbit</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">⚖️ Body Shape & Silhouette</span>
-                        <h4>Body Shape Calculator (Hourglass, Pear, Apple)</h4>
-                        <p>Calculate true bust-waist-hip body shape proportions and generate a glowing visual silhouette diagram.</p>
-                    </div>
-                    <a href="body-shape-calculator.html" class="card-btn">Open Body Shape Calculator</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🔮 Cosmic Astrology</span>
-                        <h4>Zodiac Compatibility Calculator</h4>
-                        <p>Check full zodiac sign compatibility scores, elemental chemistry, and relationship strengths.</p>
-                    </div>
-                    <a href="zodiac-compatibility.html" class="card-btn">Open Zodiac Matcher</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💬 Intimacy Prompts</span>
-                        <h4>Deep Questions for Couples</h4>
-                        <p>Curated conversation starters for date nights, road trips, and long-term emotional bonding.</p>
-                    </div>
-                    <a href="questions-for-couples.html" class="card-btn">Read Couple Questions</a>
-                </div>
-            </div>
-        </section>
+        </a>
+    </section>
 
-        <!-- TAB 3: GUIDES & ARTICLES -->
-        <section id="tab-guides" class="tab-panel">
-            <div class="section-heading">
-                <h3>Relationship Guides & Wellness Articles</h3>
-                <p>In-depth editorial guides on emotional synchronization, body confidence, fashion styling, and cosmic connection.</p>
+    <!-- My Latest Posts: Strictly 3 Newest Fashion Articles -->
+    <section id="latest-posts" class="section-wrap">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Weekly Fashion Dispatch</div>
+                <h2 class="section-title">My Latest Posts</h2>
             </div>
-            <div class="tools-grid">
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">⚖️ Body Proportions</span>
-                        <h4>1. Understanding Your Natural Body Proportions</h4>
-                        <p>Learn how Hourglass, Pear, Rectangle, Apple, and Inverted Triangle shapes differ and how balanced tailoring highlights your natural confidence.</p>
-                    </div>
-                    <a href="guide-body-proportions.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
+            <p class="section-sub">Showing the 3 newest fashion articles only.</p>
+        </div>
+
+        <div class="posts-grid-3" id="latest-fashion-posts">
+            <article class="post-card" data-published="2026-12-22">
+                <div>
+                    <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
+                    <h3>Statement Satchels &amp; Floral Sneakers Edit</h3>
+                    <p>How to pair expressive bags and canvas sneakers with clean neutral tailoring.</p>
                 </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🔮 Zodiac Elements</span>
-                        <h4>2. How Fire, Earth, Air & Water Signs Love</h4>
-                        <p>Discover why complementary zodiac elements create magnetic attraction, emotional grounding, and lasting harmony in modern relationships.</p>
-                    </div>
-                    <a href="guide-zodiac-elements.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
+                <a href="bags-and-shoes-style-guide.html" class="text-link">Read Article →</a>
+            </article>
+
+            <article class="post-card" data-published="2026-12-15">
+                <div>
+                    <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
+                    <h3>Body Confidence &amp; Silhouette Dressing</h3>
+                    <p>Practical proportion cues for choosing structured outerwear and everyday layers.</p>
                 </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💌 Love Psychology</span>
-                        <h4>3. The 5 Love Languages Explained for Modern Couples</h4>
-                        <p>Understand how words of affirmation, quality time, physical touch, acts of service, and thoughtful gifts shape daily emotional security.</p>
-                    </div>
-                    <a href="guide-love-languages.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
+                <a href="guide-body-confidence.html" class="text-link">Read Article →</a>
+            </article>
+
+            <article class="post-card" data-published="2026-12-08">
+                <div>
+                    <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
+                    <h3>Evening Capsule Looks for Date Nights</h3>
+                    <p>Effortless monochrome and metallic accents designed for dinner and gallery walks.</p>
                 </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">👗 Chic Styling</span>
-                        <h4>4. Dressing for Your Silhouette: Hourglass vs. Pear Style Guide</h4>
-                        <p>Explore necklines, waist-defining silhouettes, and curated wardrobe essentials designed to flatter your unique bust-to-hip ratio.</p>
-                    </div>
-                    <a href="guide-silhouette-styling.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🗣️ Deep Bonding</span>
-                        <h4>5. 15 Meaningful Conversation Starters for Deep Intimacy</h4>
-                        <p>Move beyond small talk with psychology-backed questions that spark vulnerability, shared dreams, and stronger trust on date nights.</p>
-                    </div>
-                    <a href="guide-conversation-starters.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">✨ Cosmic Connection</span>
-                        <h4>6. Understanding Twin Flames, Soulmates & Cosmic Orbits</h4>
-                        <p>Learn the difference between karmic lessons, soulmate comfort, and aligned relationship orbits where two partners grow side by side.</p>
-                    </div>
-                    <a href="guide-soulmates-orbits.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🎁 Thoughtful Gifting</span>
-                        <h4>7. Thoughtful Gifting Ideas Matched to Every Zodiac Sign</h4>
-                        <p>From adventurous Fire signs to sentimental Water signs, discover personalized jewelry and keepsakes that feel truly unforgettable.</p>
-                    </div>
-                    <a href="guide-zodiac-gifts.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💖 Relationship Habits</span>
-                        <h4>8. How Emotional Synchronization Strengthens Long-Term Trust</h4>
-                        <p>Small daily rituals—like active listening and mindful check-ins—keep two busy lives aligned in the same loving rhythm over decades.</p>
-                    </div>
-                    <a href="guide-emotional-sync.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🌙 Romance & Dates</span>
-                        <h4>9. Spontaneous Date Night Ideas to Reignite Romantic Sparks</h4>
-                        <p>Break free from predictable routines with stargazing evenings, cozy indoor cooking challenges, and creative weekend micro-adventures.</p>
-                    </div>
-                    <a href="guide-date-night-ideas.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🌿 Self-Care & Wellness</span>
-                        <h4>10. Building Body Confidence Through Mindful Wellness Habits</h4>
-                        <p>Celebrate your body's natural harmony with balanced nutrition, posture awareness, and positive self-talk rather than unrealistic ideals.</p>
-                    </div>
-                    <a href="guide-body-confidence.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🌍 Distance & Devotion</span>
-                        <h4>11. Navigating Long-Distance Relationships Across Miles</h4>
-                        <p>Practical strategies, virtual date ideas, and communication habits to keep trust and emotional warmth thriving across time zones.</p>
-                    </div>
-                    <a href="guide-long-distance-love.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🛡️ Balance & Respect</span>
-                        <h4>12. Setting Healthy Boundaries Without Losing Romance</h4>
-                        <p>Learn how clear, compassionate boundaries protect individuality, prevent burnout, and deepen mutual respect in modern partnerships.</p>
-                    </div>
-                    <a href="guide-healthy-boundaries.html" style="color:var(--gold-accent); font-weight:700; text-decoration:none;">Read Full Article →</a>
-                </div>
+                <a href="guide-date-night-ideas.html" class="text-link">Read Article →</a>
+            </article>
+        </div>
+    </section>
+
+    <section id="calculators" class="section-wrap">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Precision Tools</div>
+                <h2 class="section-title">Calculators</h2>
             </div>
-        </section>
+        </div>
+        <div class="tools-grid-2">
+            <a href="zodiac-compatibility.html" class="tool-card">
+                <div>
+                    <span class="badge-platform">🔮 Astrology Harmony</span>
+                    <h3>Zodiac Compatibility Calculator</h3>
+                    <p>Explore element harmony, Earth &amp; Fire dynamics, and relationship match insights.</p>
+                </div>
+            </a>
+            <a href="body-shape-calculator.html" class="tool-card">
+                <div>
+                    <span class="badge-platform">⚖️ Body Proportions</span>
+                    <h3>Body Proportions &amp; Visual BMI</h3>
+                    <p>Check body ratios, silhouette balance, and visual BMI context in one view.</p>
+                </div>
+            </a>
+        </div>
+    </section>
 
-        <!-- TAB 4: COMMUNITY -->
-        <section id="tab-community" class="tab-panel">
-            <div class="section-heading">
-                <h3>DuoOrbit Lovers Community</h3>
-                <p>Connect with couples worldwide, follow our daily relationship shorts, and share your orbit insights.</p>
+    <section id="chic-orbit" class="section-wrap">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Chic Orbit · Gifts &amp; Style</div>
+                <h2 class="section-title">Shop</h2>
             </div>
-            <div class="tools-grid">
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">✨ COUPLE CHALLENGE</span>
-                        <h4>Share Your Orbit Score</h4>
-                        <p>Take the 2-minute Couple Compatibility Quiz or check your Body Shape Silhouette and copy an invite link to challenge your partner!</p>
-                    </div>
-                    <div>
-                        <button type="button" class="card-btn" style="margin-bottom:8px;" onclick="document.getElementById('open-quiz-btn').click()">Start Couple Quiz Now</button>
-                        <button type="button" class="social-link-btn" style="width:100%; cursor:pointer;" id="btn-copy-invite">📋 Copy Invite Link for Partner</button>
-                        <div class="card-output" id="out-copy-invite"></div>
-                    </div>
+        </div>
+        <div class="shop-grid-4">
+            <div class="shop-card">
+                <div>
+                    <h3>Novelty Lady Face Satchel</h3>
+                    <p>Sculpted everyday handbag for editorial street looks.</p>
                 </div>
-
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">🌐 OFFICIAL CHANNELS</span>
-                        <h4>Join DuoOrbit on Social Media</h4>
-                        <p>Watch daily relationship psychology shorts, aesthetic couple edits, and style inspiration across our official channels.</p>
-                    </div>
-                    <div class="social-btn-group">
-                        <a href="https://www.youtube.com/@DuoOrbitLovers/shorts" target="_blank" rel="noopener" class="social-link-btn">▶️ YouTube Shorts</a>
-                        <a href="https://www.facebook.com/DuoOrbitLovers/" target="_blank" rel="noopener" class="social-link-btn">📘 Facebook</a>
-                        <a href="https://www.pinterest.com/DuoOrbitLovers/" target="_blank" rel="noopener" class="social-link-btn">📌 Pinterest</a>
-                    </div>
-                </div>
-
-                <div class="tool-card">
-                    <div>
-                        <span class="badge-platform">💌 READER SUBMISSIONS</span>
-                        <h4>Suggest a Couple Question or Guide Topic</h4>
-                        <p>Have a deep relationship question or style guide idea you would love our editorial team to feature next?</p>
-                        <input type="text" id="comm-name" class="card-input" placeholder="Your Nickname (Optional)">
-                        <textarea id="comm-msg" class="card-textarea" placeholder="Write your couple question or article suggestion..."></textarea>
-                    </div>
-                    <div>
-                        <button type="button" class="card-btn" id="btn-comm-submit">Submit to DuoOrbit</button>
-                        <div class="card-output" id="out-comm-submit"></div>
-                    </div>
-                </div>
+                <a href="https://www.amazon.com/s?k=womens+novelty+face+satchel+bag&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
             </div>
-        </section>
+            <div class="shop-card">
+                <div>
+                    <h3>Floral Canvas Sneakers</h3>
+                    <p>Botanical low-top footwear for relaxed weekend edits.</p>
+                </div>
+                <a href="https://www.amazon.com/s?k=womens+floral+canvas+sneakers&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
+            </div>
+            <div class="shop-card">
+                <div>
+                    <h3>Belted Wrap Midi Dress</h3>
+                    <p>Fluid silhouette adaptable from daytime errands to dinner.</p>
+                </div>
+                <a href="https://www.amazon.com/s?k=womens+belted+wrap+midi+dress&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
+            </div>
+            <div class="shop-card">
+                <div>
+                    <h3>Structured Tailored Blazer</h3>
+                    <p>Sharp shoulder framing to anchor minimalist outfits.</p>
+                </div>
+                <a href="https://www.amazon.com/s?k=womens+structured+tailored+blazer&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
+            </div>
+        </div>
+        <p class="disclosure">As an Amazon Associate, DuoOrbit earns from qualifying purchases.</p>
+    </section>
 
-        <!-- TAB 5: SETTINGS -->
-        <section id="tab-settings" class="tab-panel">
-            <div class="section-heading">
-                <h3>Site Information & Policies</h3>
-                <p>DuoOrbit Lovers platform details and legal resources.</p>
+    <section id="love-orbits" class="section-wrap">
+        <div class="info-grid-2">
+            <div class="info-card">
+                <h3>Love Orbits &amp; Archive Guides</h3>
+                <p>Explore <a href="guide-healthy-boundaries.html">Healthy Boundaries</a>, <a href="guide-long-distance-love.html">Long-Distance Love</a>, <a href="questions-for-couples.html">Questions for Couples</a>, or <a href="chic-orbit.html">Chic Orbit</a>.</p>
+            </div>
+            <div class="info-card">
+                <h3>Weekly Publishing Cadence</h3>
+                <p>My Latest Posts automatically keeps the 3 newest fashion articles on the homepage while older guides remain accessible via the Guides archive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Guides Archive (Toggled from Header) -->
+    <section id="panel-guides" class="archive-panel" aria-label="Full Guides Archive">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Complete Library</div>
+                <h2 class="section-title">Guides &amp; Articles Archive</h2>
+            </div>
+        </div>
+        <div class="tools-grid">
+            <div class="tool-card"><div><h4>Body Proportions</h4><p>Natural frame ratios and silhouette balance.</p></div><a href="guide-body-proportions.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Zodiac Elements</h4><p>Fire, Earth, Air &amp; Water relationship dynamics.</p></div><a href="guide-zodiac-elements.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Love Languages</h4><p>Daily emotional connection habits.</p></div><a href="guide-love-languages.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Silhouette Styling</h4><p>Tailoring for Hourglass, Pear, and Apple frames.</p></div><a href="guide-silhouette-styling.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Conversation Starters</h4><p>Meaningful prompts for couples.</p></div><a href="guide-conversation-starters.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Healthy Boundaries</h4><p>Respect and balance in modern relationships.</p></div><a href="guide-healthy-boundaries.html" class="text-link">Read →</a></div>
+        </div>
+    </section>
+
+    <!-- Community Panel (Toggled from Header) -->
+    <section id="panel-community" class="archive-panel" aria-label="Community">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">DuoOrbit Lovers</div>
+                <h2 class="section-title">Community &amp; Suggestions</h2>
+            </div>
+        </div>
+        <div class="tools-grid">
+            <div class="tool-card">
+                <div>
+                    <h4>Share DuoOrbit</h4>
+                    <p>Copy the homepage link to share weekly fashion edits and calculators.</p>
+                </div>
+                <button type="button" class="gold-btn" id="btn-copy-invite">Copy Invite Link</button>
+                <div class="card-output" id="out-copy-invite"></div>
             </div>
             <div class="tool-card">
-                <p><strong>Domain:</strong> https://duoorbit.com</p>
-                <p><strong>Privacy & Terms:</strong> All calculator measurements run locally in your browser for 100% privacy.</p>
-                <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:10px;">
-                    <a href="about.html" style="color:var(--gold-accent); text-decoration:none;">About Us</a>
-                    <a href="privacy.html" style="color:var(--gold-accent); text-decoration:none;">Privacy Policy</a>
-                    <a href="terms.html" style="color:var(--gold-accent); text-decoration:none;">Terms of Service</a>
-                    <a href="contact.html" style="color:var(--gold-accent); text-decoration:none;">Contact</a>
+                <div>
+                    <h4>Suggest a Fashion Topic</h4>
+                    <input type="text" id="comm-name" class="card-input" placeholder="Your Nickname (Optional)">
+                    <textarea id="comm-msg" class="card-textarea" placeholder="Write a fashion guide topic for next week..."></textarea>
                 </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- Interactive 2-Minute Couple Quiz Modal -->
-    <div class="quiz-modal" id="quiz-modal">
-        <div class="quiz-box">
-            <button type="button" class="close-quiz" id="close-quiz-btn">&times;</button>
-            <span class="badge-platform" id="quiz-step-label">QUESTION 1 OF 3</span>
-            <h3 id="quiz-question" style="font-size:1.35rem; margin-bottom:18px;">How do you and your partner best recharge after a long week?</h3>
-            <div id="quiz-options"></div>
-            <div id="quiz-final" style="display:none; text-align:center;">
-                <h3 style="color:var(--gold-accent); font-size:1.6rem; margin-bottom:10px;" id="quiz-score-title">94% Cosmic Orbit Sync! ✨</h3>
-                <p style="color:var(--text-sub); line-height:1.6; margin-bottom:18px;" id="quiz-score-desc">Your emotional rhythms complement each other naturally. Keep nurturing open communication and shared adventures!</p>
-                <button type="button" class="card-btn" id="restart-quiz-btn">Retake Quiz</button>
+                <button type="button" class="gold-btn" id="btn-comm-submit">Submit Suggestion</button>
+                <div class="card-output" id="out-comm-submit"></div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <!-- Settings Panel (Toggled from Header) -->
+    <section id="panel-settings" class="archive-panel" aria-label="Settings & Policies">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Platform Info</div>
+                <h2 class="section-title">Settings &amp; Legal</h2>
+            </div>
+        </div>
+        <div class="info-card">
+            <p><strong>Domain:</strong> https://duoorbit.com</p>
+            <p style="margin-top:8px;">
+                <a href="about.html">About</a> ·
+                <a href="privacy.html">Privacy Policy</a> ·
+                <a href="terms.html">Terms of Service</a> ·
+                <a href="contact.html">Contact</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 <a href="index.html">DuoOrbit</a> |
+        <a href="zodiac-compatibility.html">Zodiac Compatibility</a> |
+        <a href="body-shape-calculator.html">Body Shape Calculator</a> |
+        <a href="privacy.html">Privacy Policy</a>
+    </footer>
 
     <script>
-        const youtubeVideos = [
-            { id: "zbkG5JPh21c", thumb: "thumb1.png", title: "We Grew Old, But Love Never Did" },
-            { id: "JXWsAwore-s", thumb: "thumb2.png", title: "The Psychology of Caring" },
-            { id: "JxbmwxhWhBk", thumb: "https://i.ytimg.com/vi/JxbmwxhWhBk/oar2.jpg", title: "3 Secrets to Lasting Love" }
-        ];
-
-        const galleryGrid = document.getElementById('youtube-gallery-grid');
-
-        youtubeVideos.forEach(video => {
-            const link = document.createElement('a');
-            link.className = 'video-thumb-card';
-            link.href = `https://www.youtube.com/shorts/${video.id}`;
-            link.target = '_blank';
-            link.rel = 'noopener';
-
-            link.innerHTML = `
-                <div class="thumb-wrapper">
-                    <img src="${video.thumb}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${video.id}/oar2.jpg';" alt="${video.title}" loading="lazy">
-                </div>
-            `;
-
-            galleryGrid.appendChild(link);
-        });
-
-        function activateTab(tabName) {
-            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-            const activeNav = document.querySelector(`.nav-item[data-tab="${tabName}"]`);
-            const activePanel = document.getElementById('tab-' + tabName);
-            if (activeNav && activePanel) {
-                activeNav.classList.add('active');
-                activePanel.classList.add('active');
-                setTimeout(() => {
-                    activePanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }, 80);
+        document.addEventListener("DOMContentLoaded", function () {
+            // Enforce strictly 3 newest fashion articles in My Latest Posts
+            const container = document.getElementById("latest-fashion-posts");
+            if (container) {
+                const cards = Array.from(container.querySelectorAll(".post-card"));
+                cards.sort((a, b) => (b.dataset.published || "").localeCompare(a.dataset.published || ""));
+                container.innerHTML = "";
+                cards.slice(0, 3).forEach(card => container.appendChild(card));
             }
-        }
 
-        document.querySelectorAll('.nav-item[data-tab]').forEach(item => {
-            item.addEventListener('click', () => {
-                activateTab(item.dataset.tab);
-                history.replaceState(null, null, '#' + item.dataset.tab);
+            // Toggle extra panels from top navigation
+            function togglePanel(panelId) {
+                const target = document.getElementById(panelId);
+                if (!target) return;
+                const willOpen = !target.classList.contains("open");
+                document.querySelectorAll(".archive-panel").forEach(p => p.classList.remove("open"));
+                if (willOpen) {
+                    target.classList.add("open");
+                    target.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+            }
+
+            document.getElementById("nav-guides-btn").addEventListener("click", () => togglePanel("panel-guides"));
+            document.getElementById("nav-community-btn").addEventListener("click", () => togglePanel("panel-community"));
+            document.getElementById("nav-settings-btn").addEventListener("click", () => togglePanel("panel-settings"));
+
+            document.getElementById("btn-copy-invite").addEventListener("click", () => {
+                const out = document.getElementById("out-copy-invite");
+                if (navigator.clipboard) navigator.clipboard.writeText("https://duoorbit.com/");
+                out.style.display = "block";
+                out.textContent = "Copied https://duoorbit.com/";
+            });
+
+            document.getElementById("btn-comm-submit").addEventListener("click", () => {
+                const msg = document.getElementById("comm-msg").value.trim();
+                const out = document.getElementById("out-comm-submit");
+                if (!msg) { alert("Please enter a topic suggestion first."); return; }
+                out.style.display = "block";
+                out.textContent = "Thank you. Your suggestion has been noted for DuoOrbit.";
+                document.getElementById("comm-msg").value = "";
             });
         });
-
-        window.addEventListener('DOMContentLoaded', () => {
-            const hash = window.location.hash.replace('#', '');
-            if (hash && document.getElementById('tab-' + hash)) {
-                activateTab(hash);
-            }
-        });
-
-        document.getElementById('btn-name-sync').addEventListener('click', () => {
-            const n1 = document.getElementById('name1').value.trim();
-            const n2 = document.getElementById('name2').value.trim();
-            const out = document.getElementById('out-name-sync');
-            if (!n1 || !n2) { alert("Please enter both names!"); return; }
-            const sum = (n1 + n2).toLowerCase().split('').reduce((a, c) => a + c.charCodeAt(0), 0);
-            const score = 78 + (sum % 22);
-            out.style.display = 'block';
-            out.innerHTML = `<strong>${n1} & ${n2}: ${score}% Orbit Resonance!</strong><br>Strong emotional harmony and shared curiosity keep your connection glowing.`;
-        });
-
-        document.getElementById('btn-zodiac-quick').addEventListener('click', () => {
-            const z1 = document.getElementById('z1').value;
-            const z2 = document.getElementById('z2').value;
-            const out = document.getElementById('out-zodiac-quick');
-            const highMatch = (z1 === z2) || (z1 === 'Fire' && z2 === 'Air') || (z1 === 'Air' && z2 === 'Fire') || (z1 === 'Earth' && z2 === 'Water') || (z1 === 'Water' && z2 === 'Earth');
-            out.style.display = 'block';
-            out.innerHTML = highMatch
-                ? `<strong>${z1} + ${z2}: 92% Magnetic Harmony! ✨</strong><br>Natural understanding and effortless flow between your elements.`
-                : `<strong>${z1} + ${z2}: 81% Growth Orbit! 💫</strong><br>Your differences inspire balance, excitement, and fresh perspectives.`;
-        });
-
-        document.getElementById('btn-love-lang').addEventListener('click', () => {
-            const tips = {
-                words: "Send an unexpected voice note or handwritten message appreciating one specific thing they did today.",
-                time: "Put phones on airplane mode for 45 minutes tonight and share uninterrupted conversation over tea.",
-                touch: "Offer a warm 20-second hug when greeting each other to release calming oxytocin.",
-                acts: "Take care of one everyday errand before they even have to ask.",
-                gifts: "Surprise them with their favorite small snack or a meaningful keepsake."
-            };
-            const val = document.getElementById('love-lang').value;
-            const out = document.getElementById('out-love-lang');
-            out.style.display = 'block';
-            out.innerHTML = `<strong>Today's Spark:</strong> ${tips[val]}`;
-        });
-
-        document.getElementById('btn-date-idea').addEventListener('click', () => {
-            const ideas = {
-                cozy: "Cook a new recipe together with acoustic music playing and no screens allowed.",
-                adventure: "Take a sunset walk in a new neighborhood or botanical trail and grab local street treats.",
-                stargaze: "Pack warm blankets, drive away from city lights, and spot constellations together."
-            };
-            const mood = document.getElementById('date-mood').value;
-            const out = document.getElementById('out-date-idea');
-            out.style.display = 'block';
-            out.innerHTML = `<strong>Curated Date:</strong> ${ideas[mood]}`;
-        });
-
-        document.getElementById('btn-quick-bmi').addEventListener('click', () => {
-            const h = parseFloat(document.getElementById('quick-h').value);
-            const w = parseFloat(document.getElementById('quick-w').value);
-            const out = document.getElementById('out-quick-bmi');
-            if (!h || !w || h <= 0 || w <= 0) { alert("Please enter valid height and weight!"); return; }
-            const bmi = (w / ((h / 100) * (h / 100))).toFixed(1);
-            out.style.display = 'block';
-            out.innerHTML = `<strong>BMI Index: ${bmi}</strong> — Want your full visual silhouette & Hourglass/Pear shape analysis? <a href="body-shape-calculator.html" style="color:#fff; text-decoration:underline;">Open Full Calculator →</a>`;
-        });
-
-        const deepQuestions = [
-            "What is one small daily ritual that makes you feel deeply loved?",
-            "If we could wake up anywhere in the world tomorrow morning, where would you choose?",
-            "What is a dream you haven't shared out loud recently?",
-            "Which memory of us always makes you smile instantly?"
-        ];
-        document.getElementById('btn-draw-q').addEventListener('click', () => {
-            const q = deepQuestions[Math.floor(Math.random() * deepQuestions.length)];
-            const out = document.getElementById('out-draw-q');
-            out.style.display = 'block';
-            out.innerHTML = `<strong>Ask Tonight:</strong> "${q}"`;
-        });
-
-        document.getElementById('btn-copy-invite').addEventListener('click', () => {
-            const out = document.getElementById('out-copy-invite');
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText("https://duoorbit.com/");
-            }
-            out.style.display = 'block';
-            out.innerHTML = `<strong>Link Copied!</strong> Share <em>https://duoorbit.com/</em> with your partner and compare your quiz results.`;
-        });
-
-        document.getElementById('btn-comm-submit').addEventListener('click', () => {
-            const msg = document.getElementById('comm-msg').value.trim();
-            const out = document.getElementById('out-comm-submit');
-            if (!msg) { alert("Please enter your question or topic suggestion first!"); return; }
-            out.style.display = 'block';
-            out.innerHTML = `<strong>Thank you! ✨</strong> Your suggestion has been received by the DuoOrbit editorial team.`;
-            document.getElementById('comm-msg').value = '';
-        });
-
-        const quizData = [
-            { q: "How do you and your partner best recharge after a long week?", opts: ["Quiet cozy night talking at home", "Exploring a new place or outdoor adventure", "Cooking a great meal & listening to music"] },
-            { q: "When a small misunderstanding happens, what helps most?", opts: ["Talking calmly right away", "Taking 15 minutes to cool down, then reconnecting", "Sharing a hug and reminding each other we're on the same team"] },
-            { q: "What excites you most about your future together?", opts: ["Traveling and creating new memories", "Building a peaceful, supportive home life", "Growing stronger and supporting each other's dreams"] }
-        ];
-        let qIdx = 0;
-        const modal = document.getElementById('quiz-modal');
-
-        function renderQuiz() {
-            document.getElementById('quiz-final').style.display = 'none';
-            document.getElementById('quiz-question').style.display = 'block';
-            document.getElementById('quiz-options').style.display = 'block';
-            document.getElementById('quiz-step-label').innerText = `QUESTION ${qIdx + 1} OF ${quizData.length}`;
-            document.getElementById('quiz-question').innerText = quizData[qIdx].q;
-            const optsDiv = document.getElementById('quiz-options');
-            optsDiv.innerHTML = '';
-            quizData[qIdx].opts.forEach(opt => {
-                const btn = document.createElement('button');
-                btn.className = 'quiz-option';
-                btn.innerText = opt;
-                btn.onclick = () => {
-                    qIdx++;
-                    if (qIdx < quizData.length) renderQuiz();
-                    else {
-                        document.getElementById('quiz-step-label').innerText = 'RESULT UNLOCKED';
-                        document.getElementById('quiz-question').style.display = 'none';
-                        optsDiv.style.display = 'none';
-                        document.getElementById('quiz-final').style.display = 'block';
-                    }
-                };
-                optsDiv.appendChild(btn);
-            });
-        }
-
-        document.getElementById('open-quiz-btn').addEventListener('click', () => { qIdx = 0; renderQuiz(); modal.classList.add('open'); });
-        document.getElementById('close-quiz-btn').addEventListener('click', () => modal.classList.remove('open'));
-        document.getElementById('restart-quiz-btn').addEventListener('click', () => { qIdx = 0; renderQuiz(); });
     </script>
 </body>
 </html>
