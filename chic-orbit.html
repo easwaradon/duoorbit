@@ -67,96 +67,130 @@
     }
     </script>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-cream: #FAF8F5;
-            --card-white: #FFFFFF;
-            --text-dark: #18181B;
-            --text-muted: #52525B;
-            --accent-gold: #B48A3E;
-            --accent-rose: #BE123C;
-            --border-soft: #E4E4E7;
+            --bg-dark: #0b0a0d;
+            --bg-elevated: #141218;
+            --card-bg: rgba(20, 18, 24, 0.94);
+            --card-border: rgba(212, 175, 55, 0.24);
+            --gold-accent: #d4af37;
+            --gold-soft: #ead7a1;
+            --ivory: #f7f3eb;
+            --gold-gradient: linear-gradient(135deg, #e5c76b 0%, #b88c2a 100%);
+            --text-main: #f7f3eb;
+            --text-sub: #b8b0a4;
         }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
         body {
-            background-color: var(--bg-cream);
-            color: var(--text-dark);
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-dark);
+            background-image:
+                radial-gradient(circle at 15% 0%, rgba(212, 175, 55, 0.12), transparent 42%),
+                radial-gradient(circle at 85% 100%, rgba(212, 175, 55, 0.08), transparent 45%);
+            color: var(--text-main);
             line-height: 1.6;
+            min-height: 100vh;
         }
 
         /* Top Editorial Navigation */
         header {
-            background: rgba(255, 255, 255, 0.92);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border-soft);
+            background: rgba(11, 10, 13, 0.96);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--card-border);
             position: sticky;
             top: 0;
-            z-index: 100;
-            padding: 16px 6%;
+            z-index: 120;
+            padding: 18px 5%;
             display: flex;
             align-items: center;
             justify-content: space-between;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 14px;
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .back-link {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--gold-soft);
+            background: rgba(212, 175, 55, 0.08);
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 999px;
+            border: 1px solid var(--card-border);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+        }
+        .back-link:hover {
+            background: var(--gold-gradient);
+            color: #120e09;
+            border-color: transparent;
         }
         .brand {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.75rem;
+            font-size: 1.7rem;
             font-weight: 700;
-            color: var(--text-dark);
+            color: var(--ivory);
             text-decoration: none;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.14em;
         }
         .brand span {
-            color: var(--accent-gold);
+            color: var(--gold-accent);
             font-style: italic;
         }
-        .back-link {
-            font-size: 0.88rem;
-            font-weight: 700;
-            color: var(--text-dark);
-            background: rgba(180, 138, 62, 0.12);
-            text-decoration: none;
-            padding: 9px 18px;
-            border-radius: 999px;
-            border: 1px solid rgba(180, 138, 62, 0.45);
-            transition: all 0.2s;
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
         }
-        .back-link:hover {
-            background: var(--text-dark);
-            border-color: var(--text-dark);
-            color: #FFFFFF;
+        .header-nav a {
+            color: var(--text-sub);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.2s ease;
+        }
+        .header-nav a:hover {
+            color: var(--gold-accent);
         }
 
         /* Hero Section */
         .hero {
             text-align: center;
-            padding: 64px 6% 36px;
+            padding: 64px 5% 34px;
             max-width: 820px;
             margin: 0 auto;
         }
         .hero-eyebrow {
-            font-size: 0.78rem;
+            font-size: 0.74rem;
             font-weight: 700;
-            letter-spacing: 2px;
+            letter-spacing: 0.2em;
             text-transform: uppercase;
-            color: var(--accent-gold);
+            color: var(--gold-accent);
             margin-bottom: 12px;
             display: block;
         }
         .hero h1 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 3.1rem;
-            font-weight: 700;
-            line-height: 1.15;
-            margin-bottom: 16px;
-            color: var(--text-dark);
+            font-size: clamp(2.3rem, 4.4vw, 3.3rem);
+            font-weight: 600;
+            line-height: 1.14;
+            margin-bottom: 14px;
+            color: var(--ivory);
         }
         .hero p {
-            font-size: 1.02rem;
-            color: var(--text-muted);
+            font-size: 1rem;
+            color: var(--text-sub);
             max-width: 640px;
             margin: 0 auto;
         }
@@ -167,90 +201,89 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 10px;
-            padding: 12px 6% 42px;
+            padding: 12px 5% 44px;
         }
         .filter-btn {
-            background: var(--card-white);
-            border: 1px solid var(--border-soft);
-            color: var(--text-muted);
-            padding: 10px 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-sub);
+            padding: 10px 18px;
             border-radius: 999px;
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s ease;
         }
         .filter-btn:hover {
-            border-color: var(--text-dark);
-            color: var(--text-dark);
+            border-color: var(--gold-accent);
+            color: var(--ivory);
         }
         .filter-btn.active {
-            background: var(--text-dark);
-            color: #FFFFFF;
-            border-color: var(--text-dark);
+            background: var(--gold-gradient);
+            color: #120e09;
+            border-color: transparent;
+            font-weight: 700;
         }
 
         /* Highlighted Blinking / Pulsing Trending Button */
         .filter-btn.trending-btn {
-            background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
-            border: 1.5px solid var(--accent-gold);
-            color: var(--text-dark);
+            background: rgba(212, 175, 55, 0.14);
+            border: 1.5px solid var(--gold-accent);
+            color: var(--gold-soft);
             font-weight: 700;
             animation: trendingPulse 1.8s infinite ease-in-out;
         }
         .filter-btn.trending-btn:hover,
         .filter-btn.trending-btn.active {
-            background: linear-gradient(135deg, var(--accent-gold), var(--accent-rose));
-            border-color: var(--accent-rose);
-            color: #FFFFFF;
+            background: var(--gold-gradient);
+            border-color: transparent;
+            color: #120e09;
             animation: none;
-            box-shadow: 0 0 18px rgba(190, 18, 60, 0.35);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
         }
         @keyframes trendingPulse {
             0%, 100% {
                 transform: scale(1);
-                box-shadow: 0 0 0 0 rgba(180, 138, 62, 0.55), 0 0 10px rgba(180, 138, 62, 0.25);
-                opacity: 1;
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.45);
             }
             50% {
-                transform: scale(1.04);
-                box-shadow: 0 0 0 8px rgba(180, 138, 62, 0), 0 0 20px rgba(190, 18, 60, 0.45);
-                opacity: 0.88;
+                transform: scale(1.03);
+                box-shadow: 0 0 0 7px rgba(212, 175, 55, 0);
             }
         }
 
         /* Product Grid */
         .container {
-            max-width: 1220px;
+            max-width: 1260px;
             margin: 0 auto;
-            padding: 0 6% 64px;
+            padding: 0 5% 68px;
         }
         .product-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 24px;
         }
         .product-card {
-            background: var(--card-white);
-            border: 1px solid var(--border-soft);
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
             border-radius: 18px;
             overflow: hidden;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            transition: transform 0.25s ease, border-color 0.25s ease;
         }
         .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.06);
+            transform: translateY(-4px);
+            border-color: var(--gold-accent);
         }
         .product-card.hidden {
             display: none;
         }
         .card-img-wrap {
             position: relative;
-            height: 310px;
-            background: #F4F1EC;
+            height: 290px;
+            background: var(--bg-elevated);
             overflow: hidden;
         }
         .card-img-wrap img {
@@ -266,49 +299,50 @@
             position: absolute;
             top: 14px;
             left: 14px;
-            background: rgba(255, 255, 255, 0.94);
-            color: var(--text-dark);
-            font-size: 0.72rem;
+            background: rgba(11, 10, 13, 0.88);
+            color: var(--gold-soft);
+            border: 1px solid var(--card-border);
+            font-size: 0.7rem;
             font-weight: 700;
-            letter-spacing: 0.8px;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
             padding: 6px 12px;
-            border-radius: 6px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            border-radius: 999px;
+            backdrop-filter: blur(8px);
         }
         .card-body {
-            padding: 24px;
+            padding: 22px;
             display: flex;
             flex-direction: column;
             flex: 1;
             justify-content: space-between;
         }
         .card-cat {
-            font-size: 0.74rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            letter-spacing: 1.2px;
+            letter-spacing: 0.16em;
             text-transform: uppercase;
-            color: var(--accent-gold);
+            color: var(--gold-accent);
             margin-bottom: 6px;
         }
         .card-title {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.48rem;
-            font-weight: 700;
-            line-height: 1.25;
+            font-size: 1.45rem;
+            font-weight: 600;
+            line-height: 1.22;
             margin-bottom: 10px;
-            color: var(--text-dark);
+            color: var(--ivory);
         }
         .card-desc {
             font-size: 0.9rem;
-            color: var(--text-muted);
-            margin-bottom: 16px;
+            color: var(--text-sub);
+            margin-bottom: 14px;
         }
         .card-guide-link {
             display: inline-block;
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            color: var(--accent-gold);
+            color: var(--gold-soft);
             text-decoration: none;
             margin-bottom: 14px;
         }
@@ -319,23 +353,26 @@
             display: block;
             width: 100%;
             text-align: center;
-            background: var(--text-dark);
-            color: #FFFFFF;
+            background: var(--gold-gradient);
+            color: #120e09;
             text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            padding: 13px 18px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 12px 16px;
             border-radius: 10px;
-            transition: background 0.2s ease;
+            transition: transform 0.2s ease, opacity 0.2s ease;
         }
         .btn-amazon:hover {
-            background: var(--accent-gold);
+            transform: translateY(-1px);
+            opacity: 0.95;
         }
 
-        /* Editorial Style Guides Hub (6 Categories + Featured Guide) */
+        /* Editorial Style Guides Hub */
         .guides-hub {
-            background: #FFFFFF;
-            border: 1px solid var(--border-soft);
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
             border-radius: 20px;
             padding: 36px;
             margin-top: 56px;
@@ -346,66 +383,68 @@
         }
         .guides-hub-header h2 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 2.1rem;
+            font-size: 2.15rem;
+            color: var(--ivory);
             margin-bottom: 8px;
         }
         .guides-hub-header p {
-            color: var(--text-muted);
+            color: var(--text-sub);
             font-size: 0.95rem;
             max-width: 620px;
             margin: 0 auto;
         }
         .guides-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             gap: 18px;
         }
         .guide-card {
-            background: var(--bg-cream);
-            border: 1px solid var(--border-soft);
+            background: rgba(11, 10, 13, 0.72);
+            border: 1px solid var(--card-border);
             border-radius: 14px;
             padding: 20px;
             text-decoration: none;
-            color: var(--text-dark);
+            color: var(--ivory);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             transition: all 0.2s ease;
         }
         .guide-card:hover {
-            border-color: var(--accent-gold);
+            border-color: var(--gold-accent);
             transform: translateY(-3px);
-            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
         }
         .guide-card-tag {
             font-size: 0.72rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--accent-gold);
+            letter-spacing: 0.14em;
+            color: var(--gold-accent);
             margin-bottom: 6px;
         }
         .guide-card h3 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.32rem;
+            font-size: 1.35rem;
             line-height: 1.25;
             margin-bottom: 8px;
         }
         .guide-card p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
+            font-size: 0.86rem;
+            color: var(--text-sub);
             margin-bottom: 12px;
         }
         .guide-card-cta {
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            color: var(--text-dark);
+            color: var(--gold-soft);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
         }
 
         /* Interactive Tool Cross-Links */
         .tools-banner {
-            background: #FFFFFF;
-            border: 1px solid var(--border-soft);
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
             border-radius: 20px;
             padding: 36px;
             margin-top: 32px;
@@ -413,11 +452,12 @@
         }
         .tools-banner h2 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 2rem;
+            font-size: 2.05rem;
+            color: var(--ivory);
             margin-bottom: 10px;
         }
         .tools-banner p {
-            color: var(--text-muted);
+            color: var(--text-sub);
             font-size: 0.95rem;
             max-width: 580px;
             margin: 0 auto 22px;
@@ -426,47 +466,50 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 14px;
+            gap: 12px;
         }
         .tool-links a {
             text-decoration: none;
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             font-weight: 600;
-            padding: 11px 22px;
+            padding: 10px 20px;
             border-radius: 999px;
-            border: 1px solid var(--text-dark);
-            color: var(--text-dark);
-            transition: all 0.2s;
+            border: 1px solid var(--card-border);
+            color: var(--gold-soft);
+            transition: all 0.2s ease;
         }
         .tool-links a:hover {
-            background: var(--text-dark);
-            color: #FFFFFF;
+            background: var(--gold-gradient);
+            color: #120e09;
+            border-color: transparent;
         }
 
         /* Affiliate Disclosure & Footer */
         footer {
-            border-top: 1px solid var(--border-soft);
-            padding: 36px 6%;
+            border-top: 1px solid var(--card-border);
+            padding: 34px 5%;
             text-align: center;
-            color: var(--text-muted);
+            color: var(--text-sub);
             font-size: 0.84rem;
-            background: #FFFFFF;
+            background: #08070a;
         }
         .disclosure {
             max-width: 760px;
             margin: 0 auto 14px;
             font-size: 0.8rem;
-            color: #71717A;
+            color: var(--text-sub);
         }
         footer a {
-            color: var(--text-dark);
+            color: var(--gold-accent);
             text-decoration: none;
             margin: 0 8px;
             font-weight: 500;
         }
+        footer a:hover {
+            text-decoration: underline;
+        }
 
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2.35rem; }
             .product-grid { grid-template-columns: 1fr; }
             .guides-hub, .tools-banner { padding: 24px 18px; }
         }
@@ -475,14 +518,21 @@
 <body>
 
     <header>
-        <a href="chic-orbit.html" class="brand">Chic <span>Orbit</span></a>
-        <a href="index.html#love-orbits" class="back-link">← Back to Love Orbits &amp; Tools</a>
+        <div class="header-left">
+            <a href="index.html" class="back-link">← Back to DuoOrbit</a>
+            <a href="chic-orbit.html" class="brand">Chic <span>Orbit</span></a>
+        </div>
+        <nav class="header-nav" aria-label="Chic Orbit Navigation">
+            <a href="index.html#latest-posts">Latest Posts</a>
+            <a href="index.html#calculators">Calculators</a>
+            <a href="index.html#love-orbits">Love Orbits</a>
+        </nav>
     </header>
 
     <section class="hero">
         <span class="hero-eyebrow">No Notes, Just Style • 2026</span>
         <h1>Curated Holiday Gifts &amp; Timeless Style</h1>
-        <p>Thoughtfully selected seasonal gifts, flattering silhouettes tailored to your body shape, and cosmic keepsakes—styled on a clean canvas so every piece shines.</p>
+        <p>Thoughtfully selected seasonal gifts, flattering silhouettes tailored to your body shape, and cosmic keepsakes—styled in Obsidian &amp; Champagne Gold.</p>
     </section>
 
     <div class="filter-bar">
@@ -499,8 +549,6 @@
         <div class="product-grid">
 
             <!-- ================= TRENDING NOW (8 ITEMS) ================= -->
-
-            <!-- Trending 1 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Western Fringe</span>
@@ -516,7 +564,6 @@
                 </div>
             </article>
 
-            <!-- Trending 2 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Boot Edit</span>
@@ -532,7 +579,6 @@
                 </div>
             </article>
 
-            <!-- Trending 3 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Boho Bag</span>
@@ -548,7 +594,6 @@
                 </div>
             </article>
 
-            <!-- Trending 4 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Wide-Leg Denim</span>
@@ -564,7 +609,6 @@
                 </div>
             </article>
 
-            <!-- Trending 5 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Cozy Knit</span>
@@ -580,7 +624,6 @@
                 </div>
             </article>
 
-            <!-- Trending 6 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Icon Slipper</span>
@@ -596,7 +639,6 @@
                 </div>
             </article>
 
-            <!-- Trending 7 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • 2-Piece Set</span>
@@ -612,7 +654,6 @@
                 </div>
             </article>
 
-            <!-- Trending 8 -->
             <article class="product-card" data-category="trending-now">
                 <div class="card-img-wrap">
                     <span class="card-badge">Trending • Statement Knit</span>
@@ -629,8 +670,6 @@
             </article>
 
             <!-- ================= HOLIDAY GIFTS (8 ITEMS) ================= -->
-
-            <!-- Holiday Gift 1 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Holiday Pick • 4.8★</span>
@@ -646,7 +685,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 2 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Cozy Home</span>
@@ -662,7 +700,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 3 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Winter Warmth</span>
@@ -678,7 +715,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 4 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">18-Piece Spa Kit</span>
@@ -694,7 +730,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 5 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">On-The-Go</span>
@@ -710,7 +745,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 6 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Everyday Essential</span>
@@ -726,7 +760,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 7 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Beauty Sleep</span>
@@ -742,7 +775,6 @@
                 </div>
             </article>
 
-            <!-- Holiday Gift 8 -->
             <article class="product-card" data-category="holiday-gifts">
                 <div class="card-img-wrap">
                     <span class="card-badge">Thoughtful Care</span>
@@ -759,8 +791,6 @@
             </article>
 
             <!-- ================= OUTFITS BY SHAPE (10 ITEMS) ================= -->
-
-            <!-- Outfits by Shape 1 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hourglass &amp; Pear</span>
@@ -776,7 +806,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 2 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">#1 Winter Essential</span>
@@ -792,7 +821,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 3 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hourglass &amp; Rectangle</span>
@@ -808,7 +836,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 4 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hourglass &amp; Pear</span>
@@ -824,7 +851,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 5 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Pear &amp; Inverted Triangle</span>
@@ -840,7 +866,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 6 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Apple &amp; Inverted Triangle</span>
@@ -856,7 +881,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 7 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">All Body Shapes</span>
@@ -872,7 +896,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 8 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Apple &amp; Hourglass</span>
@@ -888,7 +911,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 9 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hourglass &amp; Apple</span>
@@ -904,7 +926,6 @@
                 </div>
             </article>
 
-            <!-- Outfits by Shape 10 -->
             <article class="product-card" data-category="outfits-shape">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hourglass &amp; Inverted Triangle</span>
@@ -921,8 +942,6 @@
             </article>
 
             <!-- ================= COUPLE STYLE (10 ITEMS) ================= -->
-
-            <!-- Couple Style 1 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">For Two • Gift Box</span>
@@ -938,7 +957,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 2 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Tropical Duo</span>
@@ -954,7 +972,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 3 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Vacation Edit</span>
@@ -970,7 +987,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 4 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Beach &amp; Pool</span>
@@ -986,7 +1002,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 5 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Cozy Nights</span>
@@ -1002,7 +1017,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 6 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Festive Loungewear</span>
@@ -1018,7 +1032,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 7 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Wedding &amp; Kitchen</span>
@@ -1034,7 +1047,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 8 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Newlywed Gift</span>
@@ -1050,7 +1062,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 9 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Holiday Party Fun</span>
@@ -1066,7 +1077,6 @@
                 </div>
             </article>
 
-            <!-- Couple Style 10 -->
             <article class="product-card" data-category="couple-style">
                 <div class="card-img-wrap">
                     <span class="card-badge">Artistic Resort Edit</span>
@@ -1083,8 +1093,6 @@
             </article>
 
             <!-- ================= ZODIAC PICKS (10 ITEMS) ================= -->
-
-            <!-- Zodiac Picks 1 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">All 12 Signs</span>
@@ -1100,7 +1108,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 2 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Gold &amp; Silver Finish</span>
@@ -1116,7 +1123,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 3 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Crystal Infused</span>
@@ -1132,7 +1138,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 4 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Celestial Decor</span>
@@ -1148,7 +1153,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 5 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Heat-Reveal Magic</span>
@@ -1164,7 +1168,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 6 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Natural Stones</span>
@@ -1180,7 +1183,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 7 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Intuition Guide</span>
@@ -1196,7 +1198,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 8 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">3D Laser Engraved</span>
@@ -1212,7 +1213,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 9 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Celestial Sleep Set</span>
@@ -1228,7 +1228,6 @@
                 </div>
             </article>
 
-            <!-- Zodiac Picks 10 -->
             <article class="product-card" data-category="zodiac-picks">
                 <div class="card-img-wrap">
                     <span class="card-badge">Everyday Tote</span>
@@ -1245,8 +1244,6 @@
             </article>
 
             <!-- ================= BAGS & SHOES (11 ITEMS) ================= -->
-
-            <!-- Bags & Shoes 1 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Evening Edit</span>
@@ -1262,7 +1259,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 2 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Everyday Carryall</span>
@@ -1278,7 +1274,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 3 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Travel &amp; Weekender</span>
@@ -1294,7 +1289,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 4 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Multi-Pocket Satchel</span>
@@ -1310,7 +1304,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 5 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Artistic Statement</span>
@@ -1326,7 +1319,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 6 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Everyday Classic</span>
@@ -1342,7 +1334,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 7 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Hand-Painted Artisan</span>
@@ -1358,7 +1349,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 8 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Art Travel Slip-On</span>
@@ -1374,7 +1364,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 9 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Platform Comfort</span>
@@ -1390,7 +1379,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 10 -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Boutique Oxford Boot</span>
@@ -1406,7 +1394,6 @@
                 </div>
             </article>
 
-            <!-- Bags & Shoes 11 (Iswee Leather Hobo Tote) -->
             <article class="product-card" data-category="bags-shoes">
                 <div class="card-img-wrap">
                     <span class="card-badge">Work &amp; Everyday Icon</span>
@@ -1425,7 +1412,7 @@
 
         </div>
 
-        <!-- Editorial Style Guides Hub (All 6 Categories + Featured Guide) -->
+        <!-- Editorial Style Guides Hub -->
         <section class="guides-hub">
             <div class="guides-hub-header">
                 <h2>Chic Orbit Editorial Style Guides</h2>
@@ -1523,7 +1510,6 @@
     </footer>
 
     <script>
-        // Category Filter Functionality
         const filterButtons = document.querySelectorAll('.filter-btn');
         const productCards = document.querySelectorAll('.product-card');
 
