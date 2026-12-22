@@ -211,12 +211,8 @@
             transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
             z-index: 0;
         }
-        .panel-calculators .split-bg {
-            object-position: center 24%;
-        }
-        .panel-shop .split-bg {
-            object-position: center 14%;
-        }
+        .panel-calculators .split-bg { object-position: center 24%; }
+        .panel-shop .split-bg { object-position: center 14%; }
         .split-panel::after {
             content: "";
             position: absolute;
@@ -391,9 +387,7 @@
             animation: scrollUp 22s linear infinite;
             will-change: transform;
         }
-        .ticker-card:hover .ticker-track {
-            animation-play-state: paused;
-        }
+        .ticker-card:hover .ticker-track { animation-play-state: paused; }
         .ticker-item {
             display: block;
             padding: 11px 14px;
@@ -466,28 +460,6 @@
             width: fit-content;
         }
 
-        /* Shop (4 Cards) */
-        .shop-grid-4 {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-        .shop-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 18px;
-            padding: 22px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 16px;
-        }
-        .shop-card h3 {
-            font-family: 'Cormorant Garamond', Georgia, serif;
-            font-size: 1.38rem;
-            margin-bottom: 6px;
-        }
-        .shop-card p { color: var(--text-sub); font-size: 0.86rem; line-height: 1.5; }
         .gold-btn {
             display: block;
             text-align: center;
@@ -503,7 +475,6 @@
             border: none;
             cursor: pointer;
         }
-        .disclosure { margin-top: 16px; font-size: 0.78rem; color: var(--text-sub); }
 
         /* Expandable Archive / Extra Panels (Guides Archive, Community, Settings) */
         .archive-panel {
@@ -573,23 +544,13 @@
         }
         footer a { color: var(--gold-accent); text-decoration: none; margin: 0 8px; }
 
-        @media (max-width: 1120px) {
-            .posts-grid-3 { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 1024px) {
-            .shop-grid-4 { grid-template-columns: repeat(2, 1fr); }
-        }
+        @media (max-width: 1120px) { .posts-grid-3 { grid-template-columns: repeat(2, 1fr); } }
         @media (max-width: 900px) {
             .editorial-split { grid-template-columns: 1fr; height: auto; max-height: none; }
             .split-panel { min-height: 420px; border-right: none; border-bottom: 1px solid var(--card-border); }
             .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
         }
-        @media (max-width: 640px) {
-            .posts-grid-3 { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 560px) {
-            .shop-grid-4 { grid-template-columns: 1fr; }
-        }
+        @media (max-width: 640px) { .posts-grid-3 { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -599,7 +560,7 @@
         <nav class="top-nav" aria-label="Primary Navigation">
             <a href="#dashboard" class="active">Home</a>
             <a href="#love-orbits">Love Orbits</a>
-            <a href="#chic-orbit">Chic Orbit</a>
+            <a href="chic-orbit.html">Chic Orbit</a>
             <button type="button" id="nav-guides-btn">Guides</button>
             <button type="button" id="nav-community-btn">Community</button>
             <button type="button" id="nav-settings-btn">Settings</button>
@@ -639,7 +600,7 @@
             <div class="quick-pills">
                 <a href="#latest-posts" class="pill-link">My Latest Posts</a>
                 <a href="#calculators" class="pill-link">Calculators</a>
-                <a href="#chic-orbit" class="pill-link">Shop</a>
+                <a href="chic-orbit.html" class="pill-link">Shop</a>
             </div>
         </div>
     </section>
@@ -661,12 +622,12 @@
                 <p>Zodiac compatibility, body proportions, and visual BMI tools.</p>
             </div>
         </a>
-        <a href="#chic-orbit" class="split-panel panel-shop">
+        <a href="chic-orbit.html" class="split-panel panel-shop">
             <img src="split-shop.jpg" alt="DuoOrbit Curated Luxury Shop Lookbook" class="split-bg" loading="eager">
             <div class="split-content">
                 <span class="split-num">03 · Curated</span>
                 <h2>Shop</h2>
-                <p>Statement satchels, floral sneakers, and wardrobe essentials.</p>
+                <p>Enter Chic Orbit for curated bags, footwear, and wardrobe edits.</p>
             </div>
         </a>
     </section>
@@ -801,46 +762,6 @@
         </div>
     </section>
 
-    <section id="chic-orbit" class="section-wrap">
-        <div class="section-head">
-            <div>
-                <div class="section-kicker">Chic Orbit · Gifts &amp; Style</div>
-                <h2 class="section-title">Shop</h2>
-            </div>
-        </div>
-        <div class="shop-grid-4">
-            <div class="shop-card">
-                <div>
-                    <h3>Novelty Lady Face Satchel</h3>
-                    <p>Sculpted everyday handbag for editorial street looks.</p>
-                </div>
-                <a href="https://www.amazon.com/s?k=womens+novelty+face+satchel+bag&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
-            </div>
-            <div class="shop-card">
-                <div>
-                    <h3>Floral Canvas Sneakers</h3>
-                    <p>Botanical low-top footwear for relaxed weekend edits.</p>
-                </div>
-                <a href="https://www.amazon.com/s?k=womens+floral+canvas+sneakers&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
-            </div>
-            <div class="shop-card">
-                <div>
-                    <h3>Belted Wrap Midi Dress</h3>
-                    <p>Fluid silhouette adaptable from daytime errands to dinner.</p>
-                </div>
-                <a href="https://www.amazon.com/s?k=womens+belted+wrap+midi+dress&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
-            </div>
-            <div class="shop-card">
-                <div>
-                    <h3>Structured Tailored Blazer</h3>
-                    <p>Sharp shoulder framing to anchor minimalist outfits.</p>
-                </div>
-                <a href="https://www.amazon.com/s?k=womens+structured+tailored+blazer&tag=duoorbit-20" target="_blank" rel="nofollow sponsored noopener" class="gold-btn">View on Amazon</a>
-            </div>
-        </div>
-        <p class="disclosure">As an Amazon Associate, DuoOrbit earns from qualifying purchases.</p>
-    </section>
-
     <section id="love-orbits" class="section-wrap">
         <div class="info-grid-2">
             <div class="info-card">
@@ -849,7 +770,7 @@
             </div>
             <div class="info-card">
                 <h3>Weekly Publishing Cadence</h3>
-                <p>My Latest Posts automatically keeps the 3 newest fashion articles on the homepage while older guides remain accessible via the Guides archive.</p>
+                <p>My Latest Posts automatically keeps the 3 newest fashion articles on the homepage with a live style archive while older guides remain accessible via the Guides archive.</p>
             </div>
         </div>
     </section>
@@ -924,6 +845,7 @@
         © 2026 <a href="index.html">DuoOrbit</a> |
         <a href="zodiac-compatibility.html">Zodiac Compatibility</a> |
         <a href="body-shape-calculator.html">Body Shape Calculator</a> |
+        <a href="chic-orbit.html">Chic Orbit</a> |
         <a href="privacy.html">Privacy Policy</a>
     </footer>
 
