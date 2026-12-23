@@ -21,6 +21,7 @@
     <meta property="og:title" content="DuoOrbit - Luxury Fashion Guides, Style Calculators & Curated Shop">
     <meta property="og:description" content="Obsidian & Champagne Gold editorial hub featuring weekly fashion posts, Love Orbits, Chic Orbit shop picks, and interactive calculators.">
     <meta property="og:url" content="https://duoorbit.com/">
+    <meta property="og:image" content="https://duoorbit.com/post-body-confidence.jpg">
     <meta property="og:site_name" content="DuoOrbit">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -460,7 +461,7 @@
             width: fit-content;
         }
 
-        /* NEW: 5-Card Coverflow Guides Orbit + Interactive Scrollbar */
+        /* 5-Card Coverflow Guides Orbit + Interactive Scrollbar */
         .do-orbit-viewport {
             position: relative;
             overflow: hidden;
@@ -849,7 +850,7 @@
         </div>
     </section>
 
-    <!-- NEW: 5-Card Coverflow Guides Orbit (Directly under Precision Tools) -->
+    <!-- 5-Card Coverflow Guides Orbit (Directly under Precision Tools) -->
     <section id="guides-orbit" class="section-wrap" aria-label="Featured Guides in Orbit">
         <div class="section-head">
             <div>
@@ -881,7 +882,7 @@
         </div>
     </section>
 
-    <!-- Full Guides Archive (Toggled from Header) -->
+    <!-- Full Guides Archive (All 13 Guides) -->
     <section id="panel-guides" class="archive-panel" aria-label="Full Guides Archive">
         <div class="section-head">
             <div>
@@ -890,12 +891,19 @@
             </div>
         </div>
         <div class="tools-grid">
+            <div class="tool-card"><div><h4>Body Confidence</h4><p>Confident silhouettes and editorial presence.</p></div><a href="guide-body-confidence.html" class="text-link">Read →</a></div>
             <div class="tool-card"><div><h4>Body Proportions</h4><p>Natural frame ratios and silhouette balance.</p></div><a href="guide-body-proportions.html" class="text-link">Read →</a></div>
-            <div class="tool-card"><div><h4>Zodiac Elements</h4><p>Fire, Earth, Air &amp; Water relationship dynamics.</p></div><a href="guide-zodiac-elements.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Conversation Starters</h4><p>Meaningful prompts for couples.</p></div><a href="guide-conversation-starters.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Date Night Ideas</h4><p>Evening capsule looks and curated settings.</p></div><a href="guide-date-night-ideas.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Emotional Sync</h4><p>Shared rhythm and attentive connection.</p></div><a href="guide-emotional-sync.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Healthy Boundaries</h4><p>Respect and balance in modern relationships.</p></div><a href="guide-healthy-boundaries.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Long-Distance Love</h4><p>Rituals that keep bonds close across miles.</p></div><a href="guide-long-distance-love.html" class="text-link">Read →</a></div>
             <div class="tool-card"><div><h4>Love Languages</h4><p>Daily emotional connection habits.</p></div><a href="guide-love-languages.html" class="text-link">Read →</a></div>
             <div class="tool-card"><div><h4>Silhouette Styling</h4><p>Tailoring for Hourglass, Pear, and Apple frames.</p></div><a href="guide-silhouette-styling.html" class="text-link">Read →</a></div>
-            <div class="tool-card"><div><h4>Conversation Starters</h4><p>Meaningful prompts for couples.</p></div><a href="guide-conversation-starters.html" class="text-link">Read →</a></div>
-            <div class="tool-card"><div><h4>Healthy Boundaries</h4><p>Respect and balance in modern relationships.</p></div><a href="guide-healthy-boundaries.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Soulmates &amp; Orbits</h4><p>Alignment, devotion, and shared trajectories.</p></div><a href="guide-soulmates-orbits.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Zodiac Elements</h4><p>Fire, Earth, Air &amp; Water relationship dynamics.</p></div><a href="guide-zodiac-elements.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Zodiac Gifts</h4><p>Celestial keepsakes tailored by sign.</p></div><a href="guide-zodiac-gifts.html" class="text-link">Read →</a></div>
+            <div class="tool-card"><div><h4>Questions for Couples</h4><p>Deepening dialogue and shared reflection.</p></div><a href="questions-for-couples.html" class="text-link">Read →</a></div>
         </div>
     </section>
 
@@ -1015,7 +1023,7 @@
                 { title: "Soulmates & Orbits", href: "guide-soulmates-orbits.html", img: "post-soulmates-orbits.jpg" },
                 { title: "Zodiac Elements", href: "guide-zodiac-elements.html", img: "post-zodiac-elements.jpg" },
                 { title: "Zodiac Gifts", href: "guide-zodiac-gifts.html", img: "post-zodiac-gifts.jpg" },
-                { title: "Questions for Couples", href: "questions-for-couples.html", img: "post-conversation-starters.jpg" }
+                { title: "Questions for Couples", href: "questions-for-couples.html", img: "post-questions-for-couples.jpg" }
             ];
 
             const viewport = document.getElementById("doOrbitViewport");
@@ -1097,7 +1105,7 @@
                 bar.addEventListener("pointerdown", (e) => {
                     dragging = true;
                     bar.setPointerCapture(e.pointerId);
-                    scrub(e.pointerX ?? e.clientX);
+                    scrub(e.clientX);
                 });
                 bar.addEventListener("pointermove", (e) => {
                     if (dragging) scrub(e.clientX);
