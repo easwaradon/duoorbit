@@ -128,7 +128,7 @@
             transform: translateY(-1px);
         }
 
-        /* Clean Dashboard Entry (No Banner, No Video Links, No Calculators) */
+        /* Clean Dashboard Entry */
         #dashboard {
             padding: 28px 5%;
             border-bottom: 1px solid var(--card-border);
@@ -179,7 +179,7 @@
             border-color: transparent;
         }
 
-        /* 3-Column Editorial Split with Visual Assets */
+        /* 3-Column Editorial Split */
         .editorial-split {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -460,6 +460,83 @@
             width: fit-content;
         }
 
+        /* NEW: 5-Card Coverflow Guides Orbit + Interactive Scrollbar */
+        .do-orbit-viewport {
+            position: relative;
+            overflow: hidden;
+            padding: 36px 0;
+            mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+        }
+        .do-orbit-track {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            will-change: transform;
+        }
+        .do-guide-card {
+            flex: 0 0 calc((100% - 72px) / 5);
+            min-width: 195px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #121016;
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            text-decoration: none;
+            color: var(--ivory);
+            transform-origin: center center;
+            transition: transform 0.16s ease, box-shadow 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+            position: relative;
+        }
+        .do-guide-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            object-position: center 20%;
+            background-color: var(--bg-elevated);
+        }
+        .do-guide-meta {
+            padding: 12px 14px;
+            background: linear-gradient(180deg, rgba(11, 10, 13, 0.88), #0b0a0d);
+        }
+        .do-guide-title {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--ivory);
+            line-height: 1.2;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .do-guide-cta {
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--gold-accent);
+            margin-top: 3px;
+            display: block;
+        }
+        .do-orbit-scrollbar {
+            position: relative;
+            height: 8px;
+            margin-top: 14px;
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.16);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            cursor: pointer;
+        }
+        .do-orbit-thumb {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 22%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #b89225, #ead7a1, #d4af37);
+            box-shadow: 0 0 12px rgba(212, 175, 55, 0.45);
+        }
+
         .gold-btn {
             display: block;
             text-align: center;
@@ -476,7 +553,7 @@
             cursor: pointer;
         }
 
-        /* Expandable Archive / Extra Panels (Guides Archive, Community, Settings) */
+        /* Expandable Archive / Extra Panels */
         .archive-panel {
             display: none;
             max-width: 1260px;
@@ -549,6 +626,7 @@
             .editorial-split { grid-template-columns: 1fr; height: auto; max-height: none; }
             .split-panel { min-height: 420px; border-right: none; border-bottom: 1px solid var(--card-border); }
             .tools-grid-2, .info-grid-2 { grid-template-columns: 1fr; }
+            .do-guide-card { flex: 0 0 46%; }
         }
         @media (max-width: 640px) { .posts-grid-3 { grid-template-columns: 1fr; } }
     </style>
@@ -633,7 +711,7 @@
         </a>
     </section>
 
-    <!-- My Latest Posts: 3 Newest Fashion Articles + 1 Vertical Scrolling Archive Card -->
+    <!-- My Latest Posts -->
     <section id="latest-posts" class="section-wrap">
         <div class="section-head">
             <div>
@@ -666,7 +744,7 @@
 
             <article class="post-card" data-published="2026-12-08">
                 <div>
-                    <img src="post-date-night.jpg" alt="Evening Capsule Looks for Date Nights" class="post-thumb" loading="lazy">
+                    <img src="post-date-night-ideas.jpg" alt="Evening Capsule Looks for Date Nights" class="post-thumb" loading="lazy">
                     <div class="post-meta"><span>Fashion</span><span>Dec 2026</span></div>
                     <h3>Evening Capsule Looks for Date Nights</h3>
                     <p>Effortless monochrome and metallic accents designed for dinner and gallery walks.</p>
@@ -707,7 +785,7 @@
                             <span>Read Guide →</span>
                         </a>
 
-                        <!-- Set 2 (Seamless Loop Duplicate) -->
+                        <!-- Set 2 -->
                         <a href="couple-style-guide.html" class="ticker-item" aria-hidden="true">
                             <strong>Couple Style Guide</strong>
                             <span>Read Guide →</span>
@@ -738,6 +816,7 @@
         </div>
     </section>
 
+    <!-- Precision Tools / Calculators -->
     <section id="calculators" class="section-wrap">
         <div class="section-head">
             <div>
@@ -767,6 +846,25 @@
                     <p>Measure yourself without a tape using our estimator, card ruler, photo guide, 3D/Studio body shapes, and seasonal color analysis.</p>
                 </div>
             </a>
+        </div>
+    </section>
+
+    <!-- NEW: 5-Card Coverflow Guides Orbit (Directly under Precision Tools) -->
+    <section id="guides-orbit" class="section-wrap" aria-label="Featured Guides in Orbit">
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Curated Library</div>
+                <h2 class="section-title">Guides in Orbit</h2>
+            </div>
+            <p class="section-sub">Auto-scrolling showcase · Hover to pause or drag the gold bar.</p>
+        </div>
+
+        <div class="do-orbit-viewport" id="doOrbitViewport">
+            <div class="do-orbit-track" id="doOrbitTrack"></div>
+        </div>
+
+        <div class="do-orbit-scrollbar" id="doOrbitScrollbar" aria-label="Guides scroll bar">
+            <div class="do-orbit-thumb" id="doOrbitThumb"></div>
         </div>
     </section>
 
@@ -801,7 +899,7 @@
         </div>
     </section>
 
-    <!-- Community Panel (Toggled from Header) -->
+    <!-- Community Panel -->
     <section id="panel-community" class="archive-panel" aria-label="Community">
         <div class="section-head">
             <div>
@@ -830,7 +928,7 @@
         </div>
     </section>
 
-    <!-- Settings Panel (Toggled from Header) -->
+    <!-- Settings Panel -->
     <section id="panel-settings" class="archive-panel" aria-label="Settings & Policies">
         <div class="section-head">
             <div>
@@ -902,6 +1000,118 @@
                 out.textContent = "Thank you. Your suggestion has been noted for DuoOrbit.";
                 document.getElementById("comm-msg").value = "";
             });
+
+            // 5-Card Coverflow Guides Orbit (Auto-scroll + Interactive Scrollbar)
+            const orbitGuides = [
+                { title: "Body Confidence", href: "guide-body-confidence.html", img: "post-body-confidence.jpg" },
+                { title: "Body Proportions", href: "guide-body-proportions.html", img: "post-body-proportions.jpg" },
+                { title: "Conversation Starters", href: "guide-conversation-starters.html", img: "post-conversation-starters.jpg" },
+                { title: "Date Night Ideas", href: "guide-date-night-ideas.html", img: "post-date-night-ideas.jpg" },
+                { title: "Emotional Sync", href: "guide-emotional-sync.html", img: "post-emotional-sync.jpg" },
+                { title: "Healthy Boundaries", href: "guide-healthy-boundaries.html", img: "post-healthy-boundaries.jpg" },
+                { title: "Long-Distance Love", href: "guide-long-distance-love.html", img: "post-long-distance-love.jpg" },
+                { title: "Love Languages", href: "guide-love-languages.html", img: "post-love-languages.jpg" },
+                { title: "Silhouette Styling", href: "guide-silhouette-styling.html", img: "post-silhouette-styling.jpg" },
+                { title: "Soulmates & Orbits", href: "guide-soulmates-orbits.html", img: "post-soulmates-orbits.jpg" },
+                { title: "Zodiac Elements", href: "guide-zodiac-elements.html", img: "post-zodiac-elements.jpg" },
+                { title: "Zodiac Gifts", href: "guide-zodiac-gifts.html", img: "post-zodiac-gifts.jpg" },
+                { title: "Questions for Couples", href: "questions-for-couples.html", img: "post-conversation-starters.jpg" }
+            ];
+
+            const viewport = document.getElementById("doOrbitViewport");
+            const track = document.getElementById("doOrbitTrack");
+            const bar = document.getElementById("doOrbitScrollbar");
+            const thumb = document.getElementById("doOrbitThumb");
+
+            if (viewport && track && bar && thumb) {
+                const renderCard = (g) => {
+                    const a = document.createElement("a");
+                    a.className = "do-guide-card";
+                    a.href = g.href;
+                    a.innerHTML = `<img src="${g.img}" alt="${g.title}" loading="lazy"><div class="do-guide-meta"><div class="do-guide-title">${g.title}</div><span class="do-guide-cta">Read Guide →</span></div>`;
+                    return a;
+                };
+
+                // Duplicate for seamless continuous loop
+                [...orbitGuides, ...orbitGuides].forEach((g) => track.appendChild(renderCard(g)));
+
+                const orbitCards = [...track.children];
+                let offset = 0;
+                let paused = false;
+                let dragging = false;
+                let loopWidth = 0;
+
+                const measure = () => {
+                    loopWidth = track.scrollWidth / 2;
+                    const ratio = Math.min(0.45, Math.max(0.14, viewport.clientWidth / Math.max(1, track.scrollWidth)));
+                    thumb.style.width = `${ratio * 100}%`;
+                };
+
+                const updateCoverflow = () => {
+                    const vRect = viewport.getBoundingClientRect();
+                    const center = vRect.left + vRect.width / 2;
+                    const maxDist = vRect.width * 0.52;
+
+                    orbitCards.forEach((card) => {
+                        const r = card.getBoundingClientRect();
+                        const c = r.left + r.width / 2;
+                        const norm = Math.min(1, Math.abs(center - c) / maxDist);
+                        const scale = 1.1 - norm * 0.34;
+                        const z = Math.round((1 - norm) * 30);
+                        const opacity = 1 - norm * 0.34;
+
+                        card.style.transform = `scale(${scale.toFixed(3)})`;
+                        card.style.zIndex = String(z);
+                        card.style.opacity = opacity.toFixed(3);
+                        card.style.borderColor = norm < 0.18 ? "rgba(234, 215, 161, 0.85)" : "rgba(212, 175, 55, 0.25)";
+                        card.style.boxShadow = norm < 0.18 ? "0 14px 34px rgba(212, 175, 55, 0.22)" : "none";
+                    });
+                };
+
+                const syncThumb = () => {
+                    if (!loopWidth) return;
+                    const progress = (offset % loopWidth) / loopWidth;
+                    const maxLeft = bar.clientWidth - thumb.clientWidth;
+                    thumb.style.transform = `translateX(${progress * maxLeft}px)`;
+                };
+
+                const tick = () => {
+                    if (!paused && !dragging && loopWidth > 0) {
+                        offset = (offset + 0.65) % loopWidth;
+                    }
+                    track.style.transform = `translateX(${-offset}px)`;
+                    updateCoverflow();
+                    syncThumb();
+                    requestAnimationFrame(tick);
+                };
+
+                viewport.addEventListener("pointerenter", () => (paused = true));
+                viewport.addEventListener("pointerleave", () => (paused = false));
+
+                const scrub = (clientX) => {
+                    const rect = bar.getBoundingClientRect();
+                    const pct = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+                    offset = pct * loopWidth;
+                };
+
+                bar.addEventListener("pointerdown", (e) => {
+                    dragging = true;
+                    bar.setPointerCapture(e.pointerId);
+                    scrub(e.pointerX ?? e.clientX);
+                });
+                bar.addEventListener("pointermove", (e) => {
+                    if (dragging) scrub(e.clientX);
+                });
+                bar.addEventListener("pointerup", () => (dragging = false));
+
+                window.addEventListener("resize", measure);
+                window.addEventListener("load", () => {
+                    measure();
+                    requestAnimationFrame(tick);
+                });
+                measure();
+                requestAnimationFrame(tick);
+            }
         });
     </script>
 </body>
